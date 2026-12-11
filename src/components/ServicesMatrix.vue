@@ -70,6 +70,12 @@ function handleCardLeave(e) {
           <div class="axis-banner">
             <h3>{{ currentAxis.title }}</h3>
             <p>{{ currentAxis.description }}</p>
+            <div v-if="currentAxis.id === 'visual'" class="visual-showcase-bar">
+              <span>📸 {{ I18N[lang].services.visualPortfolioLabel }}</span>
+              <a href="https://www.instagram.com/elisee.centro/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                {{ I18N[lang].services.visualPortfolioBtn }}
+              </a>
+            </div>
           </div>
 
           <div class="services-grid">

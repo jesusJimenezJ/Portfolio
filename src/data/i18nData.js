@@ -99,7 +99,8 @@ export const I18N = {
       pause: '❚❚ Pausar',
       play: '▶ Reproducir',
       liveBtn: 'Ver Proyecto en Vivo ↗',
-      repoBtn: 'Repositorio GitHub'
+      repoBtn: 'Repositorio GitHub',
+      instaBtn: 'Ver Galería en Instagram (@elisee.centro) ↗'
     },
     services: {
       eyebrow: 'Arquitectura de Servicios',
@@ -110,7 +111,9 @@ export const I18N = {
       quoteBtn: 'Agendar / Cotizar',
       modalIncludes: 'Qué incluye este servicio:',
       modalTarget: 'Dirigido a:',
-      modalCta: 'Solicitar este servicio ahora →'
+      modalCta: 'Solicitar este servicio ahora →',
+      visualPortfolioLabel: 'Portafolio Fotográfico y Audiovisual:',
+      visualPortfolioBtn: 'Explorar galería en @elisee.centro ↗'
     },
     contact: {
       eyebrow: 'Contacto Inteligente',
@@ -230,7 +233,8 @@ export const I18N = {
       pause: '❚❚ Pause',
       play: '▶ Play',
       liveBtn: 'View Live Project ↗',
-      repoBtn: 'GitHub Repository'
+      repoBtn: 'GitHub Repository',
+      instaBtn: 'View Instagram Gallery (@elisee.centro) ↗'
     },
     services: {
       eyebrow: 'Service Architecture',
@@ -241,7 +245,9 @@ export const I18N = {
       quoteBtn: 'Book / Quote',
       modalIncludes: 'What is included:',
       modalTarget: 'Designed for:',
-      modalCta: 'Request this service now →'
+      modalCta: 'Request this service now →',
+      visualPortfolioLabel: 'Photography & Filmmaking Portfolio:',
+      visualPortfolioBtn: 'Explore gallery on @elisee.centro ↗'
     },
     contact: {
       eyebrow: 'Smart Contact',
@@ -361,7 +367,8 @@ export const I18N = {
       pause: '❚❚ Pause',
       play: '▶ Lecture',
       liveBtn: 'Voir le Projet ↗',
-      repoBtn: 'Dépôt GitHub'
+      repoBtn: 'Dépôt GitHub',
+      instaBtn: 'Voir la Galerie Instagram (@elisee.centro) ↗'
     },
     services: {
       eyebrow: 'Architecture de Services',
@@ -372,7 +379,9 @@ export const I18N = {
       quoteBtn: 'Réserver / Devis',
       modalIncludes: 'Ce que comprend ce service :',
       modalTarget: 'Public cible :',
-      modalCta: 'Demander ce service maintenant →'
+      modalCta: 'Demander ce service maintenant →',
+      visualPortfolioLabel: 'Portfolio Photo & Vidéo :',
+      visualPortfolioBtn: 'Explorer la galerie sur @elisee.centro ↗'
     },
     contact: {
       eyebrow: 'Contact Intelligent',
@@ -492,7 +501,8 @@ export const I18N = {
       pause: '❚❚ Pausar',
       play: '▶ Reproduzir',
       liveBtn: 'Ver Projeto ao Vivo ↗',
-      repoBtn: 'Repositório GitHub'
+      repoBtn: 'Repositório GitHub',
+      instaBtn: 'Ver Galeria no Instagram (@elisee.centro) ↗'
     },
     services: {
       eyebrow: 'Arquitetura de Serviços',
@@ -503,7 +513,9 @@ export const I18N = {
       quoteBtn: 'Agendar / Orçamento',
       modalIncludes: 'O que está incluído:',
       modalTarget: 'Indicado para:',
-      modalCta: 'Solicitar este serviço agora →'
+      modalCta: 'Solicitar este serviço agora →',
+      visualPortfolioLabel: 'Portfólio Fotográfico e Audiovisual:',
+      visualPortfolioBtn: 'Explorar galeria em @elisee.centro ↗'
     },
     contact: {
       eyebrow: 'Contato Inteligente',

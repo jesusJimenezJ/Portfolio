@@ -111,12 +111,17 @@ onUnmounted(() => {
                 </div>
 
                 <div class="scene-links">
-                  <a :href="currentProject.liveUrl" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                    {{ I18N[lang].reel.liveBtn }}
+                  <a v-if="currentProject.isInstagram" :href="currentProject.liveUrl" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    {{ I18N[lang].reel.instaBtn }}
                   </a>
-                  <a :href="currentProject.repoUrl" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                    {{ I18N[lang].reel.repoBtn }}
-                  </a>
+                  <template v-else>
+                    <a :href="currentProject.liveUrl" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                      {{ I18N[lang].reel.liveBtn }}
+                    </a>
+                    <a :href="currentProject.repoUrl" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                      {{ I18N[lang].reel.repoBtn }}
+                    </a>
+                  </template>
                 </div>
               </div>
 
@@ -127,7 +132,7 @@ onUnmounted(() => {
                 </div>
                 <div class="browser-canvas">
                   <div class="mock-hero-banner">
-                    <span class="mock-pill">Vue 3 + Vite · 100/100 Lighthouse</span>
+                    <span class="mock-pill">{{ currentProject.isInstagram ? "Instagram Visual Archive · @elisee.centro" : "Vue 3 + Vite · 100/100 Lighthouse" }}</span>
                     <div class="mock-title">{{ currentProject.title }}</div>
                     <div class="mock-sub">{{ currentProject.category }}</div>
                   </div>

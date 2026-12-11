@@ -12,7 +12,7 @@ defineProps({ lang: { type: String, required: true } })
       </div>
       <div class="footer-links">
         <a href="https://github.com/jesusJimenezJ" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://jesusjimenezj.github.io/ccomunes-web-portal/" target="_blank" rel="noopener noreferrer">CCOMUNES</a>
+        <a href="https://jesusjimenezj.github.io/ccomunes-web-portal/" target="_blank" rel="noopener noreferrer">CCOMUNES</a>`n        <a href="https://www.instagram.com/elisee.centro/" target="_blank" rel="noopener noreferrer">Instagram (@elisee.centro)</a>
         <a href="./llms.txt">llms.txt</a>
       </div>
     </div>

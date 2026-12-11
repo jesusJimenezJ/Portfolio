@@ -66,7 +66,7 @@ export const TRAJECTORY_I18N = {
     { id: 'fisio-sp', domain: 'health', period: '2023 – 2026', role: 'Técnico en Fisioterapia y Rehabilitación · Masoterapia Integral', organization: 'Instituto San Pablo', summary: 'Atención en rehabilitación física y deportiva, masoterapia terapéutica, descontracturante y programas de salud corporal.' },
     { id: 'world-vision', domain: 'social', period: 'Consultoría', role: 'Consultor Independiente de Evidencias', organization: 'World Vision Perú', summary: 'Revisión sistemática de evidencias sobre empleo juvenil, políticas sociales y desarrollo de habilidades para la vida.' },
     { id: 'montreal', domain: 'social', period: 'Pasantía Internacional', role: 'Pasante Internacional en Inserción Juvenil', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montreal, Canadá · Oxfam Quebec)', summary: 'Acompañamiento psicosocial y estrategias de empleabilidad juvenil en entorno francófono e intercultural.' },
-    { id: 'audiovisual-doc', domain: 'visual', period: 'Producción Audiovisual', role: 'Fotógrafo Documental & Realizador Audiovisual', organization: 'Proyectos Sociales, Culturales y Marca Personal', summary: 'Dirección de fotografía, retrato profesional, registro documental de procesos comunitarios y edición de piezas audiovisuales institucionales.' }
+    { id: 'audiovisual-doc', domain: 'visual', period: 'Producción Audiovisual', role: 'Fotógrafo Documental & Realizador Audiovisual', organization: 'Elisee Centro (@elisee.centro) · Proyectos Sociales, Culturales y Marca Personal', summary: 'Dirección de fotografía, retrato profesional, registro documental de procesos comunitarios y edición de piezas audiovisuales institucionales.' }
   ],
   en: [
     { id: 'alternativa', domain: 'social', period: '2015 – Present', role: 'MEL Lead & Psychosocial Advisor', organization: 'Alternativa - Center for Social Research and Popular Education', summary: 'Over 11 years designing, monitoring, and evaluating social projects, strengthening community organizations, and managing databases (SPSS / Advanced Excel).' },
@@ -76,7 +76,7 @@ export const TRAJECTORY_I18N = {
     { id: 'fisio-sp', domain: 'health', period: '2023 – 2026', role: 'Physiotherapy & Rehabilitation Tech. · Integral Massage Therapy', organization: 'Instituto San Pablo', summary: 'Physical and sports rehabilitation, therapeutic deep-tissue massage, and holistic body wellness programs.' },
     { id: 'world-vision', domain: 'social', period: 'Consultancy', role: 'Independent Evidence Consultant', organization: 'World Vision Peru', summary: 'Systematic evidence review on youth employment, social policy, and life-skills development.' },
     { id: 'montreal', domain: 'social', period: 'International Internship', role: 'International Youth Employment Intern', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montreal, Canada · Oxfam Quebec)', summary: 'Psychosocial support and youth employability strategies in a Francophone, intercultural environment.' },
-    { id: 'audiovisual-doc', domain: 'visual', period: 'Audiovisual Production', role: 'Documentary Photographer & Filmmaker', organization: 'Social, Cultural & Personal Branding Projects', summary: 'Director of photography, executive portraits, documentary coverage of community processes, and institutional video editing.' }
+    { id: 'audiovisual-doc', domain: 'visual', period: 'Audiovisual Production', role: 'Documentary Photographer & Filmmaker', organization: 'Elisee Centro (@elisee.centro) · Social, Cultural & Personal Branding Projects', summary: 'Director of photography, executive portraits, documentary coverage of community processes, and institutional video editing.' }
   ],
   fr: [
     { id: 'alternativa', domain: 'social', period: '2015 – Présent', role: 'Responsable MEL & Conseiller Psychosocial', organization: 'Alternativa - Centre de Recherche Sociale et d’Éducation Populaire', summary: 'Plus de 11 ans dans la formulation, le suivi et l’évaluation de projets sociaux, le renforcement communautaire et la gestion de bases de données (SPSS / Excel avancé).' },
@@ -86,7 +86,7 @@ export const TRAJECTORY_I18N = {
     { id: 'fisio-sp', domain: 'health', period: '2023 – 2026', role: 'Tech. Physiothérapie et Rééducation · Massothérapie Intégrale', organization: 'Instituto San Pablo', summary: 'Rééducation physique et sportive, massothérapie thérapeutique et programmes de santé corporelle.' },
     { id: 'world-vision', domain: 'social', period: 'Consultation', role: 'Consultant Indépendant en Données Probantes', organization: 'World Vision Pérou', summary: 'Revue systématique des données probantes sur l’emploi des jeunes, la politique sociale et les compétences de vie.' },
     { id: 'montreal', domain: 'social', period: 'Stage International', role: 'Stagiaire International en Insertion des Jeunes', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montréal, Canada · Oxfam Québec)', summary: 'Accompagnement psychosocial et stratégies d’employabilité des jeunes en milieu francophone et interculturel.' },
-    { id: 'audiovisual-doc', domain: 'visual', period: 'Production Audiovisuelle', role: 'Photographe Documentaire & Réalisateur Audiovisuel', organization: 'Projets Sociaux, Culturels et Marque Personnelle', summary: 'Direction de la photographie, portrait professionnel, reportage documentaire de processus communautaires et montage vidéo institutionnel.' }
+    { id: 'audiovisual-doc', domain: 'visual', period: 'Production Audiovisuelle', role: 'Photographe Documentaire & Réalisateur Audiovisuel', organization: 'Elisee Centro (@elisee.centro) · Projets Sociaux, Culturels et Marque Personnelle', summary: 'Direction de la photographie, portrait professionnel, reportage documentaire de processus communautaires et montage vidéo institutionnel.' }
   ],
   pt: [
     { id: 'alternativa', domain: 'social', period: '2015 – Atualidade', role: 'Responsável MEL & Assessor Psicossocial', organization: 'Alternativa - Centro de Pesquisa Social e Educação Popular', summary: 'Mais de 11 anos formulando, monitorando e avaliando projetos sociais, fortalecendo organizações comunitárias e gerenciando bancos de dados (SPSS / Excel Avançado).' },
@@ -96,7 +96,7 @@ export const TRAJECTORY_I18N = {
     { id: 'fisio-sp', domain: 'health', period: '2023 – 2026', role: 'Téc. em Fisioterapia e Reabilitação · Massoterapia Integral', organization: 'Instituto San Pablo', summary: 'Atendimento em reabilitação física e esportiva, massoterapia terapêutica e programas de saúde corporal.' },
     { id: 'world-vision', domain: 'social', period: 'Consultoria', role: 'Consultor Independente de Evidências', organization: 'World Vision Peru', summary: 'Revisão sistemática de evidências sobre emprego juvenil, políticas sociais e desenvolvimento de habilidades para a vida.' },
     { id: 'montreal', domain: 'social', period: 'Estágio Internacional', role: 'Estagiário Internacional em Inserção Juvenil', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montreal, Canadá · Oxfam Quebec)', summary: 'Acompanhamento psicossocial e estratégias de empregabilidade juvenil em ambiente francófono e intercultural.' },
-    { id: 'audiovisual-doc', domain: 'visual', period: 'Produção Audiovisual', role: 'Fotógrafo Documental & Realizador Audiovisual', organization: 'Projetos Sociais, Culturais e Marca Pessoal', summary: 'Direção de fotografia, retrato profissional, registro documental de processos comunitários e edição de peças audiovisuais institucionais.' }
+    { id: 'audiovisual-doc', domain: 'visual', period: 'Produção Audiovisual', role: 'Fotógrafo Documental & Realizador Audiovisual', organization: 'Elisee Centro (@elisee.centro) · Projetos Sociais, Culturais e Marca Pessoal', summary: 'Direção de fotografia, retrato profissional, registro documental de processos comunitários e edição de peças audiovisuais institucionais.' }
   ]
 }
 
@@ -137,6 +137,19 @@ export const PROJECTS_I18N = {
       liveUrl: 'https://github.com/jesusJimenezJ/Orquidea-Wellness',
       repoUrl: 'https://github.com/jesusJimenezJ/Orquidea-Wellness',
       themeColor: '#7C3AED'
+    },
+    {
+      id: 'elisee-centro',
+      title: 'Elisee Centro · Fotografía & Filmografía',
+      category: 'Dirección Visual, Retrato & Narrativa Documental',
+      duration: 6000,
+      description: 'Portafolio visual en Instagram (@elisee.centro) dedicado a fotografía de retrato, cobertura documental, estética editorial y piezas audiovisuales con identidad humana.',
+      metrics: [{ label: 'Formato', value: 'Foto & Cine' }, { label: 'Estética', value: 'Editorial' }, { label: 'Archivo', value: '@elisee.centro' }],
+      tags: ['Fotografía Digital', 'Filmografía', 'Retrato', 'Colorimetría', 'Documental'],
+      liveUrl: 'https://www.instagram.com/elisee.centro/',
+      repoUrl: 'https://www.instagram.com/elisee.centro/',
+      isInstagram: true,
+      themeColor: '#DB2777'
     }
   ],
   en: [
@@ -175,6 +188,19 @@ export const PROJECTS_I18N = {
       liveUrl: 'https://github.com/jesusJimenezJ/Orquidea-Wellness',
       repoUrl: 'https://github.com/jesusJimenezJ/Orquidea-Wellness',
       themeColor: '#7C3AED'
+    },
+    {
+      id: 'elisee-centro',
+      title: 'Elisee Centro · Photography & Filmmaking',
+      category: 'Visual Direction, Portraits & Documentary Storytelling',
+      duration: 6000,
+      description: 'Visual portfolio on Instagram (@elisee.centro) showcasing portrait photography, documentary coverage, editorial aesthetics, and human-centered audiovisual pieces.',
+      metrics: [{ label: 'Format', value: 'Photo & Film' }, { label: 'Style', value: 'Editorial' }, { label: 'Archive', value: '@elisee.centro' }],
+      tags: ['Digital Photography', 'Filmmaking', 'Portraits', 'Color Grading', 'Documentary'],
+      liveUrl: 'https://www.instagram.com/elisee.centro/',
+      repoUrl: 'https://www.instagram.com/elisee.centro/',
+      isInstagram: true,
+      themeColor: '#DB2777'
     }
   ],
   fr: [
@@ -213,6 +239,19 @@ export const PROJECTS_I18N = {
       liveUrl: 'https://github.com/jesusJimenezJ/Orquidea-Wellness',
       repoUrl: 'https://github.com/jesusJimenezJ/Orquidea-Wellness',
       themeColor: '#7C3AED'
+    },
+    {
+      id: 'elisee-centro',
+      title: 'Elisee Centro · Photographie & Filmographie',
+      category: 'Direction Visuelle, Portrait & Narration Documentaire',
+      duration: 6000,
+      description: 'Portfolio visuel sur Instagram (@elisee.centro) dédié à la photographie de portrait, au reportage documentaire, à l’esthétique éditoriale et à la réalisation audiovisuelle.',
+      metrics: [{ label: 'Format', value: 'Photo & Film' }, { label: 'Style', value: 'Éditorial' }, { label: 'Archive', value: '@elisee.centro' }],
+      tags: ['Photographie Numérique', 'Filmographie', 'Portrait', 'Étalonnage', 'Documentaire'],
+      liveUrl: 'https://www.instagram.com/elisee.centro/',
+      repoUrl: 'https://www.instagram.com/elisee.centro/',
+      isInstagram: true,
+      themeColor: '#DB2777'
     }
   ],
   pt: [
@@ -251,6 +290,19 @@ export const PROJECTS_I18N = {
       liveUrl: 'https://github.com/jesusJimenezJ/Orquidea-Wellness',
       repoUrl: 'https://github.com/jesusJimenezJ/Orquidea-Wellness',
       themeColor: '#7C3AED'
+    },
+    {
+      id: 'elisee-centro',
+      title: 'Elisee Centro · Fotografia & Filmografia',
+      category: 'Direção Visual, Retrato & Narrativa Documental',
+      duration: 6000,
+      description: 'Portfólio visual no Instagram (@elisee.centro) dedicado à fotografia de retrato, cobertura documental, estética editorial e peças audiovisuais com identidade humana.',
+      metrics: [{ label: 'Formato', value: 'Foto & Cine' }, { label: 'Estética', value: 'Editorial' }, { label: 'Arquivo', value: '@elisee.centro' }],
+      tags: ['Fotografia Digital', 'Filmografia', 'Retrato', 'Colorimetria', 'Documental'],
+      liveUrl: 'https://www.instagram.com/elisee.centro/',
+      repoUrl: 'https://www.instagram.com/elisee.centro/',
+      isInstagram: true,
+      themeColor: '#DB2777'
     }
   ]
 }
