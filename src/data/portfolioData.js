@@ -2,46 +2,46 @@ export const ACADEMIC_DEGREES_I18N = {
   es: [
     { title: 'Ingeniería de Sistemas (Estudiando)', institution: 'Escuela ISIL', area: 'tech', detail: 'Arquitectura de sistemas, ingeniería de software y gestión tecnológica.' },
     { title: 'Técnico en Desarrollo de Software', institution: 'ISIL', area: 'tech', detail: 'Desarrollo Full-Stack, bases de datos SQL Server, Web Services API y aplicaciones móviles.' },
-    { title: 'Neurociencias', institution: 'Universidad Peruana Cayetano Heredia (UPCH)', area: 'mind', detail: 'Bases neurobiológicas de la cognición, conducta y plasticidad cerebral.' },
-    { title: 'Neurociencia', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Estudio científico del sistema nervioso, funciones ejecutivas y prevención cognitiva.' },
-    { title: 'Maestría en Política Social con Mención en Gestión de Proyectos Sociales', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Diseño, monitoreo, evaluación y sistematización de programas y políticas sociales.' },
-    { title: 'Psicología', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Psicología Social-Comunitaria, consejería, procesos grupales e intervención psicosocial.' },
+    { title: 'Neurociencias', institution: 'Universidad Peruana Cayetano Heredia (UPCH)', area: 'mind', detail: 'Bases neurobiológicas de la cognición, conducta, toma de decisiones y plasticidad cerebral.' },
+    { title: 'Neurociencia', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Estudio científico del sistema nervioso, funciones ejecutivas, cambio de actitudes y prevención cognitiva.' },
+    { title: 'Psicología', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Consejería psicológica, procesos cognitivo-conductuales, cambio de actitudes y psicología social.' },
+    { title: 'Maestría en Política Social con Mención en Gestión de Proyectos Sociales', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'social', detail: 'Diseño, monitoreo, evaluación (MEL) y sistematización de programas sociales y políticas públicas.' },
+    { title: 'Escuela de Verano en Integralidad', institution: 'Universidad de la República (UdelaR, Uruguay)', area: 'social', detail: 'Articulación de investigación, extensión universitaria y fortalecimiento comunitario.' },
     { title: 'Técnico en Fisioterapia y Rehabilitación', institution: 'Instituto San Pablo', area: 'health', detail: 'Rehabilitación física y deportiva, evaluación funcional y terapia física.' },
-    { title: 'Masoterapia Integral', institution: 'Instituto San Pablo', area: 'health', detail: 'Masaje terapéutico, descontracturante, deportivo y técnicas de relajación.' },
-    { title: 'Escuela de Verano en Integralidad', institution: 'Universidad de la República (UdelaR, Uruguay)', area: 'mind', detail: 'Articulación de investigación, extensión universitaria y trabajo comunitario.' }
+    { title: 'Masoterapia Integral', institution: 'Instituto San Pablo', area: 'health', detail: 'Masaje terapéutico, descontracturante, deportivo y técnicas de relajación.' }
   ],
   en: [
     { title: 'Systems Engineering (In Progress)', institution: 'Escuela ISIL', area: 'tech', detail: 'Systems architecture, software engineering, and technology management.' },
     { title: 'Software Development Technician', institution: 'ISIL', area: 'tech', detail: 'Full-Stack development, SQL Server databases, Web Services APIs, and mobile apps.' },
-    { title: 'Neurosciences', institution: 'Universidad Peruana Cayetano Heredia (UPCH)', area: 'mind', detail: 'Neurobiological foundations of cognition, behavior, and brain plasticity.' },
-    { title: 'Neuroscience', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Scientific study of the nervous system, executive functions, and cognitive prevention.' },
-    { title: 'M.A. in Social Policy (Social Project Management)', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Design, monitoring, evaluation, and systematization of social programs and policies.' },
-    { title: 'Psychology', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Social-Community Psychology, counseling, group processes, and psychosocial intervention.' },
+    { title: 'Neurosciences', institution: 'Universidad Peruana Cayetano Heredia (UPCH)', area: 'mind', detail: 'Neurobiological foundations of cognition, behavior, decision-making, and brain plasticity.' },
+    { title: 'Neuroscience', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Scientific study of the nervous system, executive functions, attitude change, and cognitive prevention.' },
+    { title: 'Psychology', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Psychological counseling, cognitive-behavioral processes, attitude change, and social psychology.' },
+    { title: 'M.A. in Social Policy (Social Project Management)', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'social', detail: 'Design, monitoring, evaluation (MEL), and systematization of social programs and public policies.' },
+    { title: 'Summer School in Integrality', institution: 'Universidad de la República (UdelaR, Uruguay)', area: 'social', detail: 'Integration of academic research, university outreach, and community strengthening.' },
     { title: 'Physiotherapy and Rehabilitation Technician', institution: 'Instituto San Pablo', area: 'health', detail: 'Physical and sports rehabilitation, functional assessment, and physical therapy.' },
-    { title: 'Integral Massage Therapy', institution: 'Instituto San Pablo', area: 'health', detail: 'Therapeutic, deep-tissue, sports massage, and relaxation techniques.' },
-    { title: 'Summer School in Integrality', institution: 'Universidad de la República (UdelaR, Uruguay)', area: 'mind', detail: 'Integration of academic research, university outreach, and community work.' }
+    { title: 'Integral Massage Therapy', institution: 'Instituto San Pablo', area: 'health', detail: 'Therapeutic, deep-tissue, sports massage, and relaxation techniques.' }
   ],
   fr: [
     { title: 'Ingénierie des Systèmes (En cours)', institution: 'Escuela ISIL', area: 'tech', detail: 'Architecture des systèmes, génie logiciel et gestion technologique.' },
     { title: 'Technicien en Développement Logiciel', institution: 'ISIL', area: 'tech', detail: 'Développement Full-Stack, bases de données SQL Server, API Web Services et applications mobiles.' },
-    { title: 'Neurosciences', institution: 'Universidad Peruana Cayetano Heredia (UPCH)', area: 'mind', detail: 'Bases neurobiologiques de la cognition, du comportement et de la plasticité cérébrale.' },
-    { title: 'Neuroscience', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Étude scientifique du système nerveux, fonctions exécutives et prévention cognitive.' },
-    { title: 'Master en Politique Sociale (Gestion de Projets Sociaux)', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Conception, suivi, évaluation et systématisation de programmes sociaux.' },
-    { title: 'Psychologie', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Psychologie sociale et communautaire, conseil, dynamique de groupe et intervention psychosociale.' },
+    { title: 'Neurosciences', institution: 'Universidad Peruana Cayetano Heredia (UPCH)', area: 'mind', detail: 'Bases neurobiologiques de la cognition, du comportement, de la prise de décision et de la plasticité cérébrale.' },
+    { title: 'Neuroscience', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Étude scientifique du système nerveux, fonctions exécutives, changement d’attitudes et prévention cognitive.' },
+    { title: 'Psychologie', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Conseil psychologique, processus cognitivo-comportementaux, changement d’attitudes et psychologie sociale.' },
+    { title: 'Master en Politique Sociale (Gestion de Projets Sociaux)', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'social', detail: 'Conception, suivi, évaluation (MEL) et systématisation de programmes sociaux et politiques publiques.' },
+    { title: 'École d’Été en Intégralité', institution: 'Universidad de la República (UdelaR, Uruguay)', area: 'social', detail: 'Articulation entre recherche, extension universitaire et renforcement communautaire.' },
     { title: 'Technicien en Physiothérapie et Rééducation', institution: 'Instituto San Pablo', area: 'health', detail: 'Rééducation physique et sportive, bilan fonctionnel et thérapie physique.' },
-    { title: 'Massothérapie Intégrale', institution: 'Instituto San Pablo', area: 'health', detail: 'Massage thérapeutique, décontracturant, sportif et techniques de relaxation.' },
-    { title: 'École d’Été en Intégralité', institution: 'Universidad de la República (UdelaR, Uruguay)', area: 'mind', detail: 'Articulation entre recherche, extension universitaire et action communautaire.' }
+    { title: 'Massothérapie Intégrale', institution: 'Instituto San Pablo', area: 'health', detail: 'Massage thérapeutique, décontracturant, sportif et techniques de relaxation.' }
   ],
   pt: [
     { title: 'Engenharia de Sistemas (Cursando)', institution: 'Escuela ISIL', area: 'tech', detail: 'Arquitetura de sistemas, engenharia de software e gestão tecnológica.' },
     { title: 'Técnico em Desenvolvimento de Software', institution: 'ISIL', area: 'tech', detail: 'Desenvolvimento Full-Stack, bancos de dados SQL Server, APIs Web Services e apps móveis.' },
-    { title: 'Neurociências', institution: 'Universidad Peruana Cayetano Heredia (UPCH)', area: 'mind', detail: 'Bases neurobiológicas da cognição, comportamento e plasticidade cerebral.' },
-    { title: 'Neurociência', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Estudo científico do sistema nervoso, funções executivas e prevenção cognitiva.' },
-    { title: 'Mestrado em Política Social (Gestão de Projetos Sociais)', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Concepção, monitoramento, avaliação e sistematização de programas e políticas sociais.' },
-    { title: 'Psicologia', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Psicologia Social-Comunitária, aconselhamento, processos grupais e intervenção psicossocial.' },
+    { title: 'Neurociências', institution: 'Universidad Peruana Cayetano Heredia (UPCH)', area: 'mind', detail: 'Bases neurobiológicas da cognição, comportamento, tomada de decisão e plasticidade cerebral.' },
+    { title: 'Neurociência', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Estudo científico do sistema nervoso, funções executivas, mudança de atitudes e prevenção cognitiva.' },
+    { title: 'Psicologia', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Aconselhamento psicológico, processos cognitivo-comportamentais, mudança de atitudes e psicologia social.' },
+    { title: 'Mestrado em Política Social (Gestão de Projetos Sociais)', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'social', detail: 'Concepção, monitoramento, avaliação (MEL) e sistematização de programas sociais e políticas públicas.' },
+    { title: 'Escola de Verão em Integralidade', institution: 'Universidad de la República (UdelaR, Uruguai)', area: 'social', detail: 'Articulação entre pesquisa, extensão universitária e fortalecimento comunitário.' },
     { title: 'Técnico em Fisioterapia e Reabilitação', institution: 'Instituto San Pablo', area: 'health', detail: 'Reabilitação física e esportiva, avaliação funcional e terapia física.' },
-    { title: 'Massoterapia Integral', institution: 'Instituto San Pablo', area: 'health', detail: 'Massagem terapêutica, descontraturante, esportiva e técnicas de relaxamento.' },
-    { title: 'Escola de Verão em Integralidade', institution: 'Universidad de la República (UdelaR, Uruguai)', area: 'mind', detail: 'Articulação entre pesquisa, extensão universitária e trabalho comunitário.' }
+    { title: 'Massoterapia Integral', institution: 'Instituto San Pablo', area: 'health', detail: 'Massagem terapêutica, descontraturante, esportiva e técnicas de relaxamento.' }
   ]
 }
 
@@ -59,40 +59,40 @@ export const CISCO_BADGES = [
 
 export const TRAJECTORY_I18N = {
   es: [
-    { id: 'alternativa', domain: 'mind', period: '2015 – Actualidad', role: 'Responsable MEL & Asesor Psicológico', organization: 'Alternativa - Centro de Investigación Social y Educación Popular', summary: 'Más de 11 años formulando, monitoreando y evaluando proyectos sociales, gestionando bases de datos (SPSS / Excel Avanzado) y facilitando procesos grupales.' },
+    { id: 'alternativa', domain: 'social', period: '2015 – Actualidad', role: 'Responsable MEL & Asesor Psicosocial', organization: 'Alternativa - Centro de Investigación Social y Educación Popular', summary: 'Más de 11 años formulando, monitoreando y evaluando proyectos sociales, fortaleciendo organizaciones comunitarias y gestionando bases de datos (SPSS / Excel Avanzado).' },
     { id: 'isil-tech', domain: 'tech', period: '2023 – Actualidad', role: 'Técnico en Desarrollo de Software & Estudiante de Ingeniería de Sistemas', organization: 'ISIL / Escuela ISIL', summary: 'Desarrollo de aplicaciones web y plataformas Full-Stack con Vue 3, Vite, TypeScript, Angular CLI, Python, Kotlin y Microsoft SQL Server.' },
-    { id: 'ccomunes-vp', domain: 'mind', period: 'Trayectoria Institucional', role: 'Vicepresidente, Consultor & Desarrollador Principal', organization: 'Colectivo Comunitario de Egresados y Estudiantes de Psicología (CCOMUNES)', summary: 'Dirección institucional, diseño de programas formativos y creación de todo su ecosistema digital (Portal Web SSG 100/100 Lighthouse y Aula Virtual).' },
+    { id: 'ccomunes-vp', domain: 'social', period: 'Trayectoria Institucional', role: 'Vicepresidente, Consultor & Desarrollador Principal', organization: 'Colectivo Comunitario de Egresados y Estudiantes de Psicología (CCOMUNES)', summary: 'Dirección institucional, fortalecimiento comunitario, diseño de programas formativos y creación de su ecosistema digital (Portal Web SSG 100/100 y Aula Virtual).' },
+    { id: 'neuro-clinica', domain: 'mind', period: 'Práctica Psicológica & Neurocognitiva', role: 'Psicólogo · Estimulación Neurocognitiva y Cambio de Actitudes', organization: 'Consulta Privada · DIRESA Ayacucho · Organización Educativa TRILCE', summary: 'Orientación psicológica individual y familiar, prevención del deterioro cognitivo e intervenciones de cambio de actitudes y hábitos basadas en Neurociencias (UNMSM / UPCH).' },
     { id: 'fisio-sp', domain: 'health', period: '2023 – 2026', role: 'Técnico en Fisioterapia y Rehabilitación · Masoterapia Integral', organization: 'Instituto San Pablo', summary: 'Atención en rehabilitación física y deportiva, masoterapia terapéutica, descontracturante y programas de salud corporal.' },
-    { id: 'world-vision', domain: 'mind', period: 'Consultoría', role: 'Consultor Independiente de Evidencias', organization: 'World Vision Perú', summary: 'Revisión sistemática de evidencias sobre empleo juvenil y desarrollo de habilidades para la vida.' },
-    { id: 'montreal', domain: 'mind', period: 'Pasantía Internacional', role: 'Pasante Internacional en Inserción Juvenil', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montreal, Canadá · Oxfam Quebec)', summary: 'Acompañamiento psicosocial y estrategias de empleabilidad juvenil en entorno francófono e intercultural.' },
-    { id: 'clinical-ceaal', domain: 'mind', period: 'Experiencia Clínica y Educativa', role: 'Psicólogo Clínico y Comunitario · Miembro CEAAL', organization: 'DIRESA Ayacucho · Organización Educativa TRILCE · Grupo Educación para la Paz (CEAAL)', summary: 'Intervención clínica, comunitaria y promoción de cultura de paz y convivencia escolar.' }
+    { id: 'world-vision', domain: 'social', period: 'Consultoría', role: 'Consultor Independiente de Evidencias', organization: 'World Vision Perú', summary: 'Revisión sistemática de evidencias sobre empleo juvenil, políticas sociales y desarrollo de habilidades para la vida.' },
+    { id: 'montreal', domain: 'social', period: 'Pasantía Internacional', role: 'Pasante Internacional en Inserción Juvenil', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montreal, Canadá · Oxfam Quebec)', summary: 'Acompañamiento psicosocial y estrategias de empleabilidad juvenil en entorno francófono e intercultural.' }
   ],
   en: [
-    { id: 'alternativa', domain: 'mind', period: '2015 – Present', role: 'MEL Lead & Psychological Advisor', organization: 'Alternativa - Center for Social Research and Popular Education', summary: 'Over 11 years designing, monitoring, and evaluating social projects, managing statistical databases (SPSS / Advanced Excel), and facilitating group processes.' },
+    { id: 'alternativa', domain: 'social', period: '2015 – Present', role: 'MEL Lead & Psychosocial Advisor', organization: 'Alternativa - Center for Social Research and Popular Education', summary: 'Over 11 years designing, monitoring, and evaluating social projects, strengthening community organizations, and managing databases (SPSS / Advanced Excel).' },
     { id: 'isil-tech', domain: 'tech', period: '2023 – Present', role: 'Software Development Tech. & Systems Engineering Student', organization: 'ISIL / Escuela ISIL', summary: 'Full-Stack web applications and digital platforms built with Vue 3, Vite, TypeScript, Angular CLI, Python, Kotlin, and Microsoft SQL Server.' },
-    { id: 'ccomunes-vp', domain: 'mind', period: 'Institutional Leadership', role: 'Vice President, Consultant & Lead Developer', organization: 'Community Collective of Psychology Graduates and Students (CCOMUNES)', summary: 'Institutional leadership, training program design, and full engineering of its digital ecosystem (100/100 Lighthouse SSG Web Portal & Virtual Classroom).' },
+    { id: 'ccomunes-vp', domain: 'social', period: 'Institutional Leadership', role: 'Vice President, Consultant & Lead Developer', organization: 'Community Collective of Psychology Graduates and Students (CCOMUNES)', summary: 'Institutional leadership, community strengthening, training design, and full engineering of its digital ecosystem (100/100 Lighthouse SSG Portal & Virtual Classroom).' },
+    { id: 'neuro-clinica', domain: 'mind', period: 'Psychological & Neurocognitive Practice', role: 'Psychologist · Neurocognitive Stimulation & Attitude Change', organization: 'Private Practice · DIRESA Ayacucho · TRILCE Educational Organization', summary: 'Individual and family counseling, cognitive decline prevention, and neuroscience-informed attitude and habit change interventions (UNMSM / UPCH).' },
     { id: 'fisio-sp', domain: 'health', period: '2023 – 2026', role: 'Physiotherapy & Rehabilitation Tech. · Integral Massage Therapy', organization: 'Instituto San Pablo', summary: 'Physical and sports rehabilitation, therapeutic deep-tissue massage, and holistic body wellness programs.' },
-    { id: 'world-vision', domain: 'mind', period: 'Consultancy', role: 'Independent Evidence Consultant', organization: 'World Vision Peru', summary: 'Systematic evidence review on youth employment and life-skills development.' },
-    { id: 'montreal', domain: 'mind', period: 'International Internship', role: 'International Youth Employment Intern', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montreal, Canada · Oxfam Quebec)', summary: 'Psychosocial support and youth employability strategies in a Francophone, intercultural environment.' },
-    { id: 'clinical-ceaal', domain: 'mind', period: 'Clinical & Educational Experience', role: 'Clinical & Community Psychologist · CEAAL Member', organization: 'DIRESA Ayacucho · TRILCE Educational Organization · Peace Education Group (CEAAL)', summary: 'Clinical and community intervention, peacebuilding culture, and school coexistence.' }
+    { id: 'world-vision', domain: 'social', period: 'Consultancy', role: 'Independent Evidence Consultant', organization: 'World Vision Peru', summary: 'Systematic evidence review on youth employment, social policy, and life-skills development.' },
+    { id: 'montreal', domain: 'social', period: 'International Internship', role: 'International Youth Employment Intern', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montreal, Canada · Oxfam Quebec)', summary: 'Psychosocial support and youth employability strategies in a Francophone, intercultural environment.' }
   ],
   fr: [
-    { id: 'alternativa', domain: 'mind', period: '2015 – Présent', role: 'Responsable MEL & Conseiller Psychologique', organization: 'Alternativa - Centre de Recherche Sociale et d’Éducation Populaire', summary: 'Plus de 11 ans dans la formulation, le suivi et l’évaluation de projets sociaux, la gestion de bases de données (SPSS / Excel avancé) et l’animation de groupes.' },
+    { id: 'alternativa', domain: 'social', period: '2015 – Présent', role: 'Responsable MEL & Conseiller Psychosocial', organization: 'Alternativa - Centre de Recherche Sociale et d’Éducation Populaire', summary: 'Plus de 11 ans dans la formulation, le suivi et l’évaluation de projets sociaux, le renforcement communautaire et la gestion de bases de données (SPSS / Excel avancé).' },
     { id: 'isil-tech', domain: 'tech', period: '2023 – Présent', role: 'Tech. Développement Logiciel & Étudiant Ingénierie des Systèmes', organization: 'ISIL / Escuela ISIL', summary: 'Développement d’applications web Full-Stack avec Vue 3, Vite, TypeScript, Angular CLI, Python, Kotlin et Microsoft SQL Server.' },
-    { id: 'ccomunes-vp', domain: 'mind', period: 'Direction Institutionnelle', role: 'Vice-Président, Consultant & Développeur Principal', organization: 'Collectif Communautaire de Diplômés et Étudiants en Psychologie (CCOMUNES)', summary: 'Direction institutionnelle, conception de programmes de formation et création de tout l’écosystème numérique (Portail Web SSG 100/100 Lighthouse et Classe Virtuelle).' },
+    { id: 'ccomunes-vp', domain: 'social', period: 'Direction Institutionnelle', role: 'Vice-Président, Consultant & Développeur Principal', organization: 'Collectif Communautaire de Diplômés et Étudiants en Psychologie (CCOMUNES)', summary: 'Direction institutionnelle, renforcement communautaire, programmes de formation et création de l’écosystème numérique (Portail SSG 100/100 et Classe Virtuelle).' },
+    { id: 'neuro-clinica', domain: 'mind', period: 'Pratique Psychologique & Neurocognitive', role: 'Psychologue · Stimulation Neurocognitive et Changement d’Attitudes', organization: 'Consultation Privée · DIRESA Ayacucho · Organisation Éducative TRILCE', summary: 'Conseil psychologique individuel et familial, prévention du déclin cognitif et changement d’attitudes fondé sur les Neurosciences (UNMSM / UPCH).' },
     { id: 'fisio-sp', domain: 'health', period: '2023 – 2026', role: 'Tech. Physiothérapie et Rééducation · Massothérapie Intégrale', organization: 'Instituto San Pablo', summary: 'Rééducation physique et sportive, massothérapie thérapeutique et programmes de santé corporelle.' },
-    { id: 'world-vision', domain: 'mind', period: 'Consultation', role: 'Consultant Indépendant en Données Probantes', organization: 'World Vision Pérou', summary: 'Revue systématique des données probantes sur l’emploi des jeunes et les compétences de vie.' },
-    { id: 'montreal', domain: 'mind', period: 'Stage International', role: 'Stagiaire International en Insertion des Jeunes', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montréal, Canada · Oxfam Québec)', summary: 'Accompagnement psychosocial et stratégies d’employabilité des jeunes en milieu francophone et interculturel.' },
-    { id: 'clinical-ceaal', domain: 'mind', period: 'Expérience Clinique et Éducative', role: 'Psychologue Clinicien et Communautaire · Membre CEAAL', organization: 'DIRESA Ayacucho · Organisation Éducative TRILCE · Groupe Éducation à la Paix (CEAAL)', summary: 'Intervention clinique et communautaire, culture de paix et climat scolaire.' }
+    { id: 'world-vision', domain: 'social', period: 'Consultation', role: 'Consultant Indépendant en Données Probantes', organization: 'World Vision Pérou', summary: 'Revue systématique des données probantes sur l’emploi des jeunes, la politique sociale et les compétences de vie.' },
+    { id: 'montreal', domain: 'social', period: 'Stage International', role: 'Stagiaire International en Insertion des Jeunes', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montréal, Canada · Oxfam Québec)', summary: 'Accompagnement psychosocial et stratégies d’employabilité des jeunes en milieu francophone et interculturel.' }
   ],
   pt: [
-    { id: 'alternativa', domain: 'mind', period: '2015 – Atualidade', role: 'Responsável MEL & Assessor Psicológico', organization: 'Alternativa - Centro de Pesquisa Social e Educação Popular', summary: 'Mais de 11 anos formulando, monitorando e avaliando projetos sociais, gerenciando bancos de dados (SPSS / Excel Avançado) e facilitando processos grupais.' },
+    { id: 'alternativa', domain: 'social', period: '2015 – Atualidade', role: 'Responsável MEL & Assessor Psicossocial', organization: 'Alternativa - Centro de Pesquisa Social e Educação Popular', summary: 'Mais de 11 anos formulando, monitorando e avaliando projetos sociais, fortalecendo organizações comunitárias e gerenciando bancos de dados (SPSS / Excel Avançado).' },
     { id: 'isil-tech', domain: 'tech', period: '2023 – Atualidade', role: 'Téc. em Desenvolvimento de Software & Estudante de Engenharia de Sistemas', organization: 'ISIL / Escuela ISIL', summary: 'Desenvolvimento de aplicações web e plataformas Full-Stack com Vue 3, Vite, TypeScript, Angular CLI, Python, Kotlin e Microsoft SQL Server.' },
-    { id: 'ccomunes-vp', domain: 'mind', period: 'Trajetória Institucional', role: 'Vice-Presidente, Consultor & Desenvolvedor Principal', organization: 'Coletivo Comunitário de Egressos e Estudantes de Psicologia (CCOMUNES)', summary: 'Direção institucional, criação de programas formativos e desenvolvimento de todo o ecossistema digital (Portal Web SSG 100/100 Lighthouse e Sala Virtual).' },
+    { id: 'ccomunes-vp', domain: 'social', period: 'Trajetória Institucional', role: 'Vice-Presidente, Consultor & Desenvolvedor Principal', organization: 'Coletivo Comunitário de Egressos e Estudantes de Psicologia (CCOMUNES)', summary: 'Direção institucional, fortalecimento comunitário, criação de programas formativos e desenvolvimento do ecossistema digital (Portal SSG 100/100 e Sala Virtual).' },
+    { id: 'neuro-clinica', domain: 'mind', period: 'Prática Psicológica & Neurocognitiva', role: 'Psicólogo · Estimulação Neurocognitiva e Mudança de Atitudes', organization: 'Consultório Privado · DIRESA Ayacucho · Organização Educativa TRILCE', summary: 'Aconselhamento psicológico individual e familiar, prevenção do declínio cognitivo e intervenções de mudança de atitudes baseadas em Neurociências (UNMSM / UPCH).' },
     { id: 'fisio-sp', domain: 'health', period: '2023 – 2026', role: 'Téc. em Fisioterapia e Reabilitação · Massoterapia Integral', organization: 'Instituto San Pablo', summary: 'Atendimento em reabilitação física e esportiva, massoterapia terapêutica e programas de saúde corporal.' },
-    { id: 'world-vision', domain: 'mind', period: 'Consultoria', role: 'Consultor Independente de Evidências', organization: 'World Vision Peru', summary: 'Revisão sistemática de evidências sobre emprego juvenil e desenvolvimento de habilidades para a vida.' },
-    { id: 'montreal', domain: 'mind', period: 'Estágio Internacional', role: 'Estagiário Internacional em Inserção Juvenil', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montreal, Canadá · Oxfam Quebec)', summary: 'Acompanhamento psicossocial e estratégias de empregabilidade juvenil em ambiente francófono e intercultural.' },
-    { id: 'clinical-ceaal', domain: 'mind', period: 'Experiência Clínica e Educativa', role: 'Psicólogo Clínico e Comunitário · Membro CEAAL', organization: 'DIRESA Ayacucho · Organização Educativa TRILCE · Grupo Educação para a Paz (CEAAL)', summary: 'Intervenção clínica e comunitária, promoção da cultura de paz e convivência escolar.' }
+    { id: 'world-vision', domain: 'social', period: 'Consultoria', role: 'Consultor Independente de Evidências', organization: 'World Vision Peru', summary: 'Revisão sistemática de evidências sobre emprego juvenil, políticas sociais e desenvolvimento de habilidades para a vida.' },
+    { id: 'montreal', domain: 'social', period: 'Estágio Internacional', role: 'Estagiário Internacional em Inserção Juvenil', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montreal, Canadá · Oxfam Quebec)', summary: 'Acompanhamento psicossocial e estratégias de empregabilidade juvenil em ambiente francófono e intercultural.' }
   ]
 }
 
@@ -255,24 +255,33 @@ export const SERVICES_I18N = {
   es: [
     {
       id: 'tech', number: '01', title: 'Tecnología, Datos & Presencia Digital', shortTitle: 'Tech, Datos & SEO',
-      description: 'Ingeniería web de alto rendimiento, sistemas de monitoreo MEL y visibilidad orgánica.',
+      description: 'Ingeniería web de alto rendimiento, sistemas de datos y visibilidad orgánica.',
       services: [
         { id: 'dev-web', name: 'Desarrollo de Software y Aplicaciones Web a Medida', tagline: 'Arquitecturas modernas con 100/100 en Google Lighthouse.', deliverables: ['Desarrollo Full-Stack en Vue 3, TypeScript, Python, Kotlin y SQL Server', 'Prerenderizado estático (SSG), PWA y optimización extrema de velocidad', 'Integración de Web Services API y despliegue continuo'], idealFor: 'Empresas, instituciones, startups y marcas personales.' },
-        { id: 'mel-data', name: 'Consultoría MEL & Gestión de Bases de Datos', tagline: 'Monitoreo, Evaluación, Sistematización y análisis estadístico.', deliverables: ['Diseño de marcos lógicos, indicadores y sistemas MEL', 'Procesamiento y análisis en SPSS, Python y Excel Avanzado', 'Sistematización de proyectos sociales e informes de impacto'], idealFor: 'ONGs, cooperación internacional, entidades públicas e investigadores.' },
+        { id: 'data-analytics', name: 'Gestión de Bases de Datos y Análisis Estadístico', tagline: 'Procesamiento cuantitativo y dashboards para toma de decisiones.', deliverables: ['Limpieza, estructuración y análisis estadístico en SPSS, Python y SQL', 'Automatización de reportes e indicadores clave en Excel Avanzado', 'Integración de flujos de datos para investigación y gestión'], idealFor: 'Investigadores, empresas, ONGs y equipos técnicos.' },
         { id: 'seo-redes', name: 'Creación de Redes Sociales, Identidad Digital y SEO', tagline: 'Posicionamiento en buscadores e inteligencia artificial.', deliverables: ['Auditoría SEO técnico, datos estructurados JSON-LD, sitemap y llms.txt', 'Creación y optimización profesional de redes sociales y marca digital', 'Estrategia de visibilidad web para captar clientes reales'], idealFor: 'Consultorios, profesionales independientes y negocios.' }
       ]
     },
     {
-      id: 'mind', number: '02', title: 'Psicología, Neurociencias & Talleres', shortTitle: 'Psicología & Neuro',
+      id: 'mind', number: '02', title: 'Psicología, Estimulación Neurocognitiva & Cambio de Actitudes', shortTitle: 'Psicología & Neuro',
       description: 'Intervención sustentada en Psicología (UNMSM) y Neurociencias (UNMSM / UPCH).',
       services: [
         { id: 'consejeria', name: 'Orientación y Consejería Psicológica', tagline: 'Atención Individual, de Pareja y Familia con rigor y calidez.', deliverables: ['Acompañamiento emocional, gestión del estrés y toma de decisiones', 'Orientación en dinámica familiar y comunicación de pareja', 'Modalidad presencial en Lima o atención virtual internacional'], idealFor: 'Jóvenes, adultos, parejas y familias.' },
-        { id: 'neuro-prevencion', name: 'Talleres de Prevención del Deterioro Cognitivo', tagline: 'Estimulación neurocognitiva basada en Neurociencias.', deliverables: ['Evaluación funcional de atención, memoria y funciones ejecutivas', 'Ejercicios prácticos de reserva cognitiva y neuroplasticidad', 'Programas individuales o grupales para adultos y adultos mayores'], idealFor: 'Adultos mayores, centros especializados y familias.' },
-        { id: 'talleres-socioeducativos', name: 'Talleres Formativos y Socioeducativos', tagline: 'Para Niños, Adolescentes y Jóvenes.', deliverables: ['Habilidades sociales, inteligencia emocional y proyecto de vida', 'Prevención de riesgos y cultura de paz y convivencia', 'Metodología participativa con evaluación de resultados'], idealFor: 'Instituciones educativas, municipalidades y organizaciones juveniles.' }
+        { id: 'neuro-prevencion', name: 'Estimulación Neurocognitiva y Prevención del Deterioro', tagline: 'Entrenamiento cerebral basado en Neurociencias.', deliverables: ['Evaluación funcional de atención, memoria y funciones ejecutivas', 'Ejercicios prácticos de reserva cognitiva y neuroplasticidad', 'Programas individuales o grupales para adultos y adultos mayores'], idealFor: 'Adultos mayores, centros especializados y familias.' },
+        { id: 'cambio-actitudes', name: 'Programas y Talleres de Cambio de Actitudes y Hábitos', tagline: 'Neurociencia conductual aplicada a la transformación personal y grupal.', deliverables: ['Diseño de intervenciones para modificar creencias, sesgos y hábitos', 'Estrategias de autorregulación emocional, motivación y adherencia', 'Talleres prácticos para equipos, instituciones educativas y público general'], idealFor: 'Instituciones educativas, organizaciones y personas en proceso de cambio.' }
       ]
     },
     {
-      id: 'health', number: '03', title: 'Fisioterapia, Rehabilitación & Bienestar Corporal', shortTitle: 'Fisio & Bienestar',
+      id: 'social', number: '03', title: 'Psicología Social, Proyectos Sociales & Fortalecimiento Comunitario', shortTitle: 'Proyectos & Comunidad',
+      description: 'Gestión basada en Maestría en Política Social (UNMSM) y 11+ años de experiencia MEL.',
+      services: [
+        { id: 'mel-proyectos', name: 'Diseño, Monitoreo y Evaluación de Proyectos Sociales (MEL)', tagline: 'Gestión basada en evidencia e impacto medible.', deliverables: ['Formulación de proyectos sociales, marcos lógicos y teorías de cambio', 'Diseño de sistemas MEL, líneas de base, evaluación de proceso e impacto', 'Sistematización de experiencias e informes técnicos para cooperación'], idealFor: 'ONGs, cooperación internacional, municipalidades y fundaciones.' },
+        { id: 'fortalecimiento-comunitario', name: 'Fortalecimiento Comunitario y Desarrollo Organizacional', tagline: 'Acompañamiento psicosocial participativo en territorio.', deliverables: ['Diagnósticos participativos y mapeo de actores comunitarios', 'Fortalecimiento de liderazgos locales, redes y organizaciones de base', 'Facilitación de procesos grupales, diálogo y cohesión social'], idealFor: 'Organizaciones comunitarias, gobiernos locales y programas sociales.' },
+        { id: 'talleres-socioeducativos', name: 'Talleres Socioeducativos y Cultura de Paz', tagline: 'Para Niños, Adolescentes y Jóvenes.', deliverables: ['Habilidades para la vida, ciudadanía, empleabilidad juvenil y proyecto de vida', 'Prevención de violencias, convivencia democrática y cultura de paz', 'Metodología participativa con evaluación de resultados'], idealFor: 'Escuelas, municipalidades, colectivos y programas juveniles.' }
+      ]
+    },
+    {
+      id: 'health', number: '04', title: 'Fisioterapia, Rehabilitación & Bienestar Corporal', shortTitle: 'Fisio & Bienestar',
       description: 'Atención especializada como Técnico en Fisioterapia y Rehabilitación y Masoterapia Integral.',
       services: [
         { id: 'rehab-fisica', name: 'Rehabilitación Física y Deportiva', tagline: 'Recuperación funcional, alivio del dolor y readaptación.', deliverables: ['Evaluación postural, articular y funcional personalizada', 'Tratamiento de lumbalgias, cervicalgias, contracturas y lesiones deportivas', 'Plan de ejercicios terapéuticos y fortalecimiento progresivo'], idealFor: 'Deportistas, personas con dolor musculoesquelético o post-lesión.' },
@@ -281,7 +290,7 @@ export const SERVICES_I18N = {
       ]
     },
     {
-      id: 'visual', number: '04', title: 'Producción Visual', shortTitle: 'Fotografía Digital',
+      id: 'visual', number: '05', title: 'Producción Visual', shortTitle: 'Fotografía Digital',
       description: 'Registro visual profesional con sensibilidad estética y narrativa documental.',
       services: [
         { id: 'foto-digital', name: 'Fotografía Digital (Retrato, Eventos y Contenido)', tagline: 'Imágenes auténticas que comunican confianza y profesionalismo.', deliverables: ['Sesiones de retrato profesional y marca personal', 'Cobertura fotográfica de eventos institucionales, talleres y proyectos', 'Producción visual optimizada para sitios web y redes sociales'], idealFor: 'Profesionales, instituciones, eventos culturales y emprendimientos.' }
@@ -291,24 +300,33 @@ export const SERVICES_I18N = {
   en: [
     {
       id: 'tech', number: '01', title: 'Technology, Data & Digital Presence', shortTitle: 'Tech, Data & SEO',
-      description: 'High-performance web engineering, MEL monitoring systems, and organic visibility.',
+      description: 'High-performance web engineering, data systems, and organic visibility.',
       services: [
         { id: 'dev-web', name: 'Custom Software & Web Application Development', tagline: 'Modern architectures scoring 100/100 on Google Lighthouse.', deliverables: ['Full-Stack development in Vue 3, TypeScript, Python, Kotlin, and SQL Server', 'Static prerendering (SSG), PWA, and extreme speed optimization', 'Web Services API integration and CI/CD deployment'], idealFor: 'Companies, institutions, startups, and personal brands.' },
-        { id: 'mel-data', name: 'MEL Consulting & Database Management', tagline: 'Monitoring, Evaluation, Systematization & statistical analysis.', deliverables: ['Design of logical frameworks, indicators, and MEL systems', 'Data processing and analysis in SPSS, Python, and Advanced Excel', 'Social project systematization and impact reports'], idealFor: 'NGOs, international cooperation, public entities, and researchers.' },
+        { id: 'data-analytics', name: 'Database Management & Statistical Analysis', tagline: 'Quantitative data processing and decision-making dashboards.', deliverables: ['Data cleaning, structuring, and statistical analysis in SPSS, Python, and SQL', 'Automated reporting and KPI tracking in Advanced Excel', 'Data pipeline integration for research and operations'], idealFor: 'Researchers, companies, NGOs, and technical teams.' },
         { id: 'seo-redes', name: 'Social Media Setup, Digital Identity & SEO', tagline: 'Search engine and AI discoverability.', deliverables: ['Technical SEO audits, JSON-LD structured data, sitemap, and llms.txt', 'Professional creation and optimization of social media profiles', 'Web visibility strategy to attract real clients'], idealFor: 'Clinics, independent professionals, and businesses.' }
       ]
     },
     {
-      id: 'mind', number: '02', title: 'Psychology, Neurosciences & Workshops', shortTitle: 'Psychology & Neuro',
+      id: 'mind', number: '02', title: 'Psychology, Neurocognitive Stimulation & Attitude Change', shortTitle: 'Psychology & Neuro',
       description: 'Evidence-based practice grounded in Psychology (UNMSM) and Neurosciences (UNMSM / UPCH).',
       services: [
         { id: 'consejeria', name: 'Psychological Guidance & Counseling', tagline: 'Individual, Couples & Family support with rigor and warmth.', deliverables: ['Emotional support, stress management, and decision-making', 'Guidance in family dynamics and couples communication', 'In-person in Lima or international remote sessions'], idealFor: 'Youth, adults, couples, and families.' },
-        { id: 'neuro-prevencion', name: 'Cognitive Decline Prevention Workshops', tagline: 'Neurocognitive stimulation grounded in Neuroscience.', deliverables: ['Functional assessment of attention, memory, and executive functions', 'Practical exercises for cognitive reserve and neuroplasticity', 'Individual or group programs for adults and older adults'], idealFor: 'Older adults, specialized centers, and families.' },
-        { id: 'talleres-socioeducativos', name: 'Educational & Socio-Educational Workshops', tagline: 'For Children, Adolescents & Youth.', deliverables: ['Social skills, emotional intelligence, and life planning', 'Risk prevention and culture of peace', 'Participatory methodology with outcome evaluation'], idealFor: 'Schools, municipalities, and youth organizations.' }
+        { id: 'neuro-prevencion', name: 'Neurocognitive Stimulation & Cognitive Decline Prevention', tagline: 'Brain training grounded in Neuroscience.', deliverables: ['Functional assessment of attention, memory, and executive functions', 'Practical exercises for cognitive reserve and neuroplasticity', 'Individual or group programs for adults and older adults'], idealFor: 'Older adults, specialized centers, and families.' },
+        { id: 'cambio-actitudes', name: 'Attitude & Habit Change Programs and Workshops', tagline: 'Behavioral neuroscience applied to personal and group transformation.', deliverables: ['Interventions designed to reshape beliefs, cognitive biases, and habits', 'Strategies for emotional self-regulation, motivation, and adherence', 'Practical workshops for teams, schools, and general public'], idealFor: 'Educational institutions, organizations, and individuals in transition.' }
       ]
     },
     {
-      id: 'health', number: '03', title: 'Physiotherapy, Rehabilitation & Body Wellness', shortTitle: 'Physio & Wellness',
+      id: 'social', number: '03', title: 'Social Psychology, Social Projects & Community Strengthening', shortTitle: 'Social & Community',
+      description: 'Grounded in M.A. in Social Policy (UNMSM) and 11+ years of MEL experience.',
+      services: [
+        { id: 'mel-proyectos', name: 'Social Project Design, Monitoring & Evaluation (MEL)', tagline: 'Evidence-based management and measurable social impact.', deliverables: ['Social project formulation, logical frameworks, and theories of change', 'MEL systems design, baselines, process and impact evaluations', 'Systematization of field learnings and technical reports'], idealFor: 'NGOs, international cooperation, municipalities, and foundations.' },
+        { id: 'fortalecimiento-comunitario', name: 'Community Strengthening & Organizational Development', tagline: 'Participatory psychosocial support in territories and organizations.', deliverables: ['Participatory diagnostics and community stakeholder mapping', 'Strengthening local leadership, networks, and grassroots organizations', 'Group facilitation, dialogue, and social cohesion processes'], idealFor: 'Community organizations, local governments, and social programs.' },
+        { id: 'talleres-socioeducativos', name: 'Socio-Educational Workshops & Culture of Peace', tagline: 'For Children, Adolescents & Youth.', deliverables: ['Life skills, citizenship, youth employability, and life planning', 'Violence prevention, democratic coexistence, and peacebuilding', 'Participatory methodology with outcome evaluation'], idealFor: 'Schools, municipalities, youth collectives, and social programs.' }
+      ]
+    },
+    {
+      id: 'health', number: '04', title: 'Physiotherapy, Rehabilitation & Body Wellness', shortTitle: 'Physio & Wellness',
       description: 'Specialized care as a Physiotherapy & Rehabilitation Technician and Integral Massage Therapist.',
       services: [
         { id: 'rehab-fisica', name: 'Physical & Sports Rehabilitation', tagline: 'Functional recovery, pain relief, and physical reconditioning.', deliverables: ['Personalized postural, joint, and functional evaluation', 'Treatment of lower back pain, neck tension, contractures, and sports injuries', 'Progressive therapeutic exercise and strengthening plans'], idealFor: 'Athletes, individuals with musculoskeletal pain, or post-injury recovery.' },
@@ -317,7 +335,7 @@ export const SERVICES_I18N = {
       ]
     },
     {
-      id: 'visual', number: '04', title: 'Visual Production', shortTitle: 'Digital Photography',
+      id: 'visual', number: '05', title: 'Visual Production', shortTitle: 'Digital Photography',
       description: 'Professional visual storytelling with aesthetic sensitivity and documentary rigor.',
       services: [
         { id: 'foto-digital', name: 'Digital Photography (Portraits, Events & Content)', tagline: 'Authentic imagery communicating trust and professionalism.', deliverables: ['Executive portraits and personal branding sessions', 'Photographic coverage of institutional events, workshops, and projects', 'Web and social media optimized visual assets'], idealFor: 'Professionals, institutions, cultural events, and businesses.' }
@@ -327,24 +345,33 @@ export const SERVICES_I18N = {
   fr: [
     {
       id: 'tech', number: '01', title: 'Technologie, Données & Présence Numérique', shortTitle: 'Tech, Données & SEO',
-      description: 'Ingénierie web haute performance, systèmes de suivi MEL et visibilité organique.',
+      description: 'Ingénierie web haute performance, systèmes de données et visibilité organique.',
       services: [
         { id: 'dev-web', name: 'Développement de Logiciels et Applications Web sur Mesure', tagline: 'Architectures modernes atteignant 100/100 sur Google Lighthouse.', deliverables: ['Développement Full-Stack en Vue 3, TypeScript, Python, Kotlin et SQL Server', 'Pré-rendu statique (SSG), PWA et optimisation extrême de vitesse', 'Intégration d’API Web Services et déploiement continu'], idealFor: 'Entreprises, institutions, startups et marques personnelles.' },
-        { id: 'mel-data', name: 'Conseil MEL & Gestion de Bases de Données', tagline: 'Suivi, Évaluation, Systématisation et analyse statistique.', deliverables: ['Conception de cadres logiques, indicateurs et systèmes MEL', 'Traitement et analyse sous SPSS, Python et Excel avancé', 'Systématisation de projets sociaux et rapports d’impact'], idealFor: 'ONG, coopération internationale, organismes publics et chercheurs.' },
+        { id: 'data-analytics', name: 'Gestion de Bases de Données et Analyse Statistique', tagline: 'Traitement quantitatif et tableaux de bord décisionnels.', deliverables: ['Nettoyage, structuration et analyse statistique sous SPSS, Python et SQL', 'Automatisation de rapports et indicateurs sous Excel avancé', 'Intégration de flux de données pour la recherche et la gestion'], idealFor: 'Chercheurs, entreprises, ONG et équipes techniques.' },
         { id: 'seo-redes', name: 'Création de Réseaux Sociaux, Identité Numérique & SEO', tagline: 'Référencement sur moteurs de recherche et IA.', deliverables: ['Audit SEO technique, données structurées JSON-LD, sitemap et llms.txt', 'Création et optimisation professionnelle de réseaux sociaux', 'Stratégie de visibilité web pour attirer des clients réels'], idealFor: 'Cabinets, indépendants et entreprises.' }
       ]
     },
     {
-      id: 'mind', number: '02', title: 'Psychologie, Neurosciences & Ateliers', shortTitle: 'Psychologie & Neuro',
+      id: 'mind', number: '02', title: 'Psychologie, Stimulation Neurocognitive & Changement d’Attitudes', shortTitle: 'Psychologie & Neuro',
       description: 'Intervention fondée sur la Psychologie (UNMSM) et les Neurosciences (UNMSM / UPCH).',
       services: [
         { id: 'consejeria', name: 'Orientation et Conseil Psychologique', tagline: 'Accompagnement Individuel, de Couple et Familial.', deliverables: ['Soutien émotionnel, gestion du stress et prise de décision', 'Orientation en dynamique familiale et communication de couple', 'Séances en présentiel à Lima ou en téléconsultation internationale'], idealFor: 'Jeunes, adultes, couples et familles.' },
-        { id: 'neuro-prevencion', name: 'Ateliers de Prévention du Déclin Cognitif', tagline: 'Stimulation neurocognitive basée sur les Neurosciences.', deliverables: ['Évaluation fonctionnelle de l’attention, de la mémoire et des fonctions exécutives', 'Exercices pratiques de réserve cognitive et neuroplasticité', 'Programmes individuels ou collectifs pour adultes et seniors'], idealFor: 'Seniors, centres spécialisés et familles.' },
-        { id: 'talleres-socioeducativos', name: 'Ateliers Formatifs et Socio-éducatifs', tagline: 'Pour Enfants, Adolescents et Jeunes.', deliverables: ['Compétences sociales, intelligence émotionnelle et projet de vie', 'Prévention des risques et culture de paix', 'Méthodologie participative avec évaluation des résultats'], idealFor: 'Établissements scolaires, municipalités et organisations de jeunesse.' }
+        { id: 'neuro-prevencion', name: 'Stimulation Neurocognitive et Prévention du Déclin', tagline: 'Entraînement cérébral basé sur les Neurosciences.', deliverables: ['Évaluation fonctionnelle de l’attention, de la mémoire et des fonctions exécutives', 'Exercices pratiques de réserve cognitive et neuroplasticité', 'Programmes individuels ou collectifs pour adultes et seniors'], idealFor: 'Seniors, centres spécialisés et familles.' },
+        { id: 'cambio-actitudes', name: 'Programmes et Ateliers de Changement d’Attitudes et d’Habitudes', tagline: 'Neurosciences comportementales appliquées à la transformation personnelle et collective.', deliverables: ['Interventions pour faire évoluer croyances, biais cognitifs et habitudes', 'Stratégies d’autorégulation émotionnelle, motivation et adhésion', 'Ateliers pratiques pour équipes, écoles et grand public'], idealFor: 'Établissements scolaires, organisations et personnes en transition.' }
       ]
     },
     {
-      id: 'health', number: '03', title: 'Physiothérapie, Rééducation & Bien-être Corporel', shortTitle: 'Physio & Bien-être',
+      id: 'social', number: '03', title: 'Psychologie Sociale, Projets Sociaux & Renforcement Communautaire', shortTitle: 'Projets & Communauté',
+      description: 'Basé sur un Master en Politique Sociale (UNMSM) et 11+ ans d’expérience MEL.',
+      services: [
+        { id: 'mel-proyectos', name: 'Conception, Suivi et Évaluation de Projets Sociaux (MEL)', tagline: 'Gestion fondée sur les preuves et impact mesurable.', deliverables: ['Formulation de projets sociaux, cadres logiques et théories du changement', 'Conception de systèmes MEL, études de base, évaluation de processus et d’impact', 'Capitalisation d’expériences et rapports techniques pour bailleurs'], idealFor: 'ONG, coopération internationale, municipalités et fondations.' },
+        { id: 'fortalecimiento-comunitario', name: 'Renforcement Communautaire et Développement Organisationnel', tagline: 'Accompagnement psychosocial participatif sur le terrain.', deliverables: ['Diagnostics participatifs et cartographie des acteurs communautaires', 'Renforcement des leaderships locaux, réseaux et organisations de base', 'Animation de processus collectifs, dialogue et cohésion sociale'], idealFor: 'Organisations communautaires, collectivités locales et programmes sociaux.' },
+        { id: 'talleres-socioeducativos', name: 'Ateliers Socio-éducatifs et Culture de Paix', tagline: 'Pour Enfants, Adolescents et Jeunes.', deliverables: ['Compétences de vie, citoyenneté, employabilité des jeunes et projet de vie', 'Prévention des violences, vivre-ensemble démocratique et culture de paix', 'Méthodologie participative avec évaluation des résultats'], idealFor: 'Écoles, municipalités, collectifs et programmes jeunesse.' }
+      ]
+    },
+    {
+      id: 'health', number: '04', title: 'Physiothérapie, Rééducation & Bien-être Corporel', shortTitle: 'Physio & Bien-être',
       description: 'Soins spécialisés en Physiothérapie, Rééducation et Massothérapie Intégrale.',
       services: [
         { id: 'rehab-fisica', name: 'Rééducation Physique et Sportive', tagline: 'Récupération fonctionnelle, soulagement de la douleur et réadaptation.', deliverables: ['Bilan postural, articulaire et fonctionnel personnalisé', 'Traitement des lombalgies, cervicalgies, contractures et blessures sportives', 'Programme d’exercices thérapeutiques et renforcement progressif'], idealFor: 'Sportifs, personnes souffrant de douleurs musculo-squelettiques.' },
@@ -353,7 +380,7 @@ export const SERVICES_I18N = {
       ]
     },
     {
-      id: 'visual', number: '04', title: 'Production Visuelle', shortTitle: 'Photographie Numérique',
+      id: 'visual', number: '05', title: 'Production Visuelle', shortTitle: 'Photographie Numérique',
       description: 'Reportage visuel professionnel alliant sensibilité esthétique et rigueur documentaire.',
       services: [
         { id: 'foto-digital', name: 'Photographie Numérique (Portrait, Événements & Contenu)', tagline: 'Des images authentiques qui inspirent confiance et professionnalisme.', deliverables: ['Séances de portrait professionnel et marque personnelle', 'Couverture photographique d’événements institutionnels et ateliers', 'Production visuelle optimisée pour sites web et réseaux sociaux'], idealFor: 'Professionnels, institutions, événements culturels et entreprises.' }
@@ -363,24 +390,33 @@ export const SERVICES_I18N = {
   pt: [
     {
       id: 'tech', number: '01', title: 'Tecnologia, Dados & Presença Digital', shortTitle: 'Tech, Dados & SEO',
-      description: 'Engenharia web de alto desempenho, sistemas de monitoramento MEL e visibilidade orgânica.',
+      description: 'Engenharia web de alto desempenho, sistemas de dados e visibilidade orgânica.',
       services: [
         { id: 'dev-web', name: 'Desenvolvimento de Software e Aplicações Web Sob Medida', tagline: 'Arquiteturas modernas com 100/100 no Google Lighthouse.', deliverables: ['Desenvolvimento Full-Stack em Vue 3, TypeScript, Python, Kotlin e SQL Server', 'Pré-renderização estática (SSG), PWA e otimização extrema de velocidade', 'Integração de APIs Web Services e implantação contínua'], idealFor: 'Empresas, instituições, startups e marcas pessoais.' },
-        { id: 'mel-data', name: 'Consultoria MEL & Gestão de Bancos de Dados', tagline: 'Monitoramento, Avaliação, Sistematização e análise estatística.', deliverables: ['Elaboração de marcos lógicos, indicadores e sistemas MEL', 'Processamento e análise em SPSS, Python e Excel Avançado', 'Sistematização de projetos sociais e relatórios de impacto'], idealFor: 'ONGs, cooperação internacional, órgãos públicos e pesquisadores.' },
+        { id: 'data-analytics', name: 'Gestão de Bancos de Dados e Análise Estatística', tagline: 'Processamento quantitativo e painéis para tomada de decisão.', deliverables: ['Limpeza, estruturação e análise estatística em SPSS, Python e SQL', 'Automatização de relatórios e indicadores-chave em Excel Avançado', 'Integração de fluxos de dados para pesquisa e gestão'], idealFor: 'Pesquisadores, empresas, ONGs e equipes técnicas.' },
         { id: 'seo-redes', name: 'Criação de Redes Sociais, Identidade Digital e SEO', tagline: 'Posicionamento em buscadores e inteligência artificial.', deliverables: ['Auditoria de SEO técnico, dados estruturados JSON-LD, sitemap e llms.txt', 'Criação e otimização profissional de redes sociais e marca digital', 'Estratégia de visibilidade web para atrair clientes reais'], idealFor: 'Consultórios, profissionais autônomos e empresas.' }
       ]
     },
     {
-      id: 'mind', number: '02', title: 'Psicologia, Neurociências & Workshops', shortTitle: 'Psicologia & Neuro',
+      id: 'mind', number: '02', title: 'Psicologia, Estimulação Neurocognitiva & Mudança de Atitudes', shortTitle: 'Psicologia & Neuro',
       description: 'Intervenção fundamentada em Psicologia (UNMSM) e Neurociências (UNMSM / UPCH).',
       services: [
         { id: 'consejeria', name: 'Orientação e Aconselhamento Psicológico', tagline: 'Atendimento Individual, de Casal e Família com rigor e acolhimento.', deliverables: ['Acompanhamento emocional, gestão do estresse e tomada de decisões', 'Orientação em dinâmica familiar e comunicação conjugal', 'Atendimento presencial em Lima ou online internacional'], idealFor: 'Jovens, adultos, casais e famílias.' },
-        { id: 'neuro-prevencion', name: 'Oficinas de Prevenção do Declínio Cognitivo', tagline: 'Estimulação neurocognitiva baseada em Neurociências.', deliverables: ['Avaliação funcional de atenção, memória e funções executivas', 'Exercícios práticos de reserva cognitiva e neuroplasticidade', 'Programas individuais ou em grupo para adultos e idosos'], idealFor: 'Idosos, centros especializados e famílias.' },
-        { id: 'talleres-socioeducativos', name: 'Oficinas Formativas e Socioeducativas', tagline: 'Para Crianças, Adolescentes e Jovens.', deliverables: ['Habilidades sociais, inteligência emocional e projeto de vida', 'Prevenção de riscos e cultura de paz e convivência', 'Metodologia participativa com avaliação de resultados'], idealFor: 'Escolas, prefeituras e organizações juvenis.' }
+        { id: 'neuro-prevencion', name: 'Estimulação Neurocognitiva e Prevenção do Declínio', tagline: 'Treinamento cerebral baseado em Neurociências.', deliverables: ['Avaliação funcional de atenção, memória e funções executivas', 'Exercícios práticos de reserva cognitiva e neuroplasticidade', 'Programas individuais ou em grupo para adultos e idosos'], idealFor: 'Idosos, centros especializados e famílias.' },
+        { id: 'cambio-actitudes', name: 'Programas e Oficinas de Mudança de Atitudes e Hábitos', tagline: 'Neurociência comportamental aplicada à transformação pessoal e grupal.', deliverables: ['Intervenções para ressignificar crenças, vieses cognitivos e hábitos', 'Estratégias de autorregulação emocional, motivação e adesão', 'Oficinas práticas para equipes, instituições de ensino e público geral'], idealFor: 'Instituições de ensino, organizações e pessoas em transição.' }
       ]
     },
     {
-      id: 'health', number: '03', title: 'Fisioterapia, Reabilitação & Bem-estar Corporal', shortTitle: 'Fisio & Bem-estar',
+      id: 'social', number: '03', title: 'Psicologia Social, Projetos Sociais & Fortalecimento Comunitário', shortTitle: 'Projetos & Comunidade',
+      description: 'Gestão baseada em Mestrado em Política Social (UNMSM) e 11+ anos de experiência MEL.',
+      services: [
+        { id: 'mel-proyectos', name: 'Elaboração, Monitoramento e Avaliação de Projetos Sociais (MEL)', tagline: 'Gestão baseada em evidências e impacto mensurável.', deliverables: ['Formulação de projetos sociais, marcos lógicos e teorias da mudança', 'Desenho de sistemas MEL, linhas de base, avaliação de processo e impacto', 'Sistematização de experiências e relatórios técnicos para cooperação'], idealFor: 'ONGs, cooperação internacional, prefeituras e fundações.' },
+        { id: 'fortalecimiento-comunitario', name: 'Fortalecimento Comunitário e Desenvolvimento Organizacional', tagline: 'Acompanhamento psicossocial participativo no território.', deliverables: ['Diagnósticos participativos e mapeamento de atores comunitários', 'Fortalecimento de lideranças locais, redes e organizações de base', 'Facilitação de processos grupais, diálogo e coesão social'], idealFor: 'Organizações comunitárias, governos locais e programas sociais.' },
+        { id: 'talleres-socioeducativos', name: 'Oficinas Socioeducativas e Cultura de Paz', tagline: 'Para Crianças, Adolescentes e Jovens.', deliverables: ['Habilidades para a vida, cidadania, empregabilidade juvenil e projeto de vida', 'Prevenção de violências, convivência democrática e cultura de paz', 'Metodologia participativa com avaliação de resultados'], idealFor: 'Escolas, prefeituras, coletivos e programas juvenis.' }
+      ]
+    },
+    {
+      id: 'health', number: '04', title: 'Fisioterapia, Reabilitação & Bem-estar Corporal', shortTitle: 'Fisio & Bem-estar',
       description: 'Atendimento especializado como Técnico em Fisioterapia e Reabilitação e Massoterapia Integral.',
       services: [
         { id: 'rehab-fisica', name: 'Reabilitação Física e Esportiva', tagline: 'Recuperação funcional, alívio da dor e readaptação.', deliverables: ['Avaliação postural, articular e funcional personalizada', 'Tratamento de lombalgias, cervicalgias, contraturas e lesões esportivas', 'Plano de exercícios terapêuticos e fortalecimento progressivo'], idealFor: 'Atletas, pessoas com dor musculoesquelética ou pós-lesão.' },
@@ -389,7 +425,7 @@ export const SERVICES_I18N = {
       ]
     },
     {
-      id: 'visual', number: '04', title: 'Produção Visual', shortTitle: 'Fotografia Digital',
+      id: 'visual', number: '05', title: 'Produção Visual', shortTitle: 'Fotografia Digital',
       description: 'Registro visual profissional com sensibilidade estética e narrativa documental.',
       services: [
         { id: 'foto-digital', name: 'Fotografia Digital (Retrato, Eventos e Conteúdo)', tagline: 'Imagens autênticas que comunicam confiança e profissionalismo.', deliverables: ['Sessões de retrato profissional e marca pessoal', 'Cobertura fotográfica de eventos institucionais, oficinas e projetos', 'Produção visual otimizada para sites e redes sociais'], idealFor: 'Profissionais, instituições, eventos culturais e empreendimentos.' }

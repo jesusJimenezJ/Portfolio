@@ -17,12 +17,12 @@ export const I18N = {
     },
     hero: {
       exploreLabel: 'Explorar perfil:',
-      ctaPrimary: 'Explorar 4 Ejes de Servicio',
+      ctaPrimary: 'Explorar 5 Ejes de Servicio',
       ctaSecondary: 'Ver Reel Interactivo',
       location: '📍 Lima, Perú (Remoto Global)',
       cardTechTitle: 'Tecnología & Sistemas',
       cardTechDesc: 'Téc. Desarrollo de Software (ISIL) · Est. Ing. de Sistemas (Escuela ISIL)',
-      cardMindTitle: 'Psicología, Política Social & Neurociencias',
+      cardMindTitle: 'Psicología, Neurociencias & Política Social',
       cardMindDesc: 'Psicología y Maestría en Política Social (UNMSM) · Neurociencia (UNMSM) · Neurociencias (UPCH)',
       cardHealthTitle: 'Fisioterapia & Bienestar',
       cardHealthDesc: 'Téc. en Fisioterapia y Rehabilitación · Masoterapia Integral (Instituto San Pablo)'
@@ -32,25 +32,33 @@ export const I18N = {
         id: 'all',
         label: 'Visión Integral',
         badge: 'Perfil Multidisciplinario · Lima, Perú',
-        headline: 'Ingeniería de software, neurociencias, datos y rehabilitación física.',
-        subheadline: 'Articúlo el desarrollo Full-Stack y análisis MEL con formación en Psicología (UNMSM), Neurociencia (UNMSM), Neurociencias (UPCH), Ingeniería de Sistemas (Escuela ISIL) y Fisioterapia (Instituto San Pablo).',
+        headline: 'Ingeniería de software, neurociencias, proyectos sociales y rehabilitación física.',
+        subheadline: 'Articúlo el desarrollo Full-Stack y análisis MEL con formación en Psicología y Política Social (UNMSM), Neurociencias (UNMSM / UPCH), Ingeniería de Sistemas (Escuela ISIL) y Fisioterapia (Instituto San Pablo).',
         recommendedAxis: 'tech'
       },
       {
         id: 'tech',
         label: 'Software, Datos & SEO',
         badge: 'Téc. Desarrollo de Software · Est. Ing. Sistemas (Escuela ISIL)',
-        headline: 'Aplicaciones web de alto rendimiento, sistemas de datos MEL y SEO técnico.',
+        headline: 'Aplicaciones web de alto rendimiento, sistemas de datos y SEO técnico.',
         subheadline: 'Desarrollo en Vue 3, TypeScript, Python, Kotlin y SQL Server con puntuación 100/100 en Google Lighthouse y arquitectura de prerenderizado estático.',
         recommendedAxis: 'tech'
       },
       {
         id: 'mind',
-        label: 'Psicología & Neurociencias',
-        badge: 'UNMSM · UPCH · 11+ años en Proyectos Sociales',
-        headline: 'Psicología, estimulación neurocognitiva y gestión de proyectos sociales.',
-        subheadline: 'Más de una década como Responsable MEL y asesor psicológico, integrando Neurociencia (UNMSM / UPCH) y Política Social (UNMSM) en intervenciones basadas en evidencia.',
+        label: 'Psicología, Neuro & Actitudes',
+        badge: 'Psicología (UNMSM) · Neurociencia (UNMSM) · Neurociencias (UPCH)',
+        headline: 'Psicología, estimulación neurocognitiva y cambio de actitudes.',
+        subheadline: 'Orientación psicológica, prevención del deterioro cognitivo y estrategias basadas en neurociencias para la regulación emocional, toma de decisiones y transformación de hábitos.',
         recommendedAxis: 'mind'
+      },
+      {
+        id: 'social',
+        label: 'Proyectos Sociales & Comunidad',
+        badge: 'Maestría en Política Social (UNMSM) · 11+ años en Gestión MEL',
+        headline: 'Psicología social, proyectos sociales y fortalecimiento comunitario.',
+        subheadline: 'Más de una década formulando, monitoreando y evaluando programas sociales (MEL), sistematizando experiencias y fortaleciendo capacidades en organizaciones y territorios.',
+        recommendedAxis: 'social'
       },
       {
         id: 'health',
@@ -64,8 +72,14 @@ export const I18N = {
     trajectory: {
       eyebrow: 'Formación & Trayectoria',
       title: 'Formación interdisciplinaria y experiencia comprobada',
-      lead: 'Filtra por área para explorar mi recorrido académico (UNMSM, UPCH, Escuela ISIL, Instituto San Pablo) y experiencia profesional en proyectos sociales, tecnología y salud.',
-      filters: { all: 'Vista Completa', tech: 'Software & Datos', mind: 'Psicología, Neuro & Social', health: 'Fisioterapia & Masoterapia' },
+      lead: 'Filtra por área para explorar mi recorrido académico (UNMSM, UPCH, Escuela ISIL, Instituto San Pablo) y experiencia en tecnología, neurociencias, proyectos sociales y salud.',
+      filters: {
+        all: 'Vista Completa',
+        tech: 'Software & Datos',
+        mind: 'Psicología & Neuro',
+        social: 'Social & Comunitario',
+        health: 'Fisioterapia & Masoterapia'
+      },
       degreesTitle: 'Formación Académica',
       ciscoTitle: 'Certificaciones Cisco (9)'
     },
@@ -80,7 +94,7 @@ export const I18N = {
     },
     services: {
       eyebrow: 'Arquitectura de Servicios',
-      title: 'Cuatro ejes especializados, un mismo estándar de rigor',
+      title: 'Cinco ejes especializados, un mismo estándar de rigor',
       lead: 'Navega por cada eje para revisar los servicios disponibles, entregables y modalidades de atención presencial o virtual.',
       idealFor: 'Ideal para:',
       detailBtn: 'Ver detalle',
@@ -125,12 +139,12 @@ export const I18N = {
     },
     hero: {
       exploreLabel: 'Explore profile:',
-      ctaPrimary: 'Explore 4 Service Pillars',
+      ctaPrimary: 'Explore 5 Service Pillars',
       ctaSecondary: 'Watch Interactive Reel',
       location: '📍 Lima, Peru (Global Remote)',
       cardTechTitle: 'Technology & Systems',
       cardTechDesc: 'Software Development Tech. (ISIL) · Systems Engineering Student (Escuela ISIL)',
-      cardMindTitle: 'Psychology, Social Policy & Neurosciences',
+      cardMindTitle: 'Psychology, Neurosciences & Social Policy',
       cardMindDesc: 'Psychology & M.A. in Social Policy (UNMSM) · Neuroscience (UNMSM) · Neurosciences (UPCH)',
       cardHealthTitle: 'Physiotherapy & Wellness',
       cardHealthDesc: 'Physiotherapy & Rehabilitation Tech. · Integral Massage Therapy (Instituto San Pablo)'
@@ -140,25 +154,33 @@ export const I18N = {
         id: 'all',
         label: 'Holistic View',
         badge: 'Multidisciplinary Profile · Lima, Peru',
-        headline: 'Software engineering, neurosciences, data & physical rehabilitation.',
-        subheadline: 'Bridging Full-Stack development and MEL analytics with academic training in Psychology (UNMSM), Neuroscience (UNMSM), Neurosciences (UPCH), Systems Engineering (Escuela ISIL), and Physiotherapy (Instituto San Pablo).',
+        headline: 'Software engineering, neurosciences, social projects & physical rehabilitation.',
+        subheadline: 'Bridging Full-Stack development and MEL analytics with academic training in Psychology & Social Policy (UNMSM), Neurosciences (UNMSM / UPCH), Systems Engineering (Escuela ISIL), and Physiotherapy (Instituto San Pablo).',
         recommendedAxis: 'tech'
       },
       {
         id: 'tech',
         label: 'Software, Data & SEO',
         badge: 'Software Dev Tech. · Systems Engineering Student (Escuela ISIL)',
-        headline: 'High-performance web apps, MEL data systems & technical SEO.',
+        headline: 'High-performance web apps, data systems & technical SEO.',
         subheadline: 'Building with Vue 3, TypeScript, Python, Kotlin, and SQL Server achieving 100/100 Google Lighthouse scores and static prerendering (SSG).',
         recommendedAxis: 'tech'
       },
       {
         id: 'mind',
-        label: 'Psychology & Neurosciences',
-        badge: 'UNMSM · UPCH · 11+ Years in Social Projects',
-        headline: 'Psychology, neurocognitive stimulation & social project management.',
-        subheadline: 'Over a decade as MEL Lead and psychological advisor, integrating Neuroscience (UNMSM / UPCH) and Social Policy (UNMSM) into evidence-based programs.',
+        label: 'Psychology, Neuro & Attitudes',
+        badge: 'Psychology (UNMSM) · Neuroscience (UNMSM) · Neurosciences (UPCH)',
+        headline: 'Psychology, neurocognitive stimulation & attitude change.',
+        subheadline: 'Psychological counseling, cognitive decline prevention, and neuroscience-based interventions for emotional regulation, decision-making, and habit change.',
         recommendedAxis: 'mind'
+      },
+      {
+        id: 'social',
+        label: 'Social Projects & Community',
+        badge: 'M.A. in Social Policy (UNMSM) · 11+ Years in MEL Management',
+        headline: 'Social psychology, social projects & community strengthening.',
+        subheadline: 'Over a decade designing, monitoring, and evaluating social programs (MEL), systematizing field learnings, and strengthening community organizations.',
+        recommendedAxis: 'social'
       },
       {
         id: 'health',
@@ -172,8 +194,14 @@ export const I18N = {
     trajectory: {
       eyebrow: 'Education & Experience',
       title: 'Interdisciplinary education and proven track record',
-      lead: 'Filter by domain to explore my academic degrees (UNMSM, UPCH, Escuela ISIL, Instituto San Pablo) and experience across social projects, tech, and healthcare.',
-      filters: { all: 'Full Overview', tech: 'Software & Data', mind: 'Psychology, Neuro & Social', health: 'Physiotherapy & Massage' },
+      lead: 'Filter by domain to explore my academic degrees (UNMSM, UPCH, Escuela ISIL, Instituto San Pablo) and experience across tech, neurosciences, social projects, and health.',
+      filters: {
+        all: 'Full Overview',
+        tech: 'Software & Data',
+        mind: 'Psychology & Neuro',
+        social: 'Social & Community',
+        health: 'Physiotherapy & Massage'
+      },
       degreesTitle: 'Academic Education',
       ciscoTitle: 'Cisco Certifications (9)'
     },
@@ -188,7 +216,7 @@ export const I18N = {
     },
     services: {
       eyebrow: 'Service Architecture',
-      title: 'Four specialized pillars, one standard of rigor',
+      title: 'Five specialized pillars, one standard of rigor',
       lead: 'Browse each pillar to review available services, deliverables, and in-person or remote modalities.',
       idealFor: 'Ideal for:',
       detailBtn: 'View details',
@@ -233,12 +261,12 @@ export const I18N = {
     },
     hero: {
       exploreLabel: 'Explorer le profil :',
-      ctaPrimary: 'Explorer les 4 Axes de Services',
+      ctaPrimary: 'Explorer les 5 Axes de Services',
       ctaSecondary: 'Voir le Reel Interactif',
       location: '📍 Lima, Pérou (Télétravail International)',
       cardTechTitle: 'Technologie & Systèmes',
       cardTechDesc: 'Tech. Développement Logiciel (ISIL) · Étudiant Ingénierie des Systèmes (Escuela ISIL)',
-      cardMindTitle: 'Psychologie, Politique Sociale & Neurosciences',
+      cardMindTitle: 'Psychologie, Neurosciences & Politique Sociale',
       cardMindDesc: 'Psychologie & Master Politique Sociale (UNMSM) · Neuroscience (UNMSM) · Neurosciences (UPCH)',
       cardHealthTitle: 'Physiothérapie & Bien-être',
       cardHealthDesc: 'Tech. Physiothérapie et Rééducation · Massothérapie Intégrale (Instituto San Pablo)'
@@ -248,25 +276,33 @@ export const I18N = {
         id: 'all',
         label: 'Vision Intégrale',
         badge: 'Profil Multidisciplinaire · Lima, Pérou',
-        headline: 'Ingénierie logicielle, neurosciences, données et rééducation physique.',
-        subheadline: 'J’allie le développement Full-Stack et l’analyse MEL à une formation en Psychologie (UNMSM), Neuroscience (UNMSM), Neurosciences (UPCH), Ingénierie des Systèmes (Escuela ISIL) et Physiothérapie (Instituto San Pablo).',
+        headline: 'Ingénierie logicielle, neurosciences, projets sociaux et rééducation physique.',
+        subheadline: 'J’allie le développement Full-Stack et l’analyse MEL à une formation en Psychologie et Politique Sociale (UNMSM), Neurosciences (UNMSM / UPCH), Ingénierie des Systèmes (Escuela ISIL) et Physiothérapie (Instituto San Pablo).',
         recommendedAxis: 'tech'
       },
       {
         id: 'tech',
         label: 'Logiciel, Données & SEO',
         badge: 'Tech. Développement Logiciel · Étudiant Ing. Systèmes (Escuela ISIL)',
-        headline: 'Applications web haute performance, systèmes MEL et SEO technique.',
+        headline: 'Applications web haute performance, systèmes de données et SEO technique.',
         subheadline: 'Développement en Vue 3, TypeScript, Python, Kotlin et SQL Server avec un score de 100/100 sur Google Lighthouse et pré-rendu statique (SSG).',
         recommendedAxis: 'tech'
       },
       {
         id: 'mind',
-        label: 'Psychologie & Neurosciences',
-        badge: 'UNMSM · UPCH · 11+ ans en Projets Sociaux',
-        headline: 'Psychologie, stimulation neurocognitive et gestion de projets sociaux.',
-        subheadline: 'Plus d’une décennie comme Responsable MEL et conseiller psychologique, intégrant Neurosciences (UNMSM / UPCH) et Politique Sociale (UNMSM).',
+        label: 'Psychologie, Neuro & Attitudes',
+        badge: 'Psychologie (UNMSM) · Neuroscience (UNMSM) · Neurosciences (UPCH)',
+        headline: 'Psychologie, stimulation neurocognitive et changement d’attitudes.',
+        subheadline: 'Conseil psychologique, prévention du déclin cognitif et stratégies fondées sur les neurosciences pour la régulation émotionnelle et le changement d’habitudes.',
         recommendedAxis: 'mind'
+      },
+      {
+        id: 'social',
+        label: 'Projets Sociaux & Communauté',
+        badge: 'Master en Politique Sociale (UNMSM) · 11+ ans en Gestion MEL',
+        headline: 'Psychologie sociale, projets sociaux et renforcement communautaire.',
+        subheadline: 'Plus d’une décennie dans la conception, le suivi et l’évaluation de projets sociaux (MEL), la capitalisation d’expériences et le développement communautaire.',
+        recommendedAxis: 'social'
       },
       {
         id: 'health',
@@ -281,7 +317,13 @@ export const I18N = {
       eyebrow: 'Formation & Parcours',
       title: 'Formation interdisciplinaire et expérience confirmée',
       lead: 'Filtrez par domaine pour découvrir mon parcours académique (UNMSM, UPCH, Escuela ISIL, Instituto San Pablo) et mon expérience professionnelle.',
-      filters: { all: 'Vue Complète', tech: 'Logiciel & Données', mind: 'Psychologie, Neuro & Social', health: 'Physiothérapie & Massage' },
+      filters: {
+        all: 'Vue Complète',
+        tech: 'Logiciel & Données',
+        mind: 'Psychologie & Neuro',
+        social: 'Social & Communautaire',
+        health: 'Physiothérapie & Massage'
+      },
       degreesTitle: 'Formation Académique',
       ciscoTitle: 'Certifications Cisco (9)'
     },
@@ -296,7 +338,7 @@ export const I18N = {
     },
     services: {
       eyebrow: 'Architecture de Services',
-      title: 'Quatre axes spécialisés, une même exigence de rigueur',
+      title: 'Cinq axes spécialisés, une même exigence de rigueur',
       lead: 'Parcourez chaque axe pour consulter les services disponibles, livrables et modalités en présentiel ou à distance.',
       idealFor: 'Idéal pour :',
       detailBtn: 'Détails',
@@ -341,12 +383,12 @@ export const I18N = {
     },
     hero: {
       exploreLabel: 'Explorar perfil:',
-      ctaPrimary: 'Explorar 4 Eixos de Serviço',
+      ctaPrimary: 'Explorar 5 Eixos de Serviço',
       ctaSecondary: 'Ver Reel Interativo',
       location: '📍 Lima, Peru (Remoto Global)',
       cardTechTitle: 'Tecnologia & Sistemas',
       cardTechDesc: 'Téc. Desenvolvimento de Software (ISIL) · Est. Eng. de Sistemas (Escuela ISIL)',
-      cardMindTitle: 'Psicologia, Política Social & Neurociências',
+      cardMindTitle: 'Psicologia, Neurociências & Política Social',
       cardMindDesc: 'Psicologia e Mestrado em Política Social (UNMSM) · Neurociência (UNMSM) · Neurociências (UPCH)',
       cardHealthTitle: 'Fisioterapia & Bem-estar',
       cardHealthDesc: 'Téc. em Fisioterapia e Reabilitação · Massoterapia Integral (Instituto San Pablo)'
@@ -356,25 +398,33 @@ export const I18N = {
         id: 'all',
         label: 'Visão Integral',
         badge: 'Perfil Multidisciplinar · Lima, Peru',
-        headline: 'Engenharia de software, neurociências, dados e reabilitação física.',
-        subheadline: 'Integro desenvolvimento Full-Stack e análise MEL com formação em Psicologia (UNMSM), Neurociência (UNMSM), Neurociências (UPCH), Engenharia de Sistemas (Escuela ISIL) e Fisioterapia (Instituto San Pablo).',
+        headline: 'Engenharia de software, neurociências, projetos sociais e reabilitação física.',
+        subheadline: 'Integro desenvolvimento Full-Stack e análise MEL com formação em Psicologia e Política Social (UNMSM), Neurociências (UNMSM / UPCH), Engenharia de Sistemas (Escuela ISIL) e Fisioterapia (Instituto San Pablo).',
         recommendedAxis: 'tech'
       },
       {
         id: 'tech',
         label: 'Software, Dados & SEO',
         badge: 'Téc. Desenvolvimento de Software · Est. Eng. Sistemas (Escuela ISIL)',
-        headline: 'Aplicações web de alto desempenho, sistemas de dados MEL e SEO técnico.',
+        headline: 'Aplicações web de alto desempenho, sistemas de dados e SEO técnico.',
         subheadline: 'Desenvolvimento em Vue 3, TypeScript, Python, Kotlin e SQL Server com pontuação 100/100 no Google Lighthouse e pré-renderização estática (SSG).',
         recommendedAxis: 'tech'
       },
       {
         id: 'mind',
-        label: 'Psicologia & Neurociências',
-        badge: 'UNMSM · UPCH · 11+ anos em Projetos Sociais',
-        headline: 'Psicologia, estimulação neurocognitiva e gestão de projetos sociais.',
-        subheadline: 'Mais de uma década como Responsável MEL e assessor psicológico, unindo Neurociência (UNMSM / UPCH) e Política Social (UNMSM) em intervenções baseadas em evidências.',
+        label: 'Psicologia, Neuro & Atitudes',
+        badge: 'Psicologia (UNMSM) · Neurociência (UNMSM) · Neurociências (UPCH)',
+        headline: 'Psicologia, estimulação neurocognitiva e mudança de atitudes.',
+        subheadline: 'Aconselhamento psicológico, prevenção do declínio cognitivo e estratégias baseadas em neurociências para regulação emocional, tomada de decisão e mudança de hábitos.',
         recommendedAxis: 'mind'
+      },
+      {
+        id: 'social',
+        label: 'Projetos Sociais & Comunidade',
+        badge: 'Mestrado em Política Social (UNMSM) · 11+ anos em Gestão MEL',
+        headline: 'Psicologia social, projetos sociais e fortalecimento comunitário.',
+        subheadline: 'Mais de uma década formulando, monitorando e avaliando programas sociais (MEL), sistematizando experiências e fortalecendo organizações e territórios.',
+        recommendedAxis: 'social'
       },
       {
         id: 'health',
@@ -389,7 +439,13 @@ export const I18N = {
       eyebrow: 'Formação & Trajetória',
       title: 'Formação interdisciplinar e experiência comprovada',
       lead: 'Filtre por área para explorar minha formação acadêmica (UNMSM, UPCH, Escuela ISIL, Instituto San Pablo) e experiência profissional.',
-      filters: { all: 'Visão Completa', tech: 'Software & Dados', mind: 'Psicologia, Neuro & Social', health: 'Fisioterapia & Massoterapia' },
+      filters: {
+        all: 'Visão Completa',
+        tech: 'Software & Dados',
+        mind: 'Psicologia & Neuro',
+        social: 'Social & Comunitário',
+        health: 'Fisioterapia & Massoterapia'
+      },
       degreesTitle: 'Formação Acadêmica',
       ciscoTitle: 'Certificações Cisco (9)'
     },
@@ -404,7 +460,7 @@ export const I18N = {
     },
     services: {
       eyebrow: 'Arquitetura de Serviços',
-      title: 'Quatro eixos especializados, um mesmo padrão de rigor',
+      title: 'Cinco eixos especializados, um mesmo padrão de rigor',
       lead: 'Navegue por cada eixo para conferir os serviços disponíveis, entregáveis e modalidades presencial ou online.',
       idealFor: 'Ideal para:',
       detailBtn: 'Ver detalhes',

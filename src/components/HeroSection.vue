@@ -21,6 +21,7 @@ const modePalettes = {
   all: { soma: '#0284C7', spike: '#F59E0B', glow: '#38BDF8' },
   tech: { soma: '#0284C7', spike: '#38BDF8', glow: '#7DD3FC' },
   mind: { soma: '#0D9488', spike: '#F59E0B', glow: '#2DD4BF' },
+  social: { soma: '#EA580C', spike: '#38BDF8', glow: '#FB923C' },
   health: { soma: '#7C3AED', spike: '#10B981', glow: '#A78BFA' }
 }
 
