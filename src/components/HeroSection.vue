@@ -1,14 +1,15 @@
 <script setup>
 import { computed, ref, onMounted, onUnmounted } from 'vue'
-import { PROFILE_MODES } from '../data/portfolioData.js'
+import { I18N } from '../data/i18nData.js'
 
 const props = defineProps({
-  activeMode: { type: String, required: true }
+  activeMode: { type: String, required: true },
+  lang: { type: String, required: true }
 })
 const emit = defineEmits(['select-mode'])
 
 const currentContent = computed(() =>
-  PROFILE_MODES.find(m => m.id === props.activeMode) || PROFILE_MODES[0]
+  I18N[props.lang].modes.find(m => m.id === props.activeMode) || I18N[props.lang].modes[0]
 )
 
 const canvasRef = ref(null)
@@ -296,9 +297,9 @@ onMounted(() => {
 
     <div class="container hero-container">
       <div class="intent-bar" role="tablist" aria-label="Filtrar enfoque profesional">
-        <span class="intent-label">Explorar perfil:</span>
+        <span class="intent-label">{{ I18N[lang].hero.exploreLabel }}</span>
         <button
-          v-for="mode in PROFILE_MODES"
+          v-for="mode in I18N[lang].modes"
           :key="mode.id"
           role="tab"
           :aria-selected="activeMode === mode.id"
@@ -318,12 +319,12 @@ onMounted(() => {
             <p class="hero-sub">{{ currentContent.subheadline }}</p>
 
             <div class="hero-actions">
-              <a href="#servicios" class="btn btn-primary" @click.stop>Explorar 4 Ejes de Servicio</a>
-              <a href="#proyectos" class="btn btn-outline" @click.stop>Ver Reel Interactivo</a>
+              <a href="#servicios" class="btn btn-primary" @click.stop>{{ I18N[lang].hero.ctaPrimary }}</a>
+              <a href="#proyectos" class="btn btn-outline" @click.stop>{{ I18N[lang].hero.ctaSecondary }}</a>
             </div>
 
             <div class="hero-meta">
-              <span>📍 Lima, Perú (Remoto Global)</span>
+              <span>{{ I18N[lang].hero.location }}</span>
               <span>🌐 ES · EN · FR · PT</span>
               <span>⚡ 100/100 Google Lighthouse</span>
             </div>
@@ -337,16 +338,16 @@ onMounted(() => {
           </div>
           <ul class="pillar-list">
             <li>
-              <strong>Tecnología & Sistemas</strong>
-              <span>Téc. Desarrollo de Software (ISIL) · Est. Ing. de Sistemas (Escuela ISIL)</span>
+              <strong>{{ I18N[lang].hero.cardTechTitle }}</strong>
+              <span>{{ I18N[lang].hero.cardTechDesc }}</span>
             </li>
             <li>
-              <strong>Psicología, Política Social & Neurociencias</strong>
-              <span>Psicología y Maestría en Política Social (UNMSM) · Neurociencia (UNMSM) · Neurociencias (UPCH)</span>
+              <strong>{{ I18N[lang].hero.cardMindTitle }}</strong>
+              <span>{{ I18N[lang].hero.cardMindDesc }}</span>
             </li>
             <li>
-              <strong>Fisioterapia & Bienestar</strong>
-              <span>Téc. en Fisioterapia y Rehabilitación · Masoterapia Integral (Instituto San Pablo)</span>
+              <strong>{{ I18N[lang].hero.cardHealthTitle }}</strong>
+              <span>{{ I18N[lang].hero.cardHealthDesc }}</span>
             </li>
           </ul>
         </aside>

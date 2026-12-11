@@ -1,6 +1,11 @@
 <script setup>
 import { ref, onMounted, onUnmounted, computed } from 'vue'
-import { PROJECTS_REEL } from '../data/portfolioData.js'
+import { PROJECTS_I18N } from '../data/portfolioData.js'
+import { I18N } from '../data/i18nData.js'
+
+const props = defineProps({
+  lang: { type: String, required: true }
+})
 
 const activeIndex = ref(0)
 const isPlaying = ref(true)
@@ -8,7 +13,8 @@ const progress = ref(0)
 let rafId = null
 let lastTimestamp = null
 
-const currentProject = computed(() => PROJECTS_REEL[activeIndex.value])
+const projectsList = computed(() => PROJECTS_I18N[props.lang] || PROJECTS_I18N.es)
+const currentProject = computed(() => projectsList.value[activeIndex.value])
 
 function selectScene(index) {
   activeIndex.value = index
@@ -18,9 +24,7 @@ function selectScene(index) {
 
 function togglePlay() {
   isPlaying.value = !isPlaying.value
-  if (isPlaying.value) {
-    lastTimestamp = performance.now()
-  }
+  if (isPlaying.value) lastTimestamp = performance.now()
 }
 
 function tick(now) {
@@ -34,7 +38,7 @@ function tick(now) {
 
     if (progress.value >= 100) {
       progress.value = 0
-      activeIndex.value = (activeIndex.value + 1) % PROJECTS_REEL.length
+      activeIndex.value = (activeIndex.value + 1) % projectsList.value.length
     }
   }
   rafId = requestAnimationFrame(tick)
@@ -52,17 +56,15 @@ onUnmounted(() => {
 <template>
   <section id="proyectos" class="section">
     <div class="container">
-      <span class="section-eyebrow">Portafolio Destacado · Interactive Reel</span>
-      <h2 class="section-title">Proyectos reales desplegados en producción</h2>
-      <p class="section-lead">
-        Presentación interactiva acelerada por GPU (sin archivos de video pesados) mostrando mis plataformas reales en GitHub.
-      </p>
+      <span class="section-eyebrow">{{ I18N[lang].reel.eyebrow }}</span>
+      <h2 class="section-title">{{ I18N[lang].reel.title }}</h2>
+      <p class="section-lead">{{ I18N[lang].reel.lead }}</p>
 
       <div class="reel-shell">
         <div class="reel-controls">
-          <div class="scene-tabs" role="tablist" aria-label="Escenas de proyectos">
+          <div class="scene-tabs" role="tablist" :aria-label="I18N[lang].reel.title">
             <button
-              v-for="(proj, idx) in PROJECTS_REEL"
+              v-for="(proj, idx) in projectsList"
               :key="proj.id"
               role="tab"
               :aria-selected="activeIndex === idx"
@@ -82,19 +84,14 @@ onUnmounted(() => {
             </button>
           </div>
 
-          <button
-            type="button"
-            class="play-toggle"
-            @click="togglePlay"
-            :aria-label="isPlaying ? 'Pausar presentación' : 'Reproducir presentación'"
-          >
-            {{ isPlaying ? '❚❚ Pausar' : '▶ Reproducir' }}
+          <button type="button" class="play-toggle" @click="togglePlay">
+            {{ isPlaying ? I18N[lang].reel.pause : I18N[lang].reel.play }}
           </button>
         </div>
 
         <div class="reel-stage">
           <Transition name="scene-fade" mode="out-in">
-            <div :key="currentProject.id" class="scene-grid">
+            <div :key="currentProject.id + lang" class="scene-grid">
               <div class="scene-info">
                 <span class="scene-cat" :style="{ color: currentProject.themeColor }">
                   {{ currentProject.category }}
@@ -115,10 +112,10 @@ onUnmounted(() => {
 
                 <div class="scene-links">
                   <a :href="currentProject.liveUrl" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                    Ver Proyecto en Vivo ↗
+                    {{ I18N[lang].reel.liveBtn }}
                   </a>
                   <a :href="currentProject.repoUrl" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                    Repositorio GitHub
+                    {{ I18N[lang].reel.repoBtn }}
                   </a>
                 </div>
               </div>
@@ -149,242 +146,3 @@ onUnmounted(() => {
     </div>
   </section>
 </template>
-
-<style scoped>
-.reel-shell {
-  background: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  box-shadow: var(--shadow-md);
-}
-.reel-controls {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 1rem 1.25rem;
-  background: var(--bg-subtle);
-  border-bottom: 1px solid var(--border-subtle);
-}
-.scene-tabs {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.75rem;
-  flex: 1;
-}
-.scene-tab {
-  background: transparent;
-  border: none;
-  text-align: left;
-  cursor: pointer;
-  padding: 0.35rem 0;
-  color: var(--text-secondary);
-}
-.scene-tab.active {
-  color: var(--text-primary);
-  font-weight: 600;
-}
-.scene-title {
-  display: block;
-  font-size: 0.82rem;
-  margin-bottom: 0.4rem;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.progress-track {
-  display: block;
-  height: 3px;
-  background: var(--border-subtle);
-  border-radius: 3px;
-  overflow: hidden;
-}
-.progress-fill {
-  display: block;
-  width: 100%;
-  height: 100%;
-  background: var(--accent-tech);
-  transform-origin: left center;
-  will-change: transform;
-}
-.play-toggle {
-  padding: 0.4rem 0.85rem;
-  border-radius: 8px;
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-surface);
-  color: var(--text-primary);
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  cursor: pointer;
-}
-.reel-stage {
-  padding: 2.25rem;
-}
-.scene-grid {
-  display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 2.5rem;
-  align-items: center;
-}
-.scene-cat {
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  font-weight: 600;
-}
-.scene-info h3 {
-  font-family: var(--font-serif);
-  font-size: 1.75rem;
-  margin: 0.35rem 0 0.85rem;
-}
-.scene-info p {
-  color: var(--text-secondary);
-  margin-bottom: 1.5rem;
-}
-.metrics-row {
-  display: flex;
-  gap: 1rem;
-  margin-bottom: 1.25rem;
-}
-.metric-box {
-  background: var(--bg-subtle);
-  padding: 0.65rem 1rem;
-  border-radius: 10px;
-  min-width: 92px;
-}
-.metric-box strong {
-  display: block;
-  font-family: var(--font-mono);
-  font-size: 1.05rem;
-  color: var(--text-primary);
-}
-.metric-box span {
-  font-size: 0.75rem;
-  color: var(--text-secondary);
-}
-.tag-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-  margin-bottom: 1.75rem;
-}
-.tech-tag {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  padding: 0.25rem 0.65rem;
-  border-radius: 6px;
-  border: 1px solid var(--border-subtle);
-  color: var(--text-secondary);
-}
-.scene-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-}
-.browser-mockup {
-  border: 1px solid var(--border-subtle);
-  border-radius: 14px;
-  overflow: hidden;
-  background: var(--bg-primary);
-  box-shadow: var(--shadow-sm);
-}
-.browser-bar {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  padding: 0.65rem 0.9rem;
-  background: var(--bg-subtle);
-  border-bottom: 1px solid var(--border-subtle);
-}
-.dots {
-  display: flex;
-  gap: 5px;
-}
-.dots i {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--text-secondary);
-  opacity: 0.4;
-}
-.url-bar {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  color: var(--text-secondary);
-  background: var(--bg-surface);
-  padding: 0.2rem 0.6rem;
-  border-radius: 5px;
-  flex: 1;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-.browser-canvas {
-  padding: 1.5rem;
-}
-.mock-hero-banner {
-  padding: 1.35rem;
-  border-radius: 12px;
-  background: color-mix(in srgb, var(--scene-accent) 12%, var(--bg-surface));
-  border: 1px solid color-mix(in srgb, var(--scene-accent) 30%, transparent);
-  margin-bottom: 1rem;
-}
-.mock-pill {
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  color: var(--scene-accent);
-  font-weight: 600;
-}
-.mock-title {
-  font-weight: 700;
-  font-size: 1.1rem;
-  margin-top: 0.35rem;
-}
-.mock-sub {
-  font-size: 0.8rem;
-  color: var(--text-secondary);
-}
-.mock-cards {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.65rem;
-}
-.mock-card {
-  background: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
-  border-radius: 10px;
-  padding: 0.75rem;
-  text-align: center;
-}
-.mock-num {
-  display: block;
-  font-family: var(--font-mono);
-  font-weight: 700;
-  font-size: 0.92rem;
-  color: var(--scene-accent);
-}
-.mock-lbl {
-  font-size: 0.7rem;
-  color: var(--text-secondary);
-}
-.scene-fade-enter-active,
-.scene-fade-leave-active {
-  transition: opacity 0.28s ease, transform 0.28s ease;
-}
-.scene-fade-enter-from {
-  opacity: 0;
-  transform: translateY(8px);
-}
-.scene-fade-leave-to {
-  opacity: 0;
-  transform: translateY(-8px);
-}
-@media (max-width: 860px) {
-  .scene-grid {
-    grid-template-columns: 1fr;
-  }
-  .scene-tabs {
-    grid-template-columns: 1fr;
-  }
-}
-</style>

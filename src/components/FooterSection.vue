@@ -1,9 +1,14 @@
+<script setup>
+import { I18N } from '../data/i18nData.js'
+defineProps({ lang: { type: String, required: true } })
+</script>
+
 <template>
   <footer class="footer">
     <div class="container footer-inner">
       <div>
         <strong>Jesús Alberto Jiménez Javeliano</strong>
-        <p>Lima, Perú · Software & Sistemas (ISIL), Psicología y Política Social (UNMSM), Neurociencias (UNMSM / UPCH) y Fisioterapia (San Pablo).</p>
+        <p>{{ I18N[lang].footer.summary }}</p>
       </div>
       <div class="footer-links">
         <a href="https://github.com/jesusJimenezJ" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -13,32 +18,3 @@
     </div>
   </footer>
 </template>
-
-<style scoped>
-.footer {
-  padding: 2.5rem 0;
-  font-size: 0.86rem;
-  color: var(--text-secondary);
-}
-.footer-inner {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
-}
-.footer strong {
-  color: var(--text-primary);
-}
-.footer-links {
-  display: flex;
-  gap: 1.25rem;
-}
-.footer-links a {
-  color: var(--text-secondary);
-  text-decoration: none;
-}
-.footer-links a:hover {
-  color: var(--accent-tech);
-}
-</style>

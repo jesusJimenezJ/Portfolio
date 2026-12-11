@@ -1,6 +1,6 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
-import { PROFILE_MODES } from './data/portfolioData.js'
+import { I18N } from './data/i18nData.js'
 import NavBar from './components/NavBar.vue'
 import HeroSection from './components/HeroSection.vue'
 import TrajectorySection from './components/TrajectorySection.vue'
@@ -10,6 +10,7 @@ import SmartContact from './components/SmartContact.vue'
 import FooterSection from './components/FooterSection.vue'
 
 const theme = ref('light')
+const lang = ref('es')
 const activeMode = ref('all')
 const preselectedBooking = ref(null)
 
@@ -20,8 +21,16 @@ function toggleTheme() {
   }
 }
 
+function changeLang(newLang) {
+  lang.value = newLang
+  if (typeof document !== 'undefined') {
+    document.documentElement.setAttribute('lang', newLang)
+    try { localStorage.setItem('portfolio_lang', newLang) } catch {}
+  }
+}
+
 const recommendedAxis = computed(() => {
-  const found = PROFILE_MODES.find(m => m.id === activeMode.value)
+  const found = I18N[lang.value].modes.find(m => m.id === activeMode.value)
   return found ? found.recommendedAxis : 'tech'
 })
 
@@ -33,6 +42,11 @@ function handleBookService(payload) {
 }
 
 onMounted(() => {
+  try {
+    const saved = localStorage.getItem('portfolio_lang')
+    if (saved && I18N[saved]) changeLang(saved)
+  } catch {}
+
   if (typeof IntersectionObserver === 'undefined') return
   const sections = document.querySelectorAll('main > section:not(:first-child)')
   sections.forEach(sec => sec.classList.add('reveal-up'))
@@ -53,13 +67,13 @@ onMounted(() => {
 </script>
 
 <template>
-  <NavBar :theme="theme" @toggle-theme="toggleTheme" />
+  <NavBar :theme="theme" :lang="lang" @toggle-theme="toggleTheme" @change-lang="changeLang" />
   <main>
-    <HeroSection :active-mode="activeMode" @select-mode="activeMode = $event" />
-    <TrajectorySection />
-    <ProjectReelShowcase />
-    <ServicesMatrix :preferred-axis="recommendedAxis" @book-service="handleBookService" />
-    <SmartContact :preselected="preselectedBooking" />
+    <HeroSection :active-mode="activeMode" :lang="lang" @select-mode="activeMode = $event" />
+    <TrajectorySection :lang="lang" />
+    <ProjectReelShowcase :lang="lang" />
+    <ServicesMatrix :preferred-axis="recommendedAxis" :lang="lang" @book-service="handleBookService" />
+    <SmartContact :preselected="preselectedBooking" :lang="lang" />
   </main>
-  <FooterSection />
+  <FooterSection :lang="lang" />
 </template>
