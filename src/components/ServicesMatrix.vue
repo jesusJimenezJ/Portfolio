@@ -1,6 +1,7 @@
 <script setup>
 import { ref, computed, watch } from 'vue'
 import { SERVICES_I18N } from '../data/portfolioData.js'
+import { GALLERY_PHOTOS } from '../data/galleryData.js'
 import { I18N } from '../data/i18nData.js'
 
 const props = defineProps({
@@ -11,6 +12,7 @@ const emit = defineEmits(['book-service'])
 
 const activeAxisId = ref(props.preferredAxis)
 const selectedService = ref(null)
+const lightboxPhoto = ref(null)
 
 watch(() => props.preferredAxis, (newVal) => {
   if (newVal) activeAxisId.value = newVal
@@ -70,11 +72,24 @@ function handleCardLeave(e) {
           <div class="axis-banner">
             <h3>{{ currentAxis.title }}</h3>
             <p>{{ currentAxis.description }}</p>
-            <div v-if="currentAxis.id === 'visual'" class="visual-showcase-bar">
-              <span>📸 {{ I18N[lang].services.visualPortfolioLabel }}</span>
-              <a href="https://www.instagram.com/elisee.centro/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
-                {{ I18N[lang].services.visualPortfolioBtn }}
-              </a>
+            <div v-if="currentAxis.id === 'visual' && GALLERY_PHOTOS.length" class="photo-gallery-block">
+              <div class="photo-grid">
+                <button
+                  v-for="photo in GALLERY_PHOTOS"
+                  :key="photo.src"
+                  type="button"
+                  class="photo-thumb"
+                  @click="lightboxPhoto = photo"
+                >
+                  <img :src="photo.src" :alt="photo.alt" loading="lazy" decoding="async" />
+                </button>
+              </div>
+              <div class="visual-showcase-bar">
+                <span>📸 {{ I18N[lang].services.visualPortfolioLabel }} ({{ GALLERY_PHOTOS.length }})</span>
+                <a href="https://www.instagram.com/elisee.centro/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  {{ I18N[lang].services.visualPortfolioBtn }}
+                </a>
+              </div>
             </div>
           </div>
 
@@ -127,6 +142,14 @@ function handleCardLeave(e) {
             <button type="button" class="btn btn-primary" @click="handleQuote(selectedService)">
               {{ I18N[lang].services.modalCta }}
             </button>
+          </div>
+        </div>
+      </Transition>
+      <Transition name="modal-pop">
+        <div v-if="lightboxPhoto" class="modal-backdrop" @click.self="lightboxPhoto = null" role="dialog" aria-modal="true">
+          <div class="lightbox-card">
+            <button type="button" class="close-btn lightbox-close" @click="lightboxPhoto = null" aria-label="Cerrar">✕</button>
+            <img :src="lightboxPhoto.src" :alt="lightboxPhoto.alt" />
           </div>
         </div>
       </Transition>

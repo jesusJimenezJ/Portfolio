@@ -1,6 +1,7 @@
 <script setup>
 import { ref, onMounted, onUnmounted, computed } from 'vue'
 import { PROJECTS_I18N } from '../data/portfolioData.js'
+import { GALLERY_PHOTOS } from '../data/galleryData.js'
 import { I18N } from '../data/i18nData.js'
 
 const props = defineProps({
@@ -136,7 +137,16 @@ onUnmounted(() => {
                     <div class="mock-title">{{ currentProject.title }}</div>
                     <div class="mock-sub">{{ currentProject.category }}</div>
                   </div>
-                  <div class="mock-cards">
+                  <div v-if="currentProject.isInstagram && GALLERY_PHOTOS.length" class="mock-photo-strip">
+                    <img
+                      v-for="p in GALLERY_PHOTOS.slice(0, 4)"
+                      :key="p.src"
+                      :src="p.src"
+                      :alt="p.alt"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div v-else class="mock-cards">
                     <div class="mock-card" v-for="m in currentProject.metrics" :key="m.label">
                       <span class="mock-num">{{ m.value }}</span>
                       <span class="mock-lbl">{{ m.label }}</span>
