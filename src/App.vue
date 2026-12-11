@@ -1,5 +1,5 @@
 ﻿<script setup>
-import { ref, computed } from 'vue'
+import { ref, computed, onMounted } from 'vue'
 import { PROFILE_MODES } from './data/portfolioData.js'
 import NavBar from './components/NavBar.vue'
 import HeroSection from './components/HeroSection.vue'
@@ -31,6 +31,25 @@ function handleBookService(payload) {
     document.getElementById('contacto')?.scrollIntoView({ behavior: 'smooth' })
   }
 }
+
+onMounted(() => {
+  if (typeof IntersectionObserver === 'undefined') return
+  const sections = document.querySelectorAll('main > section:not(:first-child)')
+  sections.forEach(sec => sec.classList.add('reveal-up'))
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible')
+          observer.unobserve(entry.target)
+        }
+      })
+    },
+    { threshold: 0.08 }
+  )
+  sections.forEach(sec => observer.observe(sec))
+})
 </script>
 
 <template>

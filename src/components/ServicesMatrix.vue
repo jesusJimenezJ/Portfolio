@@ -22,6 +22,23 @@ function handleQuote(service) {
   selectedService.value = null
   emit('book-service', { axis: currentAxis.value.title, service: service.name })
 }
+
+function handleCardMove(e) {
+  const card = e.currentTarget
+  const rect = card.getBoundingClientRect()
+  const x = e.clientX - rect.left
+  const y = e.clientY - rect.top
+  const rotateY = ((x / rect.width) - 0.5) * 7
+  const rotateX = ((y / rect.height) - 0.5) * -7
+  card.style.setProperty('--mouse-x', `${x}px`)
+  card.style.setProperty('--mouse-y', `${y}px`)
+  card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-4px)`
+}
+
+function handleCardLeave(e) {
+  const card = e.currentTarget
+  card.style.transform = ''
+}
 </script>
 
 <template>
@@ -48,53 +65,65 @@ function handleQuote(service) {
         </button>
       </div>
 
-      <div class="axis-banner">
-        <h3>{{ currentAxis.title }}</h3>
-        <p>{{ currentAxis.description }}</p>
-      </div>
-
-      <div class="services-grid">
-        <article v-for="srv in currentAxis.services" :key="srv.id" class="service-card">
-          <div>
-            <h4>{{ srv.name }}</h4>
-            <p class="tagline">{{ srv.tagline }}</p>
-            <ul class="deliverables">
-              <li v-for="item in srv.deliverables" :key="item">{{ item }}</li>
-            </ul>
+      <Transition name="axis-fade" mode="out-in">
+        <div :key="currentAxis.id">
+          <div class="axis-banner">
+            <h3>{{ currentAxis.title }}</h3>
+            <p>{{ currentAxis.description }}</p>
           </div>
 
-          <div class="card-footer">
-            <span class="ideal-for"><strong>Ideal para:</strong> {{ srv.idealFor }}</span>
-            <div class="card-actions">
-              <button type="button" class="btn btn-outline btn-sm" @click="selectedService = srv">
-                Ver detalle
-              </button>
-              <button type="button" class="btn btn-primary btn-sm" @click="handleQuote(srv)">
-                Agendar / Cotizar
-              </button>
-            </div>
-          </div>
-        </article>
-      </div>
+          <div class="services-grid">
+            <article
+              v-for="srv in currentAxis.services"
+              :key="srv.id"
+              class="service-card interactive-tilt"
+              @mousemove="handleCardMove"
+              @mouseleave="handleCardLeave"
+            >
+              <div>
+                <h4>{{ srv.name }}</h4>
+                <p class="tagline">{{ srv.tagline }}</p>
+                <ul class="deliverables">
+                  <li v-for="item in srv.deliverables" :key="item">{{ item }}</li>
+                </ul>
+              </div>
 
-      <div v-if="selectedService" class="modal-backdrop" @click.self="selectedService = null" role="dialog" aria-modal="true">
-        <div class="modal-card">
-          <div class="modal-top">
-            <span class="section-eyebrow">{{ currentAxis.title }}</span>
-            <button type="button" class="close-btn" @click="selectedService = null" aria-label="Cerrar">✕</button>
+              <div class="card-footer">
+                <span class="ideal-for"><strong>Ideal para:</strong> {{ srv.idealFor }}</span>
+                <div class="card-actions">
+                  <button type="button" class="btn btn-outline btn-sm" @click="selectedService = srv">
+                    Ver detalle
+                  </button>
+                  <button type="button" class="btn btn-primary btn-sm" @click="handleQuote(srv)">
+                    Agendar / Cotizar
+                  </button>
+                </div>
+              </div>
+            </article>
           </div>
-          <h3>{{ selectedService.name }}</h3>
-          <p class="modal-sub">{{ selectedService.tagline }}</p>
-          <h4>Qué incluye este servicio:</h4>
-          <ul class="deliverables">
-            <li v-for="item in selectedService.deliverables" :key="item">{{ item }}</li>
-          </ul>
-          <p class="modal-ideal"><strong>Dirigido a:</strong> {{ selectedService.idealFor }}</p>
-          <button type="button" class="btn btn-primary" @click="handleQuote(selectedService)">
-            Solicitar este servicio ahora →
-          </button>
         </div>
-      </div>
+      </Transition>
+
+      <Transition name="modal-pop">
+        <div v-if="selectedService" class="modal-backdrop" @click.self="selectedService = null" role="dialog" aria-modal="true">
+          <div class="modal-card">
+            <div class="modal-top">
+              <span class="section-eyebrow">{{ currentAxis.title }}</span>
+              <button type="button" class="close-btn" @click="selectedService = null" aria-label="Cerrar">✕</button>
+            </div>
+            <h3>{{ selectedService.name }}</h3>
+            <p class="modal-sub">{{ selectedService.tagline }}</p>
+            <h4>Qué incluye este servicio:</h4>
+            <ul class="deliverables">
+              <li v-for="item in selectedService.deliverables" :key="item">{{ item }}</li>
+            </ul>
+            <p class="modal-ideal"><strong>Dirigido a:</strong> {{ selectedService.idealFor }}</p>
+            <button type="button" class="btn btn-primary" @click="handleQuote(selectedService)">
+              Solicitar este servicio ahora →
+            </button>
+          </div>
+        </div>
+      </Transition>
     </div>
   </section>
 </template>
@@ -118,7 +147,11 @@ function handleQuote(service) {
   color: var(--text-secondary);
   cursor: pointer;
   text-align: left;
-  transition: all 0.2s ease;
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+.axis-tab:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-tech);
 }
 .axis-tab.active {
   border-color: var(--accent-tech);
@@ -161,6 +194,10 @@ function handleQuote(service) {
   justify-content: space-between;
   gap: 1.5rem;
   box-shadow: var(--shadow-sm);
+}
+.service-card:hover {
+  border-color: var(--accent-tech);
+  box-shadow: var(--shadow-md);
 }
 .service-card h4 {
   font-size: 1.15rem;
@@ -246,6 +283,26 @@ function handleQuote(service) {
   margin: 1.25rem 0 1.5rem;
   font-size: 0.88rem;
   color: var(--text-secondary);
+}
+.axis-fade-enter-active,
+.axis-fade-leave-active {
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+.axis-fade-enter-from {
+  opacity: 0;
+  transform: translateY(8px);
+}
+.axis-fade-leave-to {
+  opacity: 0;
+  transform: translateY(-8px);
+}
+.modal-pop-enter-active,
+.modal-pop-leave-active {
+  transition: opacity 0.2s ease;
+}
+.modal-pop-enter-from,
+.modal-pop-leave-to {
+  opacity: 0;
 }
 @media (max-width: 820px) {
   .axes-tabs {
