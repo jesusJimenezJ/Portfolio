@@ -1,4 +1,4 @@
-﻿<script setup>
+<script setup>
 import { ref, onMounted, onUnmounted, computed } from 'vue'
 import { PROJECTS_REEL } from '../data/portfolioData.js'
 

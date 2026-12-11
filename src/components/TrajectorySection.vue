@@ -1,4 +1,4 @@
-﻿<script setup>
+<script setup>
 import { ref, computed } from 'vue'
 import { TRAJECTORY_ITEMS, ACADEMIC_DEGREES, CISCO_BADGES } from '../data/portfolioData.js'
 

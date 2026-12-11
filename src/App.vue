@@ -1,4 +1,4 @@
-﻿<script setup>
+<script setup>
 import { ref, computed, onMounted } from 'vue'
 import { PROFILE_MODES } from './data/portfolioData.js'
 import NavBar from './components/NavBar.vue'

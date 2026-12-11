@@ -1,4 +1,4 @@
-﻿export const PROFILE_MODES = [
+export const PROFILE_MODES = [
   {
     id: 'all',
     label: 'Visión Integral',

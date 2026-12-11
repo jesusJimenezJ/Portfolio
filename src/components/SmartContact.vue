@@ -1,4 +1,4 @@
-﻿<script setup>
+<script setup>
 import { ref, computed, watch } from 'vue'
 import { SERVICES_AXES } from '../data/portfolioData.js'
 

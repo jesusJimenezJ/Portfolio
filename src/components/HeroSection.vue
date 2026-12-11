@@ -1,4 +1,4 @@
-﻿<script setup>
+<script setup>
 import { computed, ref, onMounted, onUnmounted, watch } from 'vue'
 import { PROFILE_MODES } from '../data/portfolioData.js'
 

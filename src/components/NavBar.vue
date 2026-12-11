@@ -1,4 +1,4 @@
-﻿<script setup>
+<script setup>
 defineProps({
   theme: { type: String, required: true }
 })

@@ -1,4 +1,4 @@
-﻿import { createSSRApp, createApp } from 'vue'
+import { createSSRApp, createApp } from 'vue'
 import App from './App.vue'
 import './assets/main.css'
 
