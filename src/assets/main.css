@@ -1006,3 +1006,262 @@ body {
   object-fit: cover;
   display: block;
 }
+/* --- Cinema Showcase estilo Apple TV+ / Max / Prime --- */
+.cinema-showcase-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.cinema-role-strip {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 1.5rem;
+  align-items: center;
+  padding: 1.25rem 1.5rem;
+  border-radius: 16px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+@media (max-width: 768px) {
+  .cinema-role-strip {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+}
+.cinema-player {
+  border-radius: 24px;
+  overflow: hidden;
+  background: #070b14;
+  box-shadow: 0 24px 60px -15px rgba(2, 6, 23, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.cinema-stage {
+  position: relative;
+  width: 100%;
+  height: clamp(380px, 58vh, 580px);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #050811;
+}
+.cinema-ambient-bg {
+  position: absolute;
+  inset: -12%;
+  width: 124%;
+  height: 124%;
+  object-fit: cover;
+  filter: blur(34px) saturate(1.45) brightness(0.45);
+  transform: scale(1.08);
+  pointer-events: none;
+  z-index: 1;
+}
+.cinema-vignette {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at center, transparent 35%, rgba(5, 8, 17, 0.65) 100%),
+    linear-gradient(to top, rgba(5, 8, 17, 0.94) 0%, rgba(5, 8, 17, 0.35) 36%, transparent 68%);
+  pointer-events: none;
+  z-index: 2;
+}
+.cinema-frame {
+  position: relative;
+  z-index: 3;
+  height: 84%;
+  max-width: 86%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: zoom-in;
+  margin-bottom: 2.2rem;
+}
+.cinema-frame img {
+  max-height: 100%;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.cinema-frame:hover img {
+  transform: scale(1.018);
+}
+.cinema-arrow {
+  position: absolute;
+  top: 46%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 46px;
+  height: 46px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  color: #fff;
+  font-size: 1.65rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.78;
+  transition: opacity 0.25s ease, transform 0.25s ease, background 0.25s ease;
+}
+.cinema-arrow:hover {
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.22);
+  transform: translateY(-50%) scale(1.08);
+}
+.cinema-arrow.prev { left: 1.15rem; }
+.cinema-arrow.next { right: 1.15rem; }
+
+.cinema-hud {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 4;
+  padding: 1.25rem 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+}
+.cinema-tag {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #f472b6;
+  margin-bottom: 0.25rem;
+}
+.cinema-caption {
+  margin: 0;
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: #f8fafc;
+  letter-spacing: -0.01em;
+}
+.cinema-submeta {
+  margin: 0.2rem 0 0;
+  font-size: 0.82rem;
+  color: rgba(226, 232, 240, 0.72);
+}
+.cinema-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+.cinema-glass-btn {
+  padding: 0.55rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: #f8fafc;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.cinema-glass-btn:hover {
+  background: rgba(255, 255, 255, 0.22);
+  transform: translateY(-1px);
+}
+.cinema-glass-btn.primary {
+  background: #ffffff;
+  color: #090d16;
+  border-color: #ffffff;
+}
+.cinema-glass-btn.primary:hover {
+  background: #e2e8f0;
+}
+
+/* Riel inferior estilo Apple TV / Prime Video */
+.cinema-rail-wrap {
+  padding: 1rem 1.5rem 1.25rem;
+  background: linear-gradient(180deg, #070b14 0%, #0b1120 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+.cinema-rail {
+  display: flex;
+  gap: 0.7rem;
+  overflow-x: auto;
+  padding: 0.25rem 0.15rem 0.5rem;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
+}
+.cinema-poster {
+  position: relative;
+  flex: 0 0 108px;
+  aspect-ratio: 16 / 10;
+  padding: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid transparent;
+  background: #111827;
+  opacity: 0.52;
+  cursor: pointer;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+.cinema-poster:hover {
+  opacity: 0.9;
+  transform: scale(1.06);
+}
+.cinema-poster.active {
+  opacity: 1;
+  border-color: #ffffff;
+  transform: scale(1.08);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.65);
+}
+.cinema-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.poster-index {
+  position: absolute;
+  bottom: 4px;
+  right: 6px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+}
+
+/* Transiciones cinematográficas */
+.cinema-fade-enter-active, .cinema-fade-leave-active {
+  transition: opacity 0.75s ease;
+}
+.cinema-fade-enter-from, .cinema-fade-leave-to {
+  opacity: 0;
+}
+.cinema-zoom-enter-active, .cinema-zoom-leave-active {
+  transition: opacity 0.38s ease, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.cinema-zoom-enter-from {
+  opacity: 0;
+  transform: scale(0.96);
+}
+.cinema-zoom-leave-to {
+  opacity: 0;
+  transform: scale(1.02);
+}
+.cinema-lightbox-bg {
+  background: rgba(3, 7, 18, 0.92);
+  backdrop-filter: blur(12px);
+}
+.cinema-lightbox-card {
+  background: #050811;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
