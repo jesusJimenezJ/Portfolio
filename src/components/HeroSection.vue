@@ -1,5 +1,6 @@
 <script setup>
 import { computed, ref, onMounted, onUnmounted } from 'vue'
+import { RouterLink } from 'vue-router'
 import { I18N } from '../data/i18nData.js'
 
 const props = defineProps({
@@ -468,8 +469,8 @@ onMounted(() => {
             <p class="hero-sub">{{ currentContent.subheadline }}</p>
 
             <div class="hero-actions">
-              <a href="#servicios" class="btn btn-primary" @pointerdown.stop @click.stop>{{ I18N[lang].hero.ctaPrimary }}</a>
-              <a href="#proyectos" class="btn btn-outline" @pointerdown.stop @click.stop>{{ I18N[lang].hero.ctaSecondary }}</a>
+              <RouterLink to="/servicios" class="btn btn-primary" @pointerdown.stop @click.stop>{{ I18N[lang].hero.ctaPrimary }}</RouterLink>
+              <RouterLink to="/proyectos" class="btn btn-outline" @pointerdown.stop @click.stop>{{ I18N[lang].hero.ctaSecondary }}</RouterLink>
             </div>
 
             <div class="hero-meta">

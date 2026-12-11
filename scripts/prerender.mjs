@@ -1,30 +1,41 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { renderToString } from 'vue/server-renderer'
 import { createServer } from 'vite'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const distPath = path.resolve(__dirname, '../dist')
-const indexHtmlPath = path.join(distPath, 'index.html')
+const root = path.resolve(__dirname, '..')
+const distDir = path.join(root, 'dist')
+const routesToPrerender = ['/', '/trayectoria', '/proyectos', '/servicios', '/contacto']
 
 async function prerender() {
-  console.log('Ejecutando prerenderizado estatico (SSG)...')
   const vite = await createServer({
+    root,
+    logLevel: 'silent',
     server: { middlewareMode: true },
     appType: 'custom'
   })
 
   try {
-    const { createPortfolioApp } = await vite.ssrLoadModule('/src/main.js')
-    const app = createPortfolioApp()
-    const appHtml = await renderToString(app)
+    const { render } = await vite.ssrLoadModule('/src/entry-server.js')
+    const templatePath = path.join(distDir, 'index.html')
+    const template = fs.readFileSync(templatePath, 'utf-8')
 
-    const template = fs.readFileSync(indexHtmlPath, 'utf-8')
-    const finalHtml = template.replace('<div id="app"></div>', `<div id="app">${appHtml}</div>`)
+    for (const route of routesToPrerender) {
+      const appHtml = await render(route)
+      const html = template.replace('<!--ssr-outlet-->', appHtml)
 
-    fs.writeFileSync(indexHtmlPath, finalHtml, 'utf-8')
-    console.log('Prerenderizado completado en dist/index.html')
+      if (route === '/') {
+        fs.writeFileSync(templatePath, html, 'utf-8')
+        // Crear 404.html para soporte de rutas limpias en GitHub Pages
+        fs.writeFileSync(path.join(distDir, '404.html'), html, 'utf-8')
+      } else {
+        const routeDir = path.join(distDir, route.slice(1))
+        fs.mkdirSync(routeDir, { recursive: true })
+        fs.writeFileSync(path.join(routeDir, 'index.html'), html, 'utf-8')
+      }
+      console.log(`✓ Página estática generada: ${route}`)
+    }
   } finally {
     await vite.close()
   }

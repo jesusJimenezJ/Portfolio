@@ -1,7 +1,8 @@
 <script setup>
+import { RouterLink } from 'vue-router'
 import { LANGUAGES, I18N } from '../data/i18nData.js'
 
-const props = defineProps({
+defineProps({
   theme: { type: String, required: true },
   lang: { type: String, required: true }
 })
@@ -11,16 +12,16 @@ defineEmits(['toggle-theme', 'change-lang'])
 <template>
   <header class="navbar">
     <div class="container nav-inner">
-      <a href="#" class="brand" aria-label="Inicio - Jesús Jiménez">
+      <RouterLink to="/" class="brand" aria-label="Inicio - Jesús Jiménez">
         <span class="brand-mark">JJ</span>
         <span class="brand-name">Jesús Jiménez</span>
-      </a>
+      </RouterLink>
 
       <nav class="nav-links" aria-label="Navegación principal">
-        <a href="#trayectoria">{{ I18N[lang].nav.trajectory }}</a>
-        <a href="#proyectos">{{ I18N[lang].nav.projects }}</a>
-        <a href="#servicios">{{ I18N[lang].nav.services }}</a>
-        <a href="#contacto" class="nav-cta">{{ I18N[lang].nav.cta }}</a>
+        <RouterLink to="/trayectoria">{{ I18N[lang].nav.trajectory }}</RouterLink>
+        <RouterLink to="/proyectos">{{ I18N[lang].nav.projects }}</RouterLink>
+        <RouterLink to="/servicios">{{ I18N[lang].nav.services }}</RouterLink>
+        <RouterLink to="/contacto" class="nav-cta">{{ I18N[lang].nav.cta }}</RouterLink>
       </nav>
 
       <div class="nav-controls">
