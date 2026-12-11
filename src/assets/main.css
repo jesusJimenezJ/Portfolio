@@ -130,20 +130,6 @@ body {
   border-color: var(--accent-tech);
 }
 
-:focus-visible {
-  outline: 2px solid var(--accent-tech);
-  outline-offset: 3px;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
-}
-
-/* --- Interactividad y Dinamismo GPU (100/100 Lighthouse) --- */
 .reveal-up {
   opacity: 0;
   transform: translateY(22px);
@@ -180,4 +166,17 @@ body {
 
 .interactive-tilt:hover::after {
   opacity: 1;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-tech);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
