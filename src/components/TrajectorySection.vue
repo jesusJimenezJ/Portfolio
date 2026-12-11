@@ -233,8 +233,8 @@ onUnmounted(() => {
         </div>
 
         <aside class="credentials-box">
-          <h3>{{ I18N[lang].trajectory.degreesTitle }} ({{ filteredDegrees.length }})</h3>
-          <ul class="degree-list">
+          <h3 v-if="filteredDegrees.length">{{ I18N[lang].trajectory.degreesTitle }} ({{ filteredDegrees.length }})</h3>
+          <ul v-if="filteredDegrees.length" class="degree-list">
             <li v-for="deg in filteredDegrees" :key="deg.title">
               <strong>{{ deg.title }}</strong>
               <span>{{ deg.institution }}</span>
