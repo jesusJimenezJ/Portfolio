@@ -1,5 +1,5 @@
 <script setup>
-import { computed, ref, onMounted, onUnmounted, watch } from 'vue'
+import { computed, ref, onMounted, onUnmounted } from 'vue'
 import { PROFILE_MODES } from '../data/portfolioData.js'
 
 const props = defineProps({
@@ -14,12 +14,13 @@ const currentContent = computed(() =>
 const canvasRef = ref(null)
 let animId = null
 let mouse = { x: -999, y: -999 }
+let triggerWave = null
 
-const modeColors = {
-  all: '#0284C7',
-  tech: '#38BDF8',
-  mind: '#0D9488',
-  health: '#8B5CF6'
+const modePalettes = {
+  all: { soma: '#0284C7', spike: '#F59E0B', glow: '#38BDF8' },
+  tech: { soma: '#0284C7', spike: '#38BDF8', glow: '#7DD3FC' },
+  mind: { soma: '#0D9488', spike: '#F59E0B', glow: '#2DD4BF' },
+  health: { soma: '#7C3AED', spike: '#10B981', glow: '#A78BFA' }
 }
 
 function handleMouseMove(e) {
@@ -34,6 +35,12 @@ function handleMouseLeave() {
   mouse.y = -999
 }
 
+function handleCanvasClick(e) {
+  const rect = canvasRef.value?.getBoundingClientRect()
+  if (!rect || !triggerWave) return
+  triggerWave(e.clientX - rect.left, e.clientY - rect.top, 220)
+}
+
 onMounted(() => {
   const canvas = canvasRef.value
   if (!canvas || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
@@ -41,14 +48,72 @@ onMounted(() => {
   let width = (canvas.width = canvas.offsetWidth)
   let height = (canvas.height = canvas.offsetHeight)
 
-  const nodeCount = Math.min(38, Math.floor((width * height) / 18000))
-  const nodes = Array.from({ length: nodeCount }, () => ({
-    x: Math.random() * width,
-    y: Math.random() * height,
-    vx: (Math.random() - 0.5) * 0.55,
-    vy: (Math.random() - 0.5) * 0.55,
-    r: Math.random() * 2 + 1.5
-  }))
+  const neuronCount = Math.min(30, Math.max(16, Math.floor((width * height) / 26000)))
+  const neurons = Array.from({ length: neuronCount }, (_, id) => {
+    const dendrites = Array.from({ length: 4 }, (_, d) => {
+      const baseAngle = (Math.PI * 2 * d) / 4 + Math.random() * 0.7
+      return {
+        angle: baseAngle,
+        len: 14 + Math.random() * 14,
+        curve: (Math.random() - 0.5) * 12
+      }
+    })
+    return {
+      id,
+      x: Math.random() * width,
+      y: Math.random() * height,
+      vx: (Math.random() - 0.5) * 0.25,
+      vy: (Math.random() - 0.5) * 0.25,
+      radius: 3.2 + Math.random() * 1.8,
+      charge: 0,
+      refractory: 0,
+      dendrites,
+      synapses: []
+    }
+  })
+
+  // Construir conexiones axónicas dirigidas (sinapsis)
+  neurons.forEach((n, i) => {
+    const neighbors = neurons
+      .map((m, j) => ({ j, dist: Math.hypot(n.x - m.x, n.y - m.y) }))
+      .filter(item => item.j !== i && item.dist < 260)
+      .sort((a, b) => a.dist - b.dist)
+      .slice(0, 3)
+
+    n.synapses = neighbors.map(nb => ({
+      target: nb.j,
+      bend: (Math.random() - 0.5) * 45,
+      flash: 0
+    }))
+  })
+
+  const pulses = []
+
+  function fireNeuron(neuronIndex, intensity = 1) {
+    const n = neurons[neuronIndex]
+    if (!n || n.refractory > 0) return
+    n.charge = intensity
+    n.refractory = 55 // periodo refractario en frames
+
+    n.synapses.forEach(syn => {
+      pulses.push({
+        from: neuronIndex,
+        to: syn.target,
+        syn,
+        t: 0,
+        speed: 0.024 + Math.random() * 0.012,
+        intensity
+      })
+    })
+  }
+
+  triggerWave = (cx, cy, radius) => {
+    neurons.forEach((n, idx) => {
+      if (Math.hypot(n.x - cx, n.y - cy) < radius) {
+        fireNeuron(idx, 1)
+      }
+    })
+  }
 
   const onResize = () => {
     if (!canvas) return
@@ -57,59 +122,160 @@ onMounted(() => {
   }
   window.addEventListener('resize', onResize, { passive: true })
 
+  function getQuadPoint(x0, y0, cx, cy, x1, y1, t) {
+    const inv = 1 - t
+    return {
+      x: inv * inv * x0 + 2 * inv * t * cx + t * t * x1,
+      y: inv * inv * y0 + 2 * inv * t * cy + t * t * y1
+    }
+  }
+
   function draw() {
     ctx.clearRect(0, 0, width, height)
-    const color = modeColors[props.activeMode] || '#0284C7'
+    const pal = modePalettes[props.activeMode] || modePalettes.all
 
-    for (let i = 0; i < nodes.length; i++) {
-      const n = nodes[i]
+    // 1. Actualizar posiciones y detectar proximidad del cursor (estímulo umbral)
+    for (let i = 0; i < neurons.length; i++) {
+      const n = neurons[i]
       n.x += n.vx
       n.y += n.vy
-      if (n.x < 0 || n.x > width) n.vx *= -1
-      if (n.y < 0 || n.y > height) n.vy *= -1
+      if (n.x < 20 || n.x > width - 20) n.vx *= -1
+      if (n.y < 20 || n.y > height - 20) n.vy *= -1
 
-      const dxMouse = mouse.x - n.x
-      const dyMouse = mouse.y - n.y
-      const distMouse = Math.hypot(dxMouse, dyMouse)
-      if (distMouse < 140) {
-        n.x -= dxMouse * 0.012
-        n.y -= dyMouse * 0.012
-      }
+      if (n.charge > 0) n.charge = Math.max(0, n.charge - 0.03)
+      if (n.refractory > 0) n.refractory--
 
-      ctx.beginPath()
-      ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2)
-      ctx.fillStyle = color
-      ctx.globalAlpha = 0.45
-      ctx.fill()
-
-      for (let j = i + 1; j < nodes.length; j++) {
-        const m = nodes[j]
-        const dist = Math.hypot(n.x - m.x, n.y - m.y)
-        if (dist < 130) {
-          ctx.beginPath()
-          ctx.moveTo(n.x, n.y)
-          ctx.lineTo(m.x, m.y)
-          ctx.strokeStyle = color
-          ctx.globalAlpha = (1 - dist / 130) * 0.22
-          ctx.lineWidth = 1
-          ctx.stroke()
-        }
-      }
-
-      if (distMouse < 160) {
-        ctx.beginPath()
-        ctx.moveTo(n.x, n.y)
-        ctx.lineTo(mouse.x, mouse.y)
-        ctx.strokeStyle = color
-        ctx.globalAlpha = (1 - distMouse / 160) * 0.35
-        ctx.lineWidth = 1.2
-        ctx.stroke()
+      const distMouse = Math.hypot(mouse.x - n.x, mouse.y - n.y)
+      if (distMouse < 95 && n.refractory === 0) {
+        fireNeuron(i, 1)
       }
     }
+
+    // 2. Dibujar axones curvos y hendiduras sinápticas
+    for (let i = 0; i < neurons.length; i++) {
+      const n = neurons[i]
+      for (const syn of n.synapses) {
+        const target = neurons[syn.target]
+        const dist = Math.hypot(target.x - n.x, target.y - n.y)
+        if (dist > 340) continue
+
+        if (syn.flash > 0) syn.flash = Math.max(0, syn.flash - 0.04)
+
+        const midX = (n.x + target.x) / 2 - ((target.y - n.y) / dist) * syn.bend
+        const midY = (n.y + target.y) / 2 + ((target.x - n.x) / dist) * syn.bend
+
+        // Terminar axón justo antes del soma receptor (hendidura sináptica)
+        const endPt = getQuadPoint(n.x, n.y, midX, midY, target.x, target.y, 0.91)
+
+        ctx.beginPath()
+        ctx.moveTo(n.x, n.y)
+        ctx.quadraticCurveTo(midX, midY, endPt.x, endPt.y)
+        ctx.strokeStyle = syn.flash > 0.1 ? pal.spike : pal.soma
+        ctx.globalAlpha = (1 - dist / 340) * (0.14 + syn.flash * 0.45)
+        ctx.lineWidth = syn.flash > 0.1 ? 1.6 : 0.9
+        ctx.stroke()
+
+        // Botón terminal sináptico
+        ctx.beginPath()
+        ctx.arc(endPt.x, endPt.y, syn.flash > 0.1 ? 2.6 : 1.5, 0, Math.PI * 2)
+        ctx.fillStyle = syn.flash > 0.1 ? pal.spike : pal.soma
+        ctx.globalAlpha = (1 - dist / 340) * (0.28 + syn.flash * 0.7)
+        ctx.fill()
+      }
+    }
+
+    // 3. Dibujar potenciales de acción viajando por los axones
+    for (let p = pulses.length - 1; p >= 0; p--) {
+      const pulse = pulses[p]
+      pulse.t += pulse.speed
+
+      const n = neurons[pulse.from]
+      const target = neurons[pulse.to]
+      const dist = Math.hypot(target.x - n.x, target.y - n.y) || 1
+      const midX = (n.x + target.x) / 2 - ((target.y - n.y) / dist) * pulse.syn.bend
+      const midY = (n.y + target.y) / 2 + ((target.x - n.x) / dist) * pulse.syn.bend
+
+      if (pulse.t >= 0.91) {
+        // Sinapsis activada: destello en hendidura y propagación atenuada
+        pulse.syn.flash = 1
+        if (pulse.intensity > 0.45) {
+          fireNeuron(pulse.to, pulse.intensity * 0.65)
+        }
+        pulses.splice(p, 1)
+        continue
+      }
+
+      // Estela eléctrica del potencial de acción
+      const head = getQuadPoint(n.x, n.y, midX, midY, target.x, target.y, pulse.t)
+      const tailT = Math.max(0, pulse.t - 0.14)
+      const tail = getQuadPoint(n.x, n.y, midX, midY, target.x, target.y, tailT)
+
+      const grad = ctx.createLinearGradient(tail.x, tail.y, head.x, head.y)
+      grad.addColorStop(0, 'transparent')
+      grad.addColorStop(0.6, pal.glow)
+      grad.addColorStop(1, pal.spike)
+
+      ctx.beginPath()
+      ctx.moveTo(tail.x, tail.y)
+      ctx.lineTo(head.x, head.y)
+      ctx.strokeStyle = grad
+      ctx.globalAlpha = 0.95
+      ctx.lineWidth = 2.6
+      ctx.stroke()
+
+      // Núcleo brillante del impulso
+      ctx.beginPath()
+      ctx.arc(head.x, head.y, 3.2, 0, Math.PI * 2)
+      ctx.fillStyle = pal.spike
+      ctx.globalAlpha = 1
+      ctx.fill()
+    }
+
+    // 4. Dibujar somas neuronales y dendritas
+    for (const n of neurons) {
+      // Dendritas ramificadas
+      for (const d of n.dendrites) {
+        const dx = n.x + Math.cos(d.angle) * d.len
+        const dy = n.y + Math.sin(d.angle) * d.len
+        const cx = (n.x + dx) / 2 - Math.sin(d.angle) * d.curve
+        const cy = (n.y + dy) / 2 + Math.cos(d.angle) * d.curve
+
+        ctx.beginPath()
+        ctx.moveTo(n.x, n.y)
+        ctx.quadraticCurveTo(cx, cy, dx, dy)
+        ctx.strokeStyle = n.charge > 0.2 ? pal.spike : pal.soma
+        ctx.globalAlpha = 0.22 + n.charge * 0.55
+        ctx.lineWidth = 0.85
+        ctx.stroke()
+      }
+
+      // Halo de despolarización del soma
+      if (n.charge > 0.05) {
+        const halo = ctx.createRadialGradient(n.x, n.y, 1, n.x, n.y, n.radius * 5.5)
+        halo.addColorStop(0, pal.spike)
+        halo.addColorStop(0.45, pal.glow)
+        halo.addColorStop(1, 'transparent')
+        ctx.beginPath()
+        ctx.arc(n.x, n.y, n.radius * 5.5, 0, Math.PI * 2)
+        ctx.fillStyle = halo
+        ctx.globalAlpha = n.charge * 0.65
+        ctx.fill()
+      }
+
+      // Cuerpo celular (soma)
+      ctx.beginPath()
+      ctx.arc(n.x, n.y, n.radius + n.charge * 1.6, 0, Math.PI * 2)
+      ctx.fillStyle = n.charge > 0.35 ? pal.spike : pal.soma
+      ctx.globalAlpha = 0.45 + n.charge * 0.55
+      ctx.fill()
+    }
+
     ctx.globalAlpha = 1
     animId = requestAnimationFrame(draw)
   }
 
+  // Disparo inicial sutil al cargar
+  setTimeout(() => fireNeuron(0, 0.9), 400)
   animId = requestAnimationFrame(draw)
 
   onUnmounted(() => {
@@ -120,7 +286,12 @@ onMounted(() => {
 </script>
 
 <template>
-  <section class="hero" @mousemove="handleMouseMove" @mouseleave="handleMouseLeave">
+  <section
+    class="hero"
+    @mousemove="handleMouseMove"
+    @mouseleave="handleMouseLeave"
+    @click="handleCanvasClick"
+  >
     <canvas ref="canvasRef" class="neural-canvas" aria-hidden="true"></canvas>
 
     <div class="container hero-container">
@@ -133,7 +304,7 @@ onMounted(() => {
           :aria-selected="activeMode === mode.id"
           class="intent-pill"
           :class="{ active: activeMode === mode.id }"
-          @click="emit('select-mode', mode.id)"
+          @click.stop="emit('select-mode', mode.id)"
         >
           {{ mode.label }}
         </button>
@@ -147,8 +318,8 @@ onMounted(() => {
             <p class="hero-sub">{{ currentContent.subheadline }}</p>
 
             <div class="hero-actions">
-              <a href="#servicios" class="btn btn-primary">Explorar 4 Ejes de Servicio</a>
-              <a href="#proyectos" class="btn btn-outline">Ver Reel Interactivo</a>
+              <a href="#servicios" class="btn btn-primary" @click.stop>Explorar 4 Ejes de Servicio</a>
+              <a href="#proyectos" class="btn btn-outline" @click.stop>Ver Reel Interactivo</a>
             </div>
 
             <div class="hero-meta">
@@ -183,162 +354,3 @@ onMounted(() => {
     </div>
   </section>
 </template>
-
-<style scoped>
-.hero {
-  position: relative;
-  overflow: hidden;
-  padding: 4rem 0 5rem;
-  border-bottom: 1px solid var(--border-subtle);
-}
-.neural-canvas {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  z-index: 0;
-}
-.hero-container {
-  position: relative;
-  z-index: 1;
-}
-.intent-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem;
-  margin-bottom: 2.5rem;
-}
-.intent-label {
-  font-size: 0.85rem;
-  color: var(--text-secondary);
-  margin-right: 0.25rem;
-}
-.intent-pill {
-  padding: 0.45rem 1rem;
-  border-radius: 999px;
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-surface);
-  color: var(--text-secondary);
-  font-size: 0.84rem;
-  font-weight: 500;
-  cursor: pointer;
-  transition: transform 0.18s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
-}
-.intent-pill:hover {
-  transform: translateY(-2px);
-  border-color: var(--accent-tech);
-  color: var(--text-primary);
-}
-.intent-pill.active {
-  background: var(--text-primary);
-  color: var(--bg-primary);
-  border-color: var(--text-primary);
-  box-shadow: 0 6px 18px -6px rgba(15, 23, 42, 0.35);
-}
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.3fr 0.9fr;
-  gap: 3rem;
-  align-items: center;
-}
-.hero-badge {
-  display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  color: var(--accent-mind);
-  background: var(--accent-mind-soft);
-  padding: 0.3rem 0.75rem;
-  border-radius: 6px;
-  margin-bottom: 1.1rem;
-}
-.hero-title {
-  font-family: var(--font-serif);
-  font-size: clamp(2.15rem, 4.3vw, 3.25rem);
-  line-height: 1.12;
-  letter-spacing: -0.025em;
-  font-weight: 500;
-  margin-bottom: 1.25rem;
-}
-.hero-sub {
-  font-size: 1.06rem;
-  color: var(--text-secondary);
-  max-width: 60ch;
-  margin-bottom: 2rem;
-}
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.85rem;
-  margin-bottom: 2rem;
-}
-.hero-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.25rem;
-  font-size: 0.82rem;
-  color: var(--text-secondary);
-  font-family: var(--font-mono);
-}
-.hero-card {
-  background: color-mix(in srgb, var(--bg-surface) 92%, transparent);
-  backdrop-filter: blur(10px);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-lg);
-  padding: 1.75rem;
-  box-shadow: var(--shadow-md);
-}
-.card-header {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  font-weight: 700;
-  font-size: 0.95rem;
-  padding-bottom: 1rem;
-  margin-bottom: 1rem;
-  border-bottom: 1px solid var(--border-subtle);
-}
-.status-dot {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: #10B981;
-  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2);
-}
-.pillar-list {
-  list-style: none;
-  display: grid;
-  gap: 1rem;
-}
-.pillar-list li {
-  display: flex;
-  flex-direction: column;
-  gap: 0.15rem;
-}
-.pillar-list strong {
-  font-size: 0.92rem;
-  color: var(--text-primary);
-}
-.pillar-list span {
-  font-size: 0.82rem;
-  color: var(--text-secondary);
-}
-.hero-swap-enter-active,
-.hero-swap-leave-active {
-  transition: opacity 0.25s ease, transform 0.25s ease;
-}
-.hero-swap-enter-from {
-  opacity: 0;
-  transform: translateY(10px);
-}
-.hero-swap-leave-to {
-  opacity: 0;
-  transform: translateY(-10px);
-}
-@media (max-width: 880px) {
-  .hero-grid {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
