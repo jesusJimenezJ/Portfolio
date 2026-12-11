@@ -1,0 +1,8 @@
+﻿# Jesús Alberto Jiménez Javeliano
+> Profesional multidisciplinario basado en Lima, Perú: Técnico en Desarrollo de Software y estudiante de Ingeniería de Sistemas (Escuela ISIL), Psicólogo y Maestría en Política Social (UNMSM), Neurociencia (UNMSM) y Neurociencias (UPCH), Técnico en Fisioterapia y Rehabilitación y Masoterapia Integral (Instituto San Pablo).
+
+## Proyectos Destacados (github.com/jesusJimenezJ)
+- Ecosistema Digital CCOMUNES: https://jesusjimenezj.github.io/ccomunes-web-portal/
+- Plataforma de Aula Virtual CCOMUNES: https://jesusjimenezj.github.io/aula-virtual-ccomunes-pages/
+- Orquídea Wellness: https://github.com/jesusJimenezJ/Orquidea-Wellness
+- Portafolio Oficial: https://jesusjimenezj.github.io/Portfolio/

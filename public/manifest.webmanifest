@@ -1,0 +1,17 @@
+﻿{
+  "name": "Jesús Alberto Jiménez Javeliano",
+  "short_name": "Jesús Jiménez",
+  "start_url": "/Portfolio/",
+  "scope": "/Portfolio/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F172A",
+  "description": "Portafolio profesional: Software, Datos MEL, Psicología, Neurociencias y Fisioterapia.",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
