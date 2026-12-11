@@ -1,6 +1,6 @@
 <script setup>
 import { ref, computed, watch, onMounted, onUnmounted } from 'vue'
-import { TRAJECTORY_I18N, DEGREES_I18N, CISCO_CERTS } from '../data/portfolioData.js'
+import { TRAJECTORY_I18N, ACADEMIC_DEGREES_I18N, CISCO_BADGES } from '../data/portfolioData.js'
 import { I18N } from '../data/i18nData.js'
 import { GALLERY_PHOTOS } from '../data/galleryData.js'
 
@@ -22,7 +22,7 @@ const filteredTrajectory = computed(() => {
 })
 
 const filteredDegrees = computed(() => {
-  const list = DEGREES_I18N[props.lang]
+  const list = ACADEMIC_DEGREES_I18N[props.lang]
   if (selectedDomain.value === 'all') return list
   return list.filter(item => item.domain === selectedDomain.value)
 })
@@ -244,7 +244,7 @@ onUnmounted(() => {
           <div v-if="selectedDomain === 'all' || selectedDomain === 'tech'" class="cisco-block">
             <h4>{{ I18N[lang].trajectory.ciscoTitle }}</h4>
             <div class="cisco-tags">
-              <span v-for="cert in CISCO_CERTS" :key="cert" class="cisco-pill">✓ {{ cert }}</span>
+              <span v-for="cert in CISCO_BADGES" :key="cert" class="cisco-pill">✓ {{ cert }}</span>
             </div>
           </div>
         </aside>
