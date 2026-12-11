@@ -24,16 +24,16 @@ export const I18N = {
       cardTechDesc: 'Téc. Desarrollo de Software (ISIL) · Est. Ing. de Sistemas (Escuela ISIL)',
       cardMindTitle: 'Psicología, Neurociencias & Política Social',
       cardMindDesc: 'Psicología y Maestría en Política Social (UNMSM) · Neurociencia (UNMSM) · Neurociencias (UPCH)',
-      cardHealthTitle: 'Fisioterapia & Bienestar',
-      cardHealthDesc: 'Téc. en Fisioterapia y Rehabilitación · Masoterapia Integral (Instituto San Pablo)'
+      cardHealthTitle: 'Fisioterapia, Bienestar & Producción Audiovisual',
+      cardHealthDesc: 'Téc. en Fisioterapia y Masoterapia Integral (San Pablo) · Fotografía y Filmografía Documental'
     },
     modes: [
       {
         id: 'all',
         label: 'Visión Integral',
         badge: 'Perfil Multidisciplinario · Lima, Perú',
-        headline: 'Ingeniería de software, neurociencias, proyectos sociales y rehabilitación física.',
-        subheadline: 'Articúlo el desarrollo Full-Stack y análisis MEL con formación en Psicología y Política Social (UNMSM), Neurociencias (UNMSM / UPCH), Ingeniería de Sistemas (Escuela ISIL) y Fisioterapia (Instituto San Pablo).',
+        headline: 'Software, neurociencias, proyectos sociales, fisioterapia y producción audiovisual.',
+        subheadline: 'Articúlo el desarrollo Full-Stack y análisis MEL con formación en Psicología y Política Social (UNMSM), Neurociencias (UNMSM / UPCH), Ingeniería de Sistemas (Escuela ISIL), Fisioterapia (San Pablo) y Fotografía & Filmografía.',
         recommendedAxis: 'tech'
       },
       {
@@ -67,18 +67,27 @@ export const I18N = {
         headline: 'Rehabilitación física y deportiva, terapia manual y autocuidado integral.',
         subheadline: 'Abordaje personalizado en recuperación funcional, masoterapia descontracturante, deportiva y relajante, y programas preventivos de salud.',
         recommendedAxis: 'health'
+      },
+      {
+        id: 'visual',
+        label: 'Fotografía & Filmografía',
+        badge: 'Narrativa Visual · Registro Documental & Producción Audiovisual',
+        headline: 'Fotografía digital, filmografía documental y producción audiovisual.',
+        subheadline: 'Dirección visual, retratos profesionales, cobertura de eventos y piezas audiovisuales documentales o institucionales con estética cuidada y narrativa humana.',
+        recommendedAxis: 'visual'
       }
     ],
     trajectory: {
       eyebrow: 'Formación & Trayectoria',
       title: 'Formación interdisciplinaria y experiencia comprobada',
-      lead: 'Filtra por área para explorar mi recorrido académico (UNMSM, UPCH, Escuela ISIL, Instituto San Pablo) y experiencia en tecnología, neurociencias, proyectos sociales y salud.',
+      lead: 'Filtra por área para explorar mi recorrido académico (UNMSM, UPCH, Escuela ISIL, Instituto San Pablo) y experiencia en tecnología, neurociencias, proyectos sociales, salud y producción audiovisual.',
       filters: {
         all: 'Vista Completa',
         tech: 'Software & Datos',
         mind: 'Psicología & Neuro',
         social: 'Social & Comunitario',
-        health: 'Fisioterapia & Masoterapia'
+        health: 'Fisioterapia & Masoterapia',
+        visual: 'Fotografía & Filmografía'
       },
       degreesTitle: 'Formación Académica',
       ciscoTitle: 'Certificaciones Cisco (9)'
@@ -125,7 +134,7 @@ export const I18N = {
       mailSubject: (srv) => `Consulta: ${srv}`
     },
     footer: {
-      summary: 'Lima, Perú · Software & Sistemas (ISIL), Psicología y Política Social (UNMSM), Neurociencias (UNMSM / UPCH) y Fisioterapia (San Pablo).'
+      summary: 'Lima, Perú · Software & Sistemas (ISIL), Psicología y Política Social (UNMSM), Neurociencias (UNMSM / UPCH), Fisioterapia (San Pablo) y Fotografía & Filmografía.'
     }
   },
   en: {
@@ -146,16 +155,16 @@ export const I18N = {
       cardTechDesc: 'Software Development Tech. (ISIL) · Systems Engineering Student (Escuela ISIL)',
       cardMindTitle: 'Psychology, Neurosciences & Social Policy',
       cardMindDesc: 'Psychology & M.A. in Social Policy (UNMSM) · Neuroscience (UNMSM) · Neurosciences (UPCH)',
-      cardHealthTitle: 'Physiotherapy & Wellness',
-      cardHealthDesc: 'Physiotherapy & Rehabilitation Tech. · Integral Massage Therapy (Instituto San Pablo)'
+      cardHealthTitle: 'Physiotherapy, Wellness & Audiovisual Production',
+      cardHealthDesc: 'Physiotherapy & Integral Massage Tech. (San Pablo) · Documentary Photography & Filmmaking'
     },
     modes: [
       {
         id: 'all',
         label: 'Holistic View',
         badge: 'Multidisciplinary Profile · Lima, Peru',
-        headline: 'Software engineering, neurosciences, social projects & physical rehabilitation.',
-        subheadline: 'Bridging Full-Stack development and MEL analytics with academic training in Psychology & Social Policy (UNMSM), Neurosciences (UNMSM / UPCH), Systems Engineering (Escuela ISIL), and Physiotherapy (Instituto San Pablo).',
+        headline: 'Software, neurosciences, social projects, physiotherapy & filmmaking.',
+        subheadline: 'Bridging Full-Stack development and MEL analytics with academic training in Psychology & Social Policy (UNMSM), Neurosciences (UNMSM / UPCH), Systems Engineering (Escuela ISIL), Physiotherapy (San Pablo), and Photography & Filmmaking.',
         recommendedAxis: 'tech'
       },
       {
@@ -189,18 +198,27 @@ export const I18N = {
         headline: 'Physical & sports rehabilitation, manual therapy & holistic self-care.',
         subheadline: 'Personalized functional recovery, deep-tissue, sports, and relaxation massage therapy, plus preventive health programs.',
         recommendedAxis: 'health'
+      },
+      {
+        id: 'visual',
+        label: 'Photography & Filmmaking',
+        badge: 'Visual Storytelling · Documentary & Audiovisual Production',
+        headline: 'Digital photography, documentary filmmaking & audiovisual production.',
+        subheadline: 'Visual direction, executive portraits, event coverage, and documentary or institutional video pieces with refined aesthetics and human-centered storytelling.',
+        recommendedAxis: 'visual'
       }
     ],
     trajectory: {
       eyebrow: 'Education & Experience',
       title: 'Interdisciplinary education and proven track record',
-      lead: 'Filter by domain to explore my academic degrees (UNMSM, UPCH, Escuela ISIL, Instituto San Pablo) and experience across tech, neurosciences, social projects, and health.',
+      lead: 'Filter by domain to explore my academic degrees (UNMSM, UPCH, Escuela ISIL, Instituto San Pablo) and experience across tech, neurosciences, social projects, health, and audiovisuals.',
       filters: {
         all: 'Full Overview',
         tech: 'Software & Data',
         mind: 'Psychology & Neuro',
         social: 'Social & Community',
-        health: 'Physiotherapy & Massage'
+        health: 'Physiotherapy & Massage',
+        visual: 'Photography & Film'
       },
       degreesTitle: 'Academic Education',
       ciscoTitle: 'Cisco Certifications (9)'
@@ -247,7 +265,7 @@ export const I18N = {
       mailSubject: (srv) => `Inquiry: ${srv}`
     },
     footer: {
-      summary: 'Lima, Peru · Software & Systems (ISIL), Psychology & Social Policy (UNMSM), Neurosciences (UNMSM / UPCH) & Physiotherapy (San Pablo).'
+      summary: 'Lima, Peru · Software & Systems (ISIL), Psychology & Social Policy (UNMSM), Neurosciences (UNMSM / UPCH), Physiotherapy (San Pablo) & Photography/Filmmaking.'
     }
   },
   fr: {
@@ -268,16 +286,16 @@ export const I18N = {
       cardTechDesc: 'Tech. Développement Logiciel (ISIL) · Étudiant Ingénierie des Systèmes (Escuela ISIL)',
       cardMindTitle: 'Psychologie, Neurosciences & Politique Sociale',
       cardMindDesc: 'Psychologie & Master Politique Sociale (UNMSM) · Neuroscience (UNMSM) · Neurosciences (UPCH)',
-      cardHealthTitle: 'Physiothérapie & Bien-être',
-      cardHealthDesc: 'Tech. Physiothérapie et Rééducation · Massothérapie Intégrale (Instituto San Pablo)'
+      cardHealthTitle: 'Physiothérapie, Bien-être & Production Audiovisuelle',
+      cardHealthDesc: 'Tech. Physiothérapie & Massothérapie (San Pablo) · Photographie & Réalisation Documentaire'
     },
     modes: [
       {
         id: 'all',
         label: 'Vision Intégrale',
         badge: 'Profil Multidisciplinaire · Lima, Pérou',
-        headline: 'Ingénierie logicielle, neurosciences, projets sociaux et rééducation physique.',
-        subheadline: 'J’allie le développement Full-Stack et l’analyse MEL à une formation en Psychologie et Politique Sociale (UNMSM), Neurosciences (UNMSM / UPCH), Ingénierie des Systèmes (Escuela ISIL) et Physiothérapie (Instituto San Pablo).',
+        headline: 'Logiciel, neurosciences, projets sociaux, physiothérapie et cinéma documentaire.',
+        subheadline: 'J’allie le développement Full-Stack et l’analyse MEL à une formation en Psychologie et Politique Sociale (UNMSM), Neurosciences (UNMSM / UPCH), Ingénierie des Systèmes (Escuela ISIL), Physiothérapie (San Pablo) et Photographie & Filmographie.',
         recommendedAxis: 'tech'
       },
       {
@@ -311,6 +329,14 @@ export const I18N = {
         headline: 'Rééducation physique et sportive, thérapie manuelle et bien-être global.',
         subheadline: 'Approche personnalisée en récupération fonctionnelle, massothérapie décontracturante, sportive et relaxante, et programmes de prévention.',
         recommendedAxis: 'health'
+      },
+      {
+        id: 'visual',
+        label: 'Photographie & Filmographie',
+        badge: 'Narration Visuelle · Documentaire & Production Audiovisuelle',
+        headline: 'Photographie numérique, filmographie documentaire et production audiovisuelle.',
+        subheadline: 'Direction visuelle, portraits professionnels, reportages d’événements et films documentaires ou institutionnels à haute valeur narrative.',
+        recommendedAxis: 'visual'
       }
     ],
     trajectory: {
@@ -322,7 +348,8 @@ export const I18N = {
         tech: 'Logiciel & Données',
         mind: 'Psychologie & Neuro',
         social: 'Social & Communautaire',
-        health: 'Physiothérapie & Massage'
+        health: 'Physiothérapie & Massage',
+        visual: 'Photo & Filmographie'
       },
       degreesTitle: 'Formation Académique',
       ciscoTitle: 'Certifications Cisco (9)'
@@ -369,7 +396,7 @@ export const I18N = {
       mailSubject: (srv) => `Demande : ${srv}`
     },
     footer: {
-      summary: 'Lima, Pérou · Logiciel & Systèmes (ISIL), Psychologie & Politique Sociale (UNMSM), Neurosciences (UNMSM / UPCH) & Physiothérapie (San Pablo).'
+      summary: 'Lima, Pérou · Logiciel & Systèmes (ISIL), Psychologie & Politique Sociale (UNMSM), Neurosciences (UNMSM / UPCH), Physiothérapie (San Pablo) & Photo/Filmographie.'
     }
   },
   pt: {
@@ -390,16 +417,16 @@ export const I18N = {
       cardTechDesc: 'Téc. Desenvolvimento de Software (ISIL) · Est. Eng. de Sistemas (Escuela ISIL)',
       cardMindTitle: 'Psicologia, Neurociências & Política Social',
       cardMindDesc: 'Psicologia e Mestrado em Política Social (UNMSM) · Neurociência (UNMSM) · Neurociências (UPCH)',
-      cardHealthTitle: 'Fisioterapia & Bem-estar',
-      cardHealthDesc: 'Téc. em Fisioterapia e Reabilitação · Massoterapia Integral (Instituto San Pablo)'
+      cardHealthTitle: 'Fisioterapia, Bem-estar & Produção Audiovisual',
+      cardHealthDesc: 'Téc. em Fisioterapia e Massoterapia (San Pablo) · Fotografia e Filmografia Documental'
     },
     modes: [
       {
         id: 'all',
         label: 'Visão Integral',
         badge: 'Perfil Multidisciplinar · Lima, Peru',
-        headline: 'Engenharia de software, neurociências, projetos sociais e reabilitação física.',
-        subheadline: 'Integro desenvolvimento Full-Stack e análise MEL com formação em Psicologia e Política Social (UNMSM), Neurociências (UNMSM / UPCH), Engenharia de Sistemas (Escuela ISIL) e Fisioterapia (Instituto San Pablo).',
+        headline: 'Software, neurociências, projetos sociais, fisioterapia e produção audiovisual.',
+        subheadline: 'Integro desenvolvimento Full-Stack e análise MEL com formação em Psicologia e Política Social (UNMSM), Neurociências (UNMSM / UPCH), Engenharia de Sistemas (Escuela ISIL), Fisioterapia (San Pablo) e Fotografia & Filmografia.',
         recommendedAxis: 'tech'
       },
       {
@@ -433,6 +460,14 @@ export const I18N = {
         headline: 'Reabilitação física e esportiva, terapia manual e autocuidado integral.',
         subheadline: 'Abordagem personalizada em recuperação funcional, massoterapia descontraturante, esportiva e relaxante, e programas preventivos de saúde.',
         recommendedAxis: 'health'
+      },
+      {
+        id: 'visual',
+        label: 'Fotografia & Filmografia',
+        badge: 'Narrativa Visual · Registro Documental & Produção Audiovisual',
+        headline: 'Fotografia digital, filmografia documental e produção audiovisual.',
+        subheadline: 'Direção visual, retratos profissionais, cobertura de eventos e peças audiovisuais documentais ou institucionais com estética apurada e narrativa humana.',
+        recommendedAxis: 'visual'
       }
     ],
     trajectory: {
@@ -444,7 +479,8 @@ export const I18N = {
         tech: 'Software & Dados',
         mind: 'Psicologia & Neuro',
         social: 'Social & Comunitário',
-        health: 'Fisioterapia & Massoterapia'
+        health: 'Fisioterapia & Massoterapia',
+        visual: 'Fotografia & Filmografia'
       },
       degreesTitle: 'Formação Acadêmica',
       ciscoTitle: 'Certificações Cisco (9)'
@@ -491,7 +527,7 @@ export const I18N = {
       mailSubject: (srv) => `Consulta: ${srv}`
     },
     footer: {
-      summary: 'Lima, Peru · Software & Sistemas (ISIL), Psicologia e Política Social (UNMSM), Neurociências (UNMSM / UPCH) e Fisioterapia (San Pablo).'
+      summary: 'Lima, Peru · Software & Sistemas (ISIL), Psicologia e Política Social (UNMSM), Neurociências (UNMSM / UPCH), Fisioterapia (San Pablo) e Fotografia & Filmografia.'
     }
   }
 }

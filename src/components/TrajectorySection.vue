@@ -35,6 +35,7 @@ const filteredDegrees = computed(() => {
         <button :class="{ active: selectedDomain === 'mind' }" @click="selectedDomain = 'mind'">{{ I18N[lang].trajectory.filters.mind }}</button>
         <button :class="{ active: selectedDomain === 'social' }" @click="selectedDomain = 'social'">{{ I18N[lang].trajectory.filters.social }}</button>
         <button :class="{ active: selectedDomain === 'health' }" @click="selectedDomain = 'health'">{{ I18N[lang].trajectory.filters.health }}</button>
+        <button :class="{ active: selectedDomain === 'visual' }" @click="selectedDomain = 'visual'">{{ I18N[lang].trajectory.filters.visual }}</button>
       </div>
 
       <div class="trajectory-layout">

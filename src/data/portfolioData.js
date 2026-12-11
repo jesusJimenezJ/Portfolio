@@ -65,7 +65,8 @@ export const TRAJECTORY_I18N = {
     { id: 'neuro-clinica', domain: 'mind', period: 'Práctica Psicológica & Neurocognitiva', role: 'Psicólogo · Estimulación Neurocognitiva y Cambio de Actitudes', organization: 'Consulta Privada · DIRESA Ayacucho · Organización Educativa TRILCE', summary: 'Orientación psicológica individual y familiar, prevención del deterioro cognitivo e intervenciones de cambio de actitudes y hábitos basadas en Neurociencias (UNMSM / UPCH).' },
     { id: 'fisio-sp', domain: 'health', period: '2023 – 2026', role: 'Técnico en Fisioterapia y Rehabilitación · Masoterapia Integral', organization: 'Instituto San Pablo', summary: 'Atención en rehabilitación física y deportiva, masoterapia terapéutica, descontracturante y programas de salud corporal.' },
     { id: 'world-vision', domain: 'social', period: 'Consultoría', role: 'Consultor Independiente de Evidencias', organization: 'World Vision Perú', summary: 'Revisión sistemática de evidencias sobre empleo juvenil, políticas sociales y desarrollo de habilidades para la vida.' },
-    { id: 'montreal', domain: 'social', period: 'Pasantía Internacional', role: 'Pasante Internacional en Inserción Juvenil', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montreal, Canadá · Oxfam Quebec)', summary: 'Acompañamiento psicosocial y estrategias de empleabilidad juvenil en entorno francófono e intercultural.' }
+    { id: 'montreal', domain: 'social', period: 'Pasantía Internacional', role: 'Pasante Internacional en Inserción Juvenil', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montreal, Canadá · Oxfam Quebec)', summary: 'Acompañamiento psicosocial y estrategias de empleabilidad juvenil en entorno francófono e intercultural.' },
+    { id: 'audiovisual-doc', domain: 'visual', period: 'Producción Audiovisual', role: 'Fotógrafo Documental & Realizador Audiovisual', organization: 'Proyectos Sociales, Culturales y Marca Personal', summary: 'Dirección de fotografía, retrato profesional, registro documental de procesos comunitarios y edición de piezas audiovisuales institucionales.' }
   ],
   en: [
     { id: 'alternativa', domain: 'social', period: '2015 – Present', role: 'MEL Lead & Psychosocial Advisor', organization: 'Alternativa - Center for Social Research and Popular Education', summary: 'Over 11 years designing, monitoring, and evaluating social projects, strengthening community organizations, and managing databases (SPSS / Advanced Excel).' },
@@ -74,7 +75,8 @@ export const TRAJECTORY_I18N = {
     { id: 'neuro-clinica', domain: 'mind', period: 'Psychological & Neurocognitive Practice', role: 'Psychologist · Neurocognitive Stimulation & Attitude Change', organization: 'Private Practice · DIRESA Ayacucho · TRILCE Educational Organization', summary: 'Individual and family counseling, cognitive decline prevention, and neuroscience-informed attitude and habit change interventions (UNMSM / UPCH).' },
     { id: 'fisio-sp', domain: 'health', period: '2023 – 2026', role: 'Physiotherapy & Rehabilitation Tech. · Integral Massage Therapy', organization: 'Instituto San Pablo', summary: 'Physical and sports rehabilitation, therapeutic deep-tissue massage, and holistic body wellness programs.' },
     { id: 'world-vision', domain: 'social', period: 'Consultancy', role: 'Independent Evidence Consultant', organization: 'World Vision Peru', summary: 'Systematic evidence review on youth employment, social policy, and life-skills development.' },
-    { id: 'montreal', domain: 'social', period: 'International Internship', role: 'International Youth Employment Intern', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montreal, Canada · Oxfam Quebec)', summary: 'Psychosocial support and youth employability strategies in a Francophone, intercultural environment.' }
+    { id: 'montreal', domain: 'social', period: 'International Internship', role: 'International Youth Employment Intern', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montreal, Canada · Oxfam Quebec)', summary: 'Psychosocial support and youth employability strategies in a Francophone, intercultural environment.' },
+    { id: 'audiovisual-doc', domain: 'visual', period: 'Audiovisual Production', role: 'Documentary Photographer & Filmmaker', organization: 'Social, Cultural & Personal Branding Projects', summary: 'Director of photography, executive portraits, documentary coverage of community processes, and institutional video editing.' }
   ],
   fr: [
     { id: 'alternativa', domain: 'social', period: '2015 – Présent', role: 'Responsable MEL & Conseiller Psychosocial', organization: 'Alternativa - Centre de Recherche Sociale et d’Éducation Populaire', summary: 'Plus de 11 ans dans la formulation, le suivi et l’évaluation de projets sociaux, le renforcement communautaire et la gestion de bases de données (SPSS / Excel avancé).' },
@@ -83,7 +85,8 @@ export const TRAJECTORY_I18N = {
     { id: 'neuro-clinica', domain: 'mind', period: 'Pratique Psychologique & Neurocognitive', role: 'Psychologue · Stimulation Neurocognitive et Changement d’Attitudes', organization: 'Consultation Privée · DIRESA Ayacucho · Organisation Éducative TRILCE', summary: 'Conseil psychologique individuel et familial, prévention du déclin cognitif et changement d’attitudes fondé sur les Neurosciences (UNMSM / UPCH).' },
     { id: 'fisio-sp', domain: 'health', period: '2023 – 2026', role: 'Tech. Physiothérapie et Rééducation · Massothérapie Intégrale', organization: 'Instituto San Pablo', summary: 'Rééducation physique et sportive, massothérapie thérapeutique et programmes de santé corporelle.' },
     { id: 'world-vision', domain: 'social', period: 'Consultation', role: 'Consultant Indépendant en Données Probantes', organization: 'World Vision Pérou', summary: 'Revue systématique des données probantes sur l’emploi des jeunes, la politique sociale et les compétences de vie.' },
-    { id: 'montreal', domain: 'social', period: 'Stage International', role: 'Stagiaire International en Insertion des Jeunes', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montréal, Canada · Oxfam Québec)', summary: 'Accompagnement psychosocial et stratégies d’employabilité des jeunes en milieu francophone et interculturel.' }
+    { id: 'montreal', domain: 'social', period: 'Stage International', role: 'Stagiaire International en Insertion des Jeunes', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montréal, Canada · Oxfam Québec)', summary: 'Accompagnement psychosocial et stratégies d’employabilité des jeunes en milieu francophone et interculturel.' },
+    { id: 'audiovisual-doc', domain: 'visual', period: 'Production Audiovisuelle', role: 'Photographe Documentaire & Réalisateur Audiovisuel', organization: 'Projets Sociaux, Culturels et Marque Personnelle', summary: 'Direction de la photographie, portrait professionnel, reportage documentaire de processus communautaires et montage vidéo institutionnel.' }
   ],
   pt: [
     { id: 'alternativa', domain: 'social', period: '2015 – Atualidade', role: 'Responsável MEL & Assessor Psicossocial', organization: 'Alternativa - Centro de Pesquisa Social e Educação Popular', summary: 'Mais de 11 anos formulando, monitorando e avaliando projetos sociais, fortalecendo organizações comunitárias e gerenciando bancos de dados (SPSS / Excel Avançado).' },
@@ -92,7 +95,8 @@ export const TRAJECTORY_I18N = {
     { id: 'neuro-clinica', domain: 'mind', period: 'Prática Psicológica & Neurocognitiva', role: 'Psicólogo · Estimulação Neurocognitiva e Mudança de Atitudes', organization: 'Consultório Privado · DIRESA Ayacucho · Organização Educativa TRILCE', summary: 'Aconselhamento psicológico individual e familiar, prevenção do declínio cognitivo e intervenções de mudança de atitudes baseadas em Neurociências (UNMSM / UPCH).' },
     { id: 'fisio-sp', domain: 'health', period: '2023 – 2026', role: 'Téc. em Fisioterapia e Reabilitação · Massoterapia Integral', organization: 'Instituto San Pablo', summary: 'Atendimento em reabilitação física e esportiva, massoterapia terapêutica e programas de saúde corporal.' },
     { id: 'world-vision', domain: 'social', period: 'Consultoria', role: 'Consultor Independente de Evidências', organization: 'World Vision Peru', summary: 'Revisão sistemática de evidências sobre emprego juvenil, políticas sociais e desenvolvimento de habilidades para a vida.' },
-    { id: 'montreal', domain: 'social', period: 'Estágio Internacional', role: 'Estagiário Internacional em Inserção Juvenil', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montreal, Canadá · Oxfam Quebec)', summary: 'Acompanhamento psicossocial e estratégias de empregabilidade juvenil em ambiente francófono e intercultural.' }
+    { id: 'montreal', domain: 'social', period: 'Estágio Internacional', role: 'Estagiário Internacional em Inserção Juvenil', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montreal, Canadá · Oxfam Quebec)', summary: 'Acompanhamento psicossocial e estratégias de empregabilidade juvenil em ambiente francófono e intercultural.' },
+    { id: 'audiovisual-doc', domain: 'visual', period: 'Produção Audiovisual', role: 'Fotógrafo Documental & Realizador Audiovisual', organization: 'Projetos Sociais, Culturais e Marca Pessoal', summary: 'Direção de fotografia, retrato profissional, registro documental de processos comunitários e edição de peças audiovisuais institucionais.' }
   ]
 }
 
@@ -290,10 +294,11 @@ export const SERVICES_I18N = {
       ]
     },
     {
-      id: 'visual', number: '05', title: 'Producción Visual', shortTitle: 'Fotografía Digital',
-      description: 'Registro visual profesional con sensibilidad estética y narrativa documental.',
+      id: 'visual', number: '05', title: 'Fotografía y Filmografía', shortTitle: 'Foto & Filmografía',
+      description: 'Narrativa visual, fotografía profesional y realización audiovisual documental.',
       services: [
-        { id: 'foto-digital', name: 'Fotografía Digital (Retrato, Eventos y Contenido)', tagline: 'Imágenes auténticas que comunican confianza y profesionalismo.', deliverables: ['Sesiones de retrato profesional y marca personal', 'Cobertura fotográfica de eventos institucionales, talleres y proyectos', 'Producción visual optimizada para sitios web y redes sociales'], idealFor: 'Profesionales, instituciones, eventos culturales y emprendimientos.' }
+        { id: 'foto-digital', name: 'Fotografía Digital (Retrato, Eventos y Marca Personal)', tagline: 'Imágenes auténticas que comunican confianza, identidad y rigor.', deliverables: ['Sesiones de retrato profesional y editorial para marca personal', 'Cobertura fotográfica de eventos institucionales, talleres y proyectos', 'Edición, colorimetría y optimización visual para web y redes sociales'], idealFor: 'Profesionales, instituciones, eventos culturales y emprendimientos.' },
+        { id: 'filmografia-doc', name: 'Filmografía Documental y Producción Audiovisual', tagline: 'Historias reales contadas con sensibilidad estética y estructura narrativa.', deliverables: ['Mini-documentales sociales, sistematización audiovisual y cápsulas de impacto', 'Videos institucionales, promocionales y registro multicámara de actividades', 'Guionización, dirección de cámara, edición y postproducción audiovisual'], idealFor: 'ONGs, proyectos de cooperación, artistas, instituciones y marcas.' }
       ]
     }
   ],
@@ -335,10 +340,11 @@ export const SERVICES_I18N = {
       ]
     },
     {
-      id: 'visual', number: '05', title: 'Visual Production', shortTitle: 'Digital Photography',
-      description: 'Professional visual storytelling with aesthetic sensitivity and documentary rigor.',
+      id: 'visual', number: '05', title: 'Photography & Filmmaking', shortTitle: 'Photo & Film',
+      description: 'Visual storytelling, professional photography, and documentary filmmaking.',
       services: [
-        { id: 'foto-digital', name: 'Digital Photography (Portraits, Events & Content)', tagline: 'Authentic imagery communicating trust and professionalism.', deliverables: ['Executive portraits and personal branding sessions', 'Photographic coverage of institutional events, workshops, and projects', 'Web and social media optimized visual assets'], idealFor: 'Professionals, institutions, cultural events, and businesses.' }
+        { id: 'foto-digital', name: 'Digital Photography (Portraits, Events & Personal Branding)', tagline: 'Authentic imagery communicating trust, identity, and rigor.', deliverables: ['Executive and editorial portrait sessions for personal branding', 'Photographic coverage of institutional events, workshops, and projects', 'Color grading, retouching, and web/social-ready visual assets'], idealFor: 'Professionals, institutions, cultural events, and businesses.' },
+        { id: 'filmografia-doc', name: 'Documentary Filmmaking & Audiovisual Production', tagline: 'Real stories told with aesthetic sensitivity and narrative depth.', deliverables: ['Social mini-documentaries, audiovisual systematization, and impact reels', 'Institutional videos, promos, and multi-angle event filming', 'Scripting, camera direction, editing, and post-production'], idealFor: 'NGOs, cooperation programs, artists, institutions, and brands.' }
       ]
     }
   ],
@@ -380,10 +386,11 @@ export const SERVICES_I18N = {
       ]
     },
     {
-      id: 'visual', number: '05', title: 'Production Visuelle', shortTitle: 'Photographie Numérique',
-      description: 'Reportage visuel professionnel alliant sensibilité esthétique et rigueur documentaire.',
+      id: 'visual', number: '05', title: 'Photographie et Filmographie', shortTitle: 'Photo & Filmographie',
+      description: 'Narration visuelle, photographie professionnelle et réalisation documentaire.',
       services: [
-        { id: 'foto-digital', name: 'Photographie Numérique (Portrait, Événements & Contenu)', tagline: 'Des images authentiques qui inspirent confiance et professionnalisme.', deliverables: ['Séances de portrait professionnel et marque personnelle', 'Couverture photographique d’événements institutionnels et ateliers', 'Production visuelle optimisée pour sites web et réseaux sociaux'], idealFor: 'Professionnels, institutions, événements culturels et entreprises.' }
+        { id: 'foto-digital', name: 'Photographie Numérique (Portrait, Événements & Marque Personnelle)', tagline: 'Des images authentiques qui inspirent confiance et identité.', deliverables: ['Séances de portrait professionnel et éditorial pour marque personnelle', 'Couverture photographique d’événements institutionnels et ateliers', 'Étalonnage, retouche et optimisation pour le web et les réseaux sociaux'], idealFor: 'Professionnels, institutions, événements culturels et entreprises.' },
+        { id: 'filmografia-doc', name: 'Filmographie Documentaire et Production Audiovisuelle', tagline: 'Des histoires réelles racontées avec sensibilité esthétique et rigueur narrative.', deliverables: ['Mini-documentaires sociaux, capitalisation audiovisuelle et capsules d’impact', 'Vidéos institutionnelles, promotionnelles et captation d’événements', 'Scénarisation, réalisation, montage et postproduction audiovisuelle'], idealFor: 'ONG, programmes de coopération, artistes, institutions et marques.' }
       ]
     }
   ],
@@ -425,10 +432,11 @@ export const SERVICES_I18N = {
       ]
     },
     {
-      id: 'visual', number: '05', title: 'Produção Visual', shortTitle: 'Fotografia Digital',
-      description: 'Registro visual profissional com sensibilidade estética e narrativa documental.',
+      id: 'visual', number: '05', title: 'Fotografia e Filmografia', shortTitle: 'Foto & Filmografia',
+      description: 'Narrativa visual, fotografia profissional e realização audiovisual documental.',
       services: [
-        { id: 'foto-digital', name: 'Fotografia Digital (Retrato, Eventos e Conteúdo)', tagline: 'Imagens autênticas que comunicam confiança e profissionalismo.', deliverables: ['Sessões de retrato profissional e marca pessoal', 'Cobertura fotográfica de eventos institucionais, oficinas e projetos', 'Produção visual otimizada para sites e redes sociais'], idealFor: 'Profissionais, instituições, eventos culturais e empreendimentos.' }
+        { id: 'foto-digital', name: 'Fotografia Digital (Retrato, Eventos e Marca Pessoal)', tagline: 'Imagens autênticas que comunicam confiança, identidade e rigor.', deliverables: ['Sessões de retrato profissional e editorial para marca pessoal', 'Cobertura fotográfica de eventos institucionais, oficinas e projetos', 'Edição, colorimetria e otimização visual para web e redes sociais'], idealFor: 'Profissionais, instituições, eventos culturais e empreendimentos.' },
+        { id: 'filmografia-doc', name: 'Filmografia Documental e Produção Audiovisual', tagline: 'Histórias reais contadas com sensibilidade estética e profundidade narrativa.', deliverables: ['Minidocumentários sociais, sistematização audiovisual e vídeos de impacto', 'Vídeos institucionais, promocionais e registro multicâmera de atividades', 'Roteiro, direção de câmera, edição e pós-produção audiovisual'], idealFor: 'ONGs, projetos de cooperação, artistas, instituições e marcas.' }
       ]
     }
   ]
