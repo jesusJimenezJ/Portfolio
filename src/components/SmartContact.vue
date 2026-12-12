@@ -10,16 +10,55 @@ const props = defineProps({
 
 const WHATSAPP_NUMBER = '51944993572'
 const CONTACT_EMAIL = 'jesus.sp.jimenez@gmail.com'
-const WEB3FORMS_KEY = 'PEGA_AQUI_TU_CLAVE_UUID_DE_WEB3FORMS'
+const WEB3FORMS_KEY = 'TU_UUID_REAL_AQUI'
 
 const clientName = ref('')
+const clientContact = ref('')
 const selectedServiceId = ref('dev-web')
 const modalityIndex = ref(0)
 const notes = ref('')
 
 const emailSending = ref(false)
 const emailSent = ref(false)
-const emailError = ref(false)
+const emailError = ref('')
+
+const contactFieldCopy = computed(() => {
+  const map = {
+    es: {
+      label: 'Tu correo o celular (para responderte)',
+      placeholder: 'Ej. ana@correo.com / +51 987 654 321',
+      prefix: '\nMedio de contacto: ',
+      missing: 'Ingresa tu correo o celular',
+      sent: '✓ Enviado a Jesús',
+      fail: 'Error: verifica clave Web3Forms'
+    },
+    en: {
+      label: 'Your email or phone (for reply)',
+      placeholder: 'e.g. ana@email.com / +51 987 654 321',
+      prefix: '\nContact info: ',
+      missing: 'Enter your email or phone',
+      sent: '✓ Sent to Jesús',
+      fail: 'Error: check Web3Forms key'
+    },
+    fr: {
+      label: 'Votre e-mail ou téléphone (pour vous répondre)',
+      placeholder: 'Ex. ana@email.com / +51 987 654 321',
+      prefix: '\nContact : ',
+      missing: 'Indiquez votre e-mail ou téléphone',
+      sent: '✓ Envoyé à Jesús',
+      fail: 'Erreur : vérifiez la clé Web3Forms'
+    },
+    pt: {
+      label: 'Seu e-mail ou celular (para resposta)',
+      placeholder: 'Ex. ana@email.com / +51 987 654 321',
+      prefix: '\nContato: ',
+      missing: 'Informe seu e-mail ou celular',
+      sent: '✓ Enviado para Jesús',
+      fail: 'Erro: verifique a chave Web3Forms'
+    }
+  }
+  return map[props.lang] || map.es
+})
 
 const allServices = computed(() => {
   const axes = SERVICES_I18N[props.lang] || SERVICES_I18N.es
@@ -42,8 +81,9 @@ watch(() => props.preselected, (val) => {
 const generatedMessage = computed(() => {
   const c = I18N[props.lang].contact
   const greeting = clientName.value.trim() ? c.msgGreetingNamed(clientName.value.trim()) : c.msgGreetingAnon
+  const contactPart = clientContact.value.trim() ? `${contactFieldCopy.value.prefix}${clientContact.value.trim()}` : ''
   const notePart = notes.value.trim() ? c.msgContext(notes.value.trim()) : ''
-  return `${greeting} ${c.msgBody(selectedServiceName.value, selectedModalityName.value)}${notePart}${c.msgClosing}`
+  return `${greeting} ${c.msgBody(selectedServiceName.value, selectedModalityName.value)}${contactPart}${notePart}${c.msgClosing}`
 })
 
 const whatsappHref = computed(() =>
@@ -51,9 +91,24 @@ const whatsappHref = computed(() =>
 )
 
 async function sendDirectEmail() {
-  emailSending.value = true
   emailSent.value = false
-  emailError.value = false
+  emailError.value = ''
+
+  const contactVal = clientContact.value.trim()
+  if (!contactVal) {
+    emailError.value = contactFieldCopy.value.missing
+    document.getElementById('c-contact')?.focus()
+    return
+  }
+
+  if (!WEB3FORMS_KEY || WEB3FORMS_KEY.includes('PEGA_AQUI')) {
+    emailError.value = contactFieldCopy.value.fail
+    return
+  }
+
+  emailSending.value = true
+  const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contactVal)
+
   try {
     const res = await fetch('https://api.web3forms.com/submit', {
       method: 'POST',
@@ -62,7 +117,8 @@ async function sendDirectEmail() {
         access_key: WEB3FORMS_KEY,
         subject: I18N[props.lang].contact.mailSubject(selectedServiceName.value),
         from_name: clientName.value.trim() || 'Visitante Portafolio',
-        replyto: CONTACT_EMAIL,
+        replyto: isEmail ? contactVal : CONTACT_EMAIL,
+        contacto_cliente: contactVal,
         message: generatedMessage.value
       })
     })
@@ -71,10 +127,10 @@ async function sendDirectEmail() {
       emailSent.value = true
       setTimeout(() => { emailSent.value = false }, 5000)
     } else {
-      emailError.value = true
+      emailError.value = contactFieldCopy.value.fail
     }
   } catch {
-    emailError.value = true
+    emailError.value = contactFieldCopy.value.fail
   } finally {
     emailSending.value = false
   }
@@ -93,6 +149,11 @@ async function sendDirectEmail() {
           <div class="field">
             <label for="c-name">{{ I18N[lang].contact.nameLabel }}</label>
             <input id="c-name" v-model="clientName" type="text" :placeholder="I18N[lang].contact.namePlaceholder" />
+          </div>
+
+          <div class="field">
+            <label for="c-contact">{{ contactFieldCopy.label }}</label>
+            <input id="c-contact" v-model="clientContact" type="text" :placeholder="contactFieldCopy.placeholder" />
           </div>
 
           <div class="field">
@@ -128,7 +189,7 @@ async function sendDirectEmail() {
               {{ I18N[lang].contact.whatsappBtn }}
             </a>
             <button type="button" @click="sendDirectEmail" :disabled="emailSending" class="btn btn-outline">
-              {{ emailSending ? 'Enviando...' : emailSent ? '✓ Enviado' : emailError ? 'Error al enviar' : I18N[lang].contact.emailBtn }}
+              {{ emailSending ? '...' : emailSent ? contactFieldCopy.sent : emailError ? emailError : I18N[lang].contact.emailBtn }}
             </button>
           </div>
         </div>
