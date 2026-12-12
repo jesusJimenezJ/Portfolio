@@ -8,8 +8,8 @@ const props = defineProps({
   lang: { type: String, required: true }
 })
 
-const WHATSAPP_NUMBER = '51999999999'
-const CONTACT_EMAIL = 'jesus.jimenez@ejemplo.com'
+const WHATSAPP_NUMBER = '51944993572'
+const CONTACT_EMAIL = 'jesus.sp.jimenez@gmail.com'
 
 const clientName = ref('')
 const selectedServiceId = ref('dev-web')
@@ -48,60 +48,19 @@ const whatsappHref = computed(() =>
 const mailtoHref = computed(() =>
   `mailto:jesus.sp.jimenez@gmail.com?subject=${encodeURIComponent(I18N[props.lang].contact.mailSubject(selectedServiceName.value))}&body=${encodeURIComponent(generatedMessage.value)}`
 )
-</script>
+const emailSending = ref(false)
+const emailSent = ref(false)
+const emailError = ref(false)
 
-<template>
-  <section id="contacto" class="section">
-    <div class="container">
-      <span class="section-eyebrow">{{ I18N[lang].contact.eyebrow }}</span>
-      <h2 class="section-title">{{ I18N[lang].contact.title }}</h2>
-      <p class="section-lead">{{ I18N[lang].contact.lead }}</p>
-
-      <div class="contact-grid">
-        <form class="contact-form" @submit.prevent>
-          <div class="field">
-            <label for="c-name">{{ I18N[lang].contact.nameLabel }}</label>
-            <input id="c-name" v-model="clientName" type="text" :placeholder="I18N[lang].contact.namePlaceholder" />
-          </div>
-
-          <div class="field">
-            <label for="c-service">{{ I18N[lang].contact.serviceLabel }}</label>
-            <select id="c-service" v-model="selectedServiceId">
-              <option v-for="srv in allServices" :key="srv.id" :value="srv.id">
-                [{{ srv.axis }}] {{ srv.name }}
-              </option>
-            </select>
-          </div>
-
-          <div class="field">
-            <label for="c-modality">{{ I18N[lang].contact.modalityLabel }}</label>
-            <select id="c-modality" v-model="modalityIndex">
-              <option v-for="(mod, idx) in I18N[lang].contact.modalities" :key="mod" :value="idx">
-                {{ mod }}
-              </option>
-            </select>
-          </div>
-
-          <div class="field">
-            <label for="c-notes">{{ I18N[lang].contact.notesLabel }}</label>
-            <textarea id="c-notes" v-model="notes" rows="3" :placeholder="I18N[lang].contact.notesPlaceholder"></textarea>
-          </div>
-        </form>
-
-        <div class="preview-box">
-          <span class="preview-label">{{ I18N[lang].contact.previewLabel }}</span>
-          <pre class="message-preview">{{ generatedMessage }}</pre>
-
-          <div class="send-actions">
-            <a :href="whatsappHref" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              {{ I18N[lang].contact.whatsappBtn }}
-            </a>
-            <a :href="mailtoHref" class="btn btn-outline">
-              {{ I18N[lang].contact.emailBtn }}
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-</template>
+async function sendDirectEmail() {
+  emailSending.value = true
+  emailSent.value = false
+  emailError.value = false
+  try {
+    const res = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({
+        access_key: 'TU_CLAVE_UUID_REAL',
+        subject: `Portafolio - ${selectedServiceName.value}`,
+        from_name: 'Portafolio - 
