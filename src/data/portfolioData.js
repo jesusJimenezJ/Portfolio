@@ -156,6 +156,19 @@ export const PROJECTS_I18N = {
       title: 'Orquídea Wellness · IA & Python',
       category: 'Inteligencia Artificial, Automatización & Salud',
       duration: 6000,
+      description: 'Módulo de inteligencia artificial y procesamiento en Python desarrollado en orquideawellness-hub para el análisis inteligente y soporte operativo.',
+      metrics: [{ label: 'Lenguaje', value: 'Python' }, { label: 'Núcleo', value: 'IA / Datos' }, { label: 'Cuenta', value: 'Orquídea Hub' }],
+      tags: ['Python', 'Inteligencia Artificial', 'Automatización', 'Salud Digital'],
+      liveUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
+      repoUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
+      repoOnly: true,
+      themeColor: '#0D9488'
+    },
+    {
+      id: 'orquidea-wellness-ia-py',
+      title: 'Orquídea Wellness · IA & Python',
+      category: 'Inteligencia Artificial, Automatización & Salud',
+      duration: 6000,
       description: 'Módulo de inteligencia artificial y procesamiento en Python desarrollado para el ecosistema Orquídea Wellness, orientado al análisis inteligente y soporte operativo.',
       metrics: [{ label: 'Lenguaje', value: 'Python' }, { label: 'Núcleo', value: 'IA / Datos' }, { label: 'Ecosistema', value: 'Orquídea' }],
       tags: ['Python', 'Inteligencia Artificial', 'Automatización', 'Salud Digital'],
@@ -214,6 +227,19 @@ export const PROJECTS_I18N = {
       liveUrl: 'https://orquideawellness-hub.github.io/Orquidea_Wellness/',
       repoUrl: 'https://github.com/orquideawellness-hub/Orquidea_Wellness',
       themeColor: '#7C3AED'
+    },
+    {
+      id: 'orquidea-wellness-ia-py',
+      title: 'Orquídea Wellness · AI & Python',
+      category: 'Artificial Intelligence, Automation & Health',
+      duration: 6000,
+      description: 'Python AI and data processing module built under orquideawellness-hub, powering intelligent analytics and operational support.',
+      metrics: [{ label: 'Language', value: 'Python' }, { label: 'Core', value: 'AI / Data' }, { label: 'Org', value: 'Orquídea Hub' }],
+      tags: ['Python', 'Artificial Intelligence', 'Automation', 'Digital Health'],
+      liveUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
+      repoUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
+      repoOnly: true,
+      themeColor: '#0D9488'
     },
     {
       id: 'orquidea-wellness-ia-py',
@@ -310,6 +336,19 @@ export const PROJECTS_I18N = {
       title: 'Orquídea Wellness · IA & Python',
       category: 'Intelligence Artificielle, Automatisation & Santé',
       duration: 6000,
+      description: 'Module d’intelligence artificielle et de traitement en Python conçu sous orquideawellness-hub pour l’analyse intelligente et le support opérationnel.',
+      metrics: [{ label: 'Langage', value: 'Python' }, { label: 'Noyau', value: 'IA / Données' }, { label: 'Compte', value: 'Orquídea Hub' }],
+      tags: ['Python', 'Intelligence Artificielle', 'Automatisation', 'Santé Numérique'],
+      liveUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
+      repoUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
+      repoOnly: true,
+      themeColor: '#0D9488'
+    },
+    {
+      id: 'orquidea-wellness-ia-py',
+      title: 'Orquídea Wellness · IA & Python',
+      category: 'Intelligence Artificielle, Automatisation & Santé',
+      duration: 6000,
       description: 'Module d’intelligence artificielle et de traitement en Python conçu pour l’écosystème Orquídea Wellness, dédié à l’analyse intelligente et au support opérationnel.',
       metrics: [{ label: 'Langage', value: 'Python' }, { label: 'Noyau', value: 'IA / Données' }, { label: 'Écosystème', value: 'Orquídea' }],
       tags: ['Python', 'Intelligence Artificielle', 'Automatisation', 'Santé Numérique'],
@@ -368,6 +407,19 @@ export const PROJECTS_I18N = {
       liveUrl: 'https://orquideawellness-hub.github.io/Orquidea_Wellness/',
       repoUrl: 'https://github.com/orquideawellness-hub/Orquidea_Wellness',
       themeColor: '#7C3AED'
+    },
+    {
+      id: 'orquidea-wellness-ia-py',
+      title: 'Orquídea Wellness · IA & Python',
+      category: 'Inteligência Artificial, Automação & Saúde',
+      duration: 6000,
+      description: 'Módulo de inteligência artificial e processamento em Python desenvolvido em orquideawellness-hub, voltado à análise inteligente e suporte operacional.',
+      metrics: [{ label: 'Linguagem', value: 'Python' }, { label: 'Núcleo', value: 'IA / Dados' }, { label: 'Conta', value: 'Orquídea Hub' }],
+      tags: ['Python', 'Inteligência Artificial', 'Automação', 'Saúde Digital'],
+      liveUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
+      repoUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
+      repoOnly: true,
+      themeColor: '#0D9488'
     },
     {
       id: 'orquidea-wellness-ia-py',
