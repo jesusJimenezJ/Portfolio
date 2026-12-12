@@ -90,50 +90,18 @@ const whatsappHref = computed(() =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(generatedMessage.value)}`
 )
 
-async function sendDirectEmail() {
-  emailSent.value = false
+function sendDirectEmail() {
   emailError.value = ''
-
-  const contactVal = clientContact.value.trim()
-  if (!contactVal) {
+  if (!clientContact.value.trim()) {
     emailError.value = contactFieldCopy.value.missing
     document.getElementById('c-contact')?.focus()
     return
   }
-
-  if (!WEB3FORMS_KEY || WEB3FORMS_KEY.includes('PEGA_AQUI')) {
-    emailError.value = contactFieldCopy.value.fail
-    return
-  }
-
-  emailSending.value = true
-  const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contactVal)
-
-  try {
-    const res = await fetch('https://api.web3forms.com/submit', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({
-        access_key: WEB3FORMS_KEY,
-        subject: I18N[props.lang].contact.mailSubject(selectedServiceName.value),
-        from_name: clientName.value.trim() || 'Visitante Portafolio',
-        replyto: isEmail ? contactVal : CONTACT_EMAIL,
-        contacto_cliente: contactVal,
-        message: generatedMessage.value
-      })
-    })
-    const data = await res.json()
-    if (data.success) {
-      emailSent.value = true
-      setTimeout(() => { emailSent.value = false }, 5000)
-    } else {
-      emailError.value = contactFieldCopy.value.fail
-    }
-  } catch {
-    emailError.value = contactFieldCopy.value.fail
-  } finally {
-    emailSending.value = false
-  }
+  const subject = encodeURIComponent(I18N[props.lang].contact.mailSubject(selectedServiceName.value))
+  const body = encodeURIComponent(generatedMessage.value)
+  window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=${CONTACT_EMAIL}&su=${subject}&body=${body}`, '_blank', 'noopener,noreferrer')
+  emailSent.value = true
+  setTimeout(() => { emailSent.value = false }, 4000)
 }
 </script>
 
