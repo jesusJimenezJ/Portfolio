@@ -10,7 +10,7 @@ const props = defineProps({
 
 const WHATSAPP_NUMBER = '51944993572'
 const CONTACT_EMAIL = 'jesus.sp.jimenez@gmail.com'
-const WEB3FORMS_KEY = 'TU_UUID_REAL_AQUI'
+const WEB3FORMS_KEY = 'af2edfb1-84b9-4608-ab58-002a53abdd53'
 
 const clientName = ref('')
 const clientContact = ref('')
