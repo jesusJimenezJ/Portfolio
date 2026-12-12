@@ -46,7 +46,7 @@ const whatsappHref = computed(() =>
 )
 
 const mailtoHref = computed(() =>
-  `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(I18N[props.lang].contact.mailSubject(selectedServiceName.value))}&body=${encodeURIComponent(generatedMessage.value)}`
+  `mailto:jesus.sp.jimenez@gmail.com?subject=${encodeURIComponent(I18N[props.lang].contact.mailSubject(selectedServiceName.value))}&body=${encodeURIComponent(generatedMessage.value)}`
 )
 </script>
 
