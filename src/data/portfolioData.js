@@ -103,27 +103,27 @@ export const TRAJECTORY_I18N = {
 export const PROJECTS_I18N = {
   es: [
     {
-      id: 'ccomunes-portal',
+      id: 'ccomunes',
       title: 'Ecosistema Digital CCOMUNES',
-      category: 'Vue 3 + Vite + Motor SSG en Node.js',
+      category: 'Plataforma Institucional, SEO & Optimización Web',
       duration: 6000,
-      description: 'Portal web institucional con prerenderizado estático propio para 14+ rutas, mascota virtual interactiva con 9 variantes contextuales, llms.txt, sitemap.xml, PWA y 100/100 en Google Lighthouse.',
-      metrics: [{ label: 'Lighthouse', value: '100/100' }, { label: 'LCP', value: '0.4s' }, { label: 'CLS', value: '0.00' }],
-      tags: ['Vue 3', 'Vite', 'Node.js SSG', 'PWA', 'llms.txt'],
+      description: 'Portal institucional y articulación territorial con arquitectura web ultrarrápida, posicionamiento SEO técnico y accesibilidad total.',
+      metrics: [{ label: 'Lighthouse', value: '100/100' }, { label: 'SEO Técnico', value: 'Optimizado' }, { label: 'Carga', value: '< 0.5s' }],
+      tags: ['Vue 3', 'Vite SSG', 'SEO Técnico', 'UI/UX', 'GitHub Pages'],
       liveUrl: 'https://jesusjimenezj.github.io/ccomunes-web-portal/',
       repoUrl: 'https://github.com/jesusJimenezJ/ccomunes-web-portal',
       themeColor: '#0284C7'
     },
     {
       id: 'aula-virtual',
-      title: 'Plataforma Aula Virtual CCOMUNES',
-      category: 'EdTech Full-Stack · Vue, TypeScript & Python',
+      title: 'Plataforma Aula Virtual & Gestión Educativa',
+      category: 'EdTech, Arquitectura Full-Stack & Datos',
       duration: 6000,
-      description: 'Entorno formativo digital para cursos, gestión académica y seguimiento de participantes desarrollado con Vue, TypeScript y backend en Python.',
-      metrics: [{ label: 'Stack', value: 'Vue + Py' }, { label: 'Tipado', value: 'TypeScript' }, { label: 'Accesibilidad', value: '100/100' }],
-      tags: ['Vue', 'TypeScript', 'Python', 'API REST', 'EdTech'],
-      liveUrl: 'https://jesusjimenezj.github.io/aula-virtual-ccomunes-pages/',
-      repoUrl: 'https://github.com/jesusJimenezJ/aula-virtual-ccomunes-pages',
+      description: 'Sistema integral de formación continua y gestión de aprendizaje con trazabilidad de progreso, módulos interactivos y análisis de desempeño.',
+      metrics: [{ label: 'Arquitectura', value: 'Modular' }, { label: 'Experiencia', value: 'Interactiva' }, { label: 'Rendimiento', value: '100/100' }],
+      tags: ['TypeScript', 'Vue 3', 'Python', 'SQL Server', 'EdTech'],
+      liveUrl: 'https://jesusjimenezj.github.io/Plataforma_Aula_Virtual/',
+      repoUrl: 'https://github.com/jesusJimenezJ/Plataforma_Aula_Virtual',
       themeColor: '#0D9488'
     },
     {
@@ -131,7 +131,7 @@ export const PROJECTS_I18N = {
       title: 'Orquídea Wellness',
       category: 'Salud Integral, Fisioterapia & Diseño UX',
       duration: 6000,
-      description: 'Plataforma web oficial de Orquídea Wellness (@orquideawellness-hub) dedicada a fisioterapia, masoterapia y bienestar integral con diseño limpio y conversión orientada a reservas.',
+      description: 'Plataforma web oficial de Orquídea Wellness (orquideawellness-hub) dedicada a fisioterapia, masoterapia y bienestar integral con diseño limpio y conversión orientada a reservas.',
       metrics: [{ label: 'Enfoque', value: 'Bienestar' }, { label: 'Rendimiento', value: '< 0.6s' }, { label: 'Cuenta', value: 'Orquídea Hub' }],
       tags: ['HTML5/CSS3', 'JavaScript', 'UI/UX Salud', 'Web Performance'],
       liveUrl: 'https://orquideawellness-hub.github.io/Orquidea_Wellness/',
@@ -145,32 +145,6 @@ export const PROJECTS_I18N = {
       duration: 6000,
       description: 'Módulo de inteligencia artificial y procesamiento en Python desarrollado en orquideawellness-hub para el análisis inteligente y soporte operativo.',
       metrics: [{ label: 'Lenguaje', value: 'Python' }, { label: 'Núcleo', value: 'IA / Datos' }, { label: 'Cuenta', value: 'Orquídea Hub' }],
-      tags: ['Python', 'Inteligencia Artificial', 'Automatización', 'Salud Digital'],
-      liveUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
-      repoUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
-      repoOnly: true,
-      themeColor: '#0D9488'
-    },
-    {
-      id: 'orquidea-wellness-ia-py',
-      title: 'Orquídea Wellness · IA & Python',
-      category: 'Inteligencia Artificial, Automatización & Salud',
-      duration: 6000,
-      description: 'Módulo de inteligencia artificial y procesamiento en Python desarrollado en orquideawellness-hub para el análisis inteligente y soporte operativo.',
-      metrics: [{ label: 'Lenguaje', value: 'Python' }, { label: 'Núcleo', value: 'IA / Datos' }, { label: 'Cuenta', value: 'Orquídea Hub' }],
-      tags: ['Python', 'Inteligencia Artificial', 'Automatización', 'Salud Digital'],
-      liveUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
-      repoUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
-      repoOnly: true,
-      themeColor: '#0D9488'
-    },
-    {
-      id: 'orquidea-wellness-ia-py',
-      title: 'Orquídea Wellness · IA & Python',
-      category: 'Inteligencia Artificial, Automatización & Salud',
-      duration: 6000,
-      description: 'Módulo de inteligencia artificial y procesamiento en Python desarrollado para el ecosistema Orquídea Wellness, orientado al análisis inteligente y soporte operativo.',
-      metrics: [{ label: 'Lenguaje', value: 'Python' }, { label: 'Núcleo', value: 'IA / Datos' }, { label: 'Ecosistema', value: 'Orquídea' }],
       tags: ['Python', 'Inteligencia Artificial', 'Automatización', 'Salud Digital'],
       liveUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
       repoUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
@@ -193,27 +167,27 @@ export const PROJECTS_I18N = {
   ],
   en: [
     {
-      id: 'ccomunes-portal',
+      id: 'ccomunes',
       title: 'CCOMUNES Digital Ecosystem',
-      category: 'Vue 3 + Vite + Custom Node.js SSG Engine',
+      category: 'Institutional Portal, SEO & Web Optimization',
       duration: 6000,
-      description: 'Institutional web portal with custom static prerendering across 14+ routes, interactive virtual mascot with 9 contextual states, llms.txt, sitemap.xml, PWA, and 100/100 Google Lighthouse.',
-      metrics: [{ label: 'Lighthouse', value: '100/100' }, { label: 'LCP', value: '0.4s' }, { label: 'CLS', value: '0.00' }],
-      tags: ['Vue 3', 'Vite', 'Node.js SSG', 'PWA', 'llms.txt'],
+      description: 'Institutional web portal and community network featuring ultra-fast static architecture, technical SEO, and full accessibility.',
+      metrics: [{ label: 'Lighthouse', value: '100/100' }, { label: 'Technical SEO', value: 'Optimized' }, { label: 'Load Time', value: '< 0.5s' }],
+      tags: ['Vue 3', 'Vite SSG', 'Technical SEO', 'UI/UX', 'GitHub Pages'],
       liveUrl: 'https://jesusjimenezj.github.io/ccomunes-web-portal/',
       repoUrl: 'https://github.com/jesusJimenezJ/ccomunes-web-portal',
       themeColor: '#0284C7'
     },
     {
       id: 'aula-virtual',
-      title: 'CCOMUNES Virtual Classroom',
-      category: 'Full-Stack EdTech · Vue, TypeScript & Python',
+      title: 'Virtual Classroom & LMS Platform',
+      category: 'EdTech, Full-Stack Architecture & Data',
       duration: 6000,
-      description: 'Digital learning environment for courses, academic administration, and participant tracking built with Vue, TypeScript, and a Python backend.',
-      metrics: [{ label: 'Stack', value: 'Vue + Py' }, { label: 'Typing', value: 'TypeScript' }, { label: 'Accessibility', value: '100/100' }],
-      tags: ['Vue', 'TypeScript', 'Python', 'REST API', 'EdTech'],
-      liveUrl: 'https://jesusjimenezj.github.io/aula-virtual-ccomunes-pages/',
-      repoUrl: 'https://github.com/jesusJimenezJ/aula-virtual-ccomunes-pages',
+      description: 'Comprehensive learning management system with progress tracking, interactive modules, and educational performance analytics.',
+      metrics: [{ label: 'Architecture', value: 'Modular' }, { label: 'Experience', value: 'Interactive' }, { label: 'Performance', value: '100/100' }],
+      tags: ['TypeScript', 'Vue 3', 'Python', 'SQL Server', 'EdTech'],
+      liveUrl: 'https://jesusjimenezj.github.io/Plataforma_Aula_Virtual/',
+      repoUrl: 'https://github.com/jesusJimenezJ/Plataforma_Aula_Virtual',
       themeColor: '#0D9488'
     },
     {
@@ -242,32 +216,6 @@ export const PROJECTS_I18N = {
       themeColor: '#0D9488'
     },
     {
-      id: 'orquidea-wellness-ia-py',
-      title: 'Orquídea Wellness · AI & Python',
-      category: 'Artificial Intelligence, Automation & Health',
-      duration: 6000,
-      description: 'Python AI and data processing module built under orquideawellness-hub, powering intelligent analytics and operational support.',
-      metrics: [{ label: 'Language', value: 'Python' }, { label: 'Core', value: 'AI / Data' }, { label: 'Org', value: 'Orquídea Hub' }],
-      tags: ['Python', 'Artificial Intelligence', 'Automation', 'Digital Health'],
-      liveUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
-      repoUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
-      repoOnly: true,
-      themeColor: '#0D9488'
-    },
-    {
-      id: 'orquidea-wellness-ia-py',
-      title: 'Orquídea Wellness · AI & Python',
-      category: 'Artificial Intelligence, Automation & Health',
-      duration: 6000,
-      description: 'Python AI and data processing module built for the Orquídea Wellness ecosystem, powering intelligent analytics and operational support.',
-      metrics: [{ label: 'Language', value: 'Python' }, { label: 'Core', value: 'AI / Data' }, { label: 'Ecosystem', value: 'Orquídea' }],
-      tags: ['Python', 'Artificial Intelligence', 'Automation', 'Digital Health'],
-      liveUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
-      repoUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
-      repoOnly: true,
-      themeColor: '#0D9488'
-    },
-    {
       id: 'elisee-centro',
       title: 'Elisee Centro · Photography & Filmmaking',
       category: 'Visual Direction, Portraits & Documentary Storytelling',
@@ -283,27 +231,27 @@ export const PROJECTS_I18N = {
   ],
   fr: [
     {
-      id: 'ccomunes-portal',
+      id: 'ccomunes',
       title: 'Écosystème Numérique CCOMUNES',
-      category: 'Vue 3 + Vite + Moteur SSG Node.js',
+      category: 'Portail Institutionnel, SEO & Optimisation Web',
       duration: 6000,
-      description: 'Portail web institutionnel avec pré-rendu statique sur 14+ routes, mascotte virtuelle interactive à 9 variantes, llms.txt, sitemap.xml, PWA et 100/100 sur Google Lighthouse.',
-      metrics: [{ label: 'Lighthouse', value: '100/100' }, { label: 'LCP', value: '0.4s' }, { label: 'CLS', value: '0.00' }],
-      tags: ['Vue 3', 'Vite', 'Node.js SSG', 'PWA', 'llms.txt'],
+      description: 'Portail institutionnel et réseau communautaire doté d’une architecture statique ultra-rapide, d’un SEO technique et d’une accessibilité totale.',
+      metrics: [{ label: 'Lighthouse', value: '100/100' }, { label: 'SEO Technique', value: 'Optimisé' }, { label: 'Chargement', value: '< 0.5s' }],
+      tags: ['Vue 3', 'Vite SSG', 'SEO Technique', 'UI/UX', 'GitHub Pages'],
       liveUrl: 'https://jesusjimenezj.github.io/ccomunes-web-portal/',
       repoUrl: 'https://github.com/jesusJimenezJ/ccomunes-web-portal',
       themeColor: '#0284C7'
     },
     {
       id: 'aula-virtual',
-      title: 'Classe Virtuelle CCOMUNES',
-      category: 'EdTech Full-Stack · Vue, TypeScript & Python',
+      title: 'Plateforme Classe Virtuelle & LMS',
+      category: 'EdTech, Architecture Full-Stack & Données',
       duration: 6000,
-      description: 'Environnement numérique d’apprentissage pour cours, gestion académique et suivi des participants développé avec Vue, TypeScript et Python.',
-      metrics: [{ label: 'Stack', value: 'Vue + Py' }, { label: 'Typage', value: 'TypeScript' }, { label: 'Accessibilité', value: '100/100' }],
-      tags: ['Vue', 'TypeScript', 'Python', 'API REST', 'EdTech'],
-      liveUrl: 'https://jesusjimenezj.github.io/aula-virtual-ccomunes-pages/',
-      repoUrl: 'https://github.com/jesusJimenezJ/aula-virtual-ccomunes-pages',
+      description: 'Système complet de gestion de l’apprentissage avec suivi de progression, modules interactifs et analyse des performances.',
+      metrics: [{ label: 'Architecture', value: 'Modulaire' }, { label: 'Expérience', value: 'Interactive' }, { label: 'Performance', value: '100/100' }],
+      tags: ['TypeScript', 'Vue 3', 'Python', 'SQL Server', 'EdTech'],
+      liveUrl: 'https://jesusjimenezj.github.io/Plataforma_Aula_Virtual/',
+      repoUrl: 'https://github.com/jesusJimenezJ/Plataforma_Aula_Virtual',
       themeColor: '#0D9488'
     },
     {
@@ -332,32 +280,6 @@ export const PROJECTS_I18N = {
       themeColor: '#0D9488'
     },
     {
-      id: 'orquidea-wellness-ia-py',
-      title: 'Orquídea Wellness · IA & Python',
-      category: 'Intelligence Artificielle, Automatisation & Santé',
-      duration: 6000,
-      description: 'Module d’intelligence artificielle et de traitement en Python conçu sous orquideawellness-hub pour l’analyse intelligente et le support opérationnel.',
-      metrics: [{ label: 'Langage', value: 'Python' }, { label: 'Noyau', value: 'IA / Données' }, { label: 'Compte', value: 'Orquídea Hub' }],
-      tags: ['Python', 'Intelligence Artificielle', 'Automatisation', 'Santé Numérique'],
-      liveUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
-      repoUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
-      repoOnly: true,
-      themeColor: '#0D9488'
-    },
-    {
-      id: 'orquidea-wellness-ia-py',
-      title: 'Orquídea Wellness · IA & Python',
-      category: 'Intelligence Artificielle, Automatisation & Santé',
-      duration: 6000,
-      description: 'Module d’intelligence artificielle et de traitement en Python conçu pour l’écosystème Orquídea Wellness, dédié à l’analyse intelligente et au support opérationnel.',
-      metrics: [{ label: 'Langage', value: 'Python' }, { label: 'Noyau', value: 'IA / Données' }, { label: 'Écosystème', value: 'Orquídea' }],
-      tags: ['Python', 'Intelligence Artificielle', 'Automatisation', 'Santé Numérique'],
-      liveUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
-      repoUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
-      repoOnly: true,
-      themeColor: '#0D9488'
-    },
-    {
       id: 'elisee-centro',
       title: 'Elisee Centro · Photographie & Filmographie',
       category: 'Direction Visuelle, Portrait & Narration Documentaire',
@@ -373,27 +295,27 @@ export const PROJECTS_I18N = {
   ],
   pt: [
     {
-      id: 'ccomunes-portal',
+      id: 'ccomunes',
       title: 'Ecossistema Digital CCOMUNES',
-      category: 'Vue 3 + Vite + Motor SSG em Node.js',
+      category: 'Portal Institucional, SEO & Otimização Web',
       duration: 6000,
-      description: 'Portal web institucional com pré-renderização estática própria para 14+ rotas, mascote virtual interativo com 9 variantes, llms.txt, sitemap.xml, PWA e 100/100 no Google Lighthouse.',
-      metrics: [{ label: 'Lighthouse', value: '100/100' }, { label: 'LCP', value: '0.4s' }, { label: 'CLS', value: '0.00' }],
-      tags: ['Vue 3', 'Vite', 'Node.js SSG', 'PWA', 'llms.txt'],
+      description: 'Portal institucional e rede comunitária com arquitetura estática ultrarrápida, SEO técnico e acessibilidade total.',
+      metrics: [{ label: 'Lighthouse', value: '100/100' }, { label: 'SEO Técnico', value: 'Otimizado' }, { label: 'Carregamento', value: '< 0.5s' }],
+      tags: ['Vue 3', 'Vite SSG', 'SEO Técnico', 'UI/UX', 'GitHub Pages'],
       liveUrl: 'https://jesusjimenezj.github.io/ccomunes-web-portal/',
       repoUrl: 'https://github.com/jesusJimenezJ/ccomunes-web-portal',
       themeColor: '#0284C7'
     },
     {
       id: 'aula-virtual',
-      title: 'Plataforma Sala Virtual CCOMUNES',
-      category: 'EdTech Full-Stack · Vue, TypeScript & Python',
+      title: 'Plataforma Sala de Aula Virtual & LMS',
+      category: 'EdTech, Arquitetura Full-Stack & Dados',
       duration: 6000,
-      description: 'Ambiente digital de aprendizagem para cursos, gestão acadêmica e acompanhamento de participantes desenvolvido com Vue, TypeScript e Python.',
-      metrics: [{ label: 'Stack', value: 'Vue + Py' }, { label: 'Tipagem', value: 'TypeScript' }, { label: 'Acessibilidade', value: '100/100' }],
-      tags: ['Vue', 'TypeScript', 'Python', 'API REST', 'EdTech'],
-      liveUrl: 'https://jesusjimenezj.github.io/aula-virtual-ccomunes-pages/',
-      repoUrl: 'https://github.com/jesusJimenezJ/aula-virtual-ccomunes-pages',
+      description: 'Sistema completo de gestão de aprendizagem com rastreamento de progresso, módulos interativos e análise de desempenho.',
+      metrics: [{ label: 'Arquitetura', value: 'Modular' }, { label: 'Experiência', value: 'Interativa' }, { label: 'Desempenho', value: '100/100' }],
+      tags: ['TypeScript', 'Vue 3', 'Python', 'SQL Server', 'EdTech'],
+      liveUrl: 'https://jesusjimenezj.github.io/Plataforma_Aula_Virtual/',
+      repoUrl: 'https://github.com/jesusJimenezJ/Plataforma_Aula_Virtual',
       themeColor: '#0D9488'
     },
     {
@@ -422,32 +344,6 @@ export const PROJECTS_I18N = {
       themeColor: '#0D9488'
     },
     {
-      id: 'orquidea-wellness-ia-py',
-      title: 'Orquídea Wellness · IA & Python',
-      category: 'Inteligência Artificial, Automação & Saúde',
-      duration: 6000,
-      description: 'Módulo de inteligência artificial e processamento em Python desenvolvido em orquideawellness-hub, voltado à análise inteligente e suporte operacional.',
-      metrics: [{ label: 'Linguagem', value: 'Python' }, { label: 'Núcleo', value: 'IA / Dados' }, { label: 'Conta', value: 'Orquídea Hub' }],
-      tags: ['Python', 'Inteligência Artificial', 'Automação', 'Saúde Digital'],
-      liveUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
-      repoUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
-      repoOnly: true,
-      themeColor: '#0D9488'
-    },
-    {
-      id: 'orquidea-wellness-ia-py',
-      title: 'Orquídea Wellness · IA & Python',
-      category: 'Inteligência Artificial, Automação & Saúde',
-      duration: 6000,
-      description: 'Módulo de inteligência artificial e processamento em Python desenvolvido para o ecossistema Orquídea Wellness, voltado à análise inteligente e suporte operacional.',
-      metrics: [{ label: 'Linguagem', value: 'Python' }, { label: 'Núcleo', value: 'IA / Dados' }, { label: 'Ecossistema', value: 'Orquídea' }],
-      tags: ['Python', 'Inteligência Artificial', 'Automação', 'Saúde Digital'],
-      liveUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
-      repoUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
-      repoOnly: true,
-      themeColor: '#0D9488'
-    },
-    {
       id: 'elisee-centro',
       title: 'Elisee Centro · Fotografia & Filmografia',
       category: 'Direção Visual, Retrato & Narrativa Documental',
@@ -466,47 +362,47 @@ export const PROJECTS_I18N = {
 export const SERVICES_I18N = {
   es: [
     {
-      id: 'tech', number: '01', title: 'Tecnología, Datos & Presencia Digital', shortTitle: 'Tech, Datos & SEO',
-      description: 'Ingeniería web de alto rendimiento, sistemas de datos y visibilidad orgánica.',
+      id: 'tech', number: '01', title: 'Tecnolog├¡a, Datos & Presencia Digital', shortTitle: 'Tech, Datos & SEO',
+      description: 'Ingenier├¡a web de alto rendimiento, sistemas de datos y visibilidad org├ínica.',
       services: [
-        { id: 'dev-web', name: 'Desarrollo de Software y Aplicaciones Web a Medida', tagline: 'Arquitecturas modernas con 100/100 en Google Lighthouse.', deliverables: ['Desarrollo Full-Stack en Vue 3, TypeScript, Python, Kotlin y SQL Server', 'Prerenderizado estático (SSG), PWA y optimización extrema de velocidad', 'Integración de Web Services API y despliegue continuo'], idealFor: 'Empresas, instituciones, startups y marcas personales.' },
-        { id: 'data-analytics', name: 'Gestión de Bases de Datos y Análisis Estadístico', tagline: 'Procesamiento cuantitativo y dashboards para toma de decisiones.', deliverables: ['Limpieza, estructuración y análisis estadístico en SPSS, Python y SQL', 'Automatización de reportes e indicadores clave en Excel Avanzado', 'Integración de flujos de datos para investigación y gestión'], idealFor: 'Investigadores, empresas, ONGs y equipos técnicos.' },
-        { id: 'seo-redes', name: 'Creación de Redes Sociales, Identidad Digital y SEO', tagline: 'Posicionamiento en buscadores e inteligencia artificial.', deliverables: ['Auditoría SEO técnico, datos estructurados JSON-LD, sitemap y llms.txt', 'Creación y optimización profesional de redes sociales y marca digital', 'Estrategia de visibilidad web para captar clientes reales'], idealFor: 'Consultorios, profesionales independientes y negocios.' }
+        { id: 'dev-web', name: 'Desarrollo de Software y Aplicaciones Web a Medida', tagline: 'Arquitecturas modernas con 100/100 en Google Lighthouse.', deliverables: ['Desarrollo Full-Stack en Vue 3, TypeScript, Python, Kotlin y SQL Server', 'Prerenderizado est├ítico (SSG), PWA y optimizaci├│n extrema de velocidad', 'Integraci├│n de Web Services API y despliegue continuo'], idealFor: 'Empresas, instituciones, startups y marcas personales.' },
+        { id: 'data-analytics', name: 'Gesti├│n de Bases de Datos y An├ílisis Estad├¡stico', tagline: 'Procesamiento cuantitativo y dashboards para toma de decisiones.', deliverables: ['Limpieza, estructuraci├│n y an├ílisis estad├¡stico en SPSS, Python y SQL', 'Automatizaci├│n de reportes e indicadores clave en Excel Avanzado', 'Integraci├│n de flujos de datos para investigaci├│n y gesti├│n'], idealFor: 'Investigadores, empresas, ONGs y equipos t├®cnicos.' },
+        { id: 'seo-redes', name: 'Creaci├│n de Redes Sociales, Identidad Digital y SEO', tagline: 'Posicionamiento en buscadores e inteligencia artificial.', deliverables: ['Auditor├¡a SEO t├®cnico, datos estructurados JSON-LD, sitemap y llms.txt', 'Creaci├│n y optimizaci├│n profesional de redes sociales y marca digital', 'Estrategia de visibilidad web para captar clientes reales'], idealFor: 'Consultorios, profesionales independientes y negocios.' }
       ]
     },
     {
-      id: 'mind', number: '02', title: 'Psicología, Estimulación Neurocognitiva & Cambio de Actitudes', shortTitle: 'Psicología & Neuro',
-      description: 'Intervención sustentada en Psicología (UNMSM) y Neurociencias (UNMSM / UPCH).',
+      id: 'mind', number: '02', title: 'Psicolog├¡a, Estimulaci├│n Neurocognitiva & Cambio de Actitudes', shortTitle: 'Psicolog├¡a & Neuro',
+      description: 'Intervenci├│n sustentada en Psicolog├¡a (UNMSM) y Neurociencias (UNMSM / UPCH).',
       services: [
-        { id: 'consejeria', name: 'Orientación y Consejería Psicológica', tagline: 'Atención Individual, de Pareja y Familia con rigor y calidez.', deliverables: ['Acompañamiento emocional, gestión del estrés y toma de decisiones', 'Orientación en dinámica familiar y comunicación de pareja', 'Modalidad presencial en Lima o atención virtual internacional'], idealFor: 'Jóvenes, adultos, parejas y familias.' },
-        { id: 'neuro-prevencion', name: 'Estimulación Neurocognitiva y Prevención del Deterioro', tagline: 'Entrenamiento cerebral basado en Neurociencias.', deliverables: ['Evaluación funcional de atención, memoria y funciones ejecutivas', 'Ejercicios prácticos de reserva cognitiva y neuroplasticidad', 'Programas individuales o grupales para adultos y adultos mayores'], idealFor: 'Adultos mayores, centros especializados y familias.' },
-        { id: 'cambio-actitudes', name: 'Programas y Talleres de Cambio de Actitudes y Hábitos', tagline: 'Neurociencia conductual aplicada a la transformación personal y grupal.', deliverables: ['Diseño de intervenciones para modificar creencias, sesgos y hábitos', 'Estrategias de autorregulación emocional, motivación y adherencia', 'Talleres prácticos para equipos, instituciones educativas y público general'], idealFor: 'Instituciones educativas, organizaciones y personas en proceso de cambio.' }
+        { id: 'consejeria', name: 'Orientaci├│n y Consejer├¡a Psicol├│gica', tagline: 'Atenci├│n Individual, de Pareja y Familia con rigor y calidez.', deliverables: ['Acompa├▒amiento emocional, gesti├│n del estr├®s y toma de decisiones', 'Orientaci├│n en din├ímica familiar y comunicaci├│n de pareja', 'Modalidad presencial en Lima o atenci├│n virtual internacional'], idealFor: 'J├│venes, adultos, parejas y familias.' },
+        { id: 'neuro-prevencion', name: 'Estimulaci├│n Neurocognitiva y Prevenci├│n del Deterioro', tagline: 'Entrenamiento cerebral basado en Neurociencias.', deliverables: ['Evaluaci├│n funcional de atenci├│n, memoria y funciones ejecutivas', 'Ejercicios pr├ícticos de reserva cognitiva y neuroplasticidad', 'Programas individuales o grupales para adultos y adultos mayores'], idealFor: 'Adultos mayores, centros especializados y familias.' },
+        { id: 'cambio-actitudes', name: 'Programas y Talleres de Cambio de Actitudes y H├íbitos', tagline: 'Neurociencia conductual aplicada a la transformaci├│n personal y grupal.', deliverables: ['Dise├▒o de intervenciones para modificar creencias, sesgos y h├íbitos', 'Estrategias de autorregulaci├│n emocional, motivaci├│n y adherencia', 'Talleres pr├ícticos para equipos, instituciones educativas y p├║blico general'], idealFor: 'Instituciones educativas, organizaciones y personas en proceso de cambio.' }
       ]
     },
     {
-      id: 'social', number: '03', title: 'Psicología Social, Proyectos Sociales & Fortalecimiento Comunitario', shortTitle: 'Proyectos & Comunidad',
-      description: 'Gestión basada en Maestría en Política Social (UNMSM) y 11+ años de experiencia MEL.',
+      id: 'social', number: '03', title: 'Psicolog├¡a Social, Proyectos Sociales & Fortalecimiento Comunitario', shortTitle: 'Proyectos & Comunidad',
+      description: 'Gesti├│n basada en Maestr├¡a en Pol├¡tica Social (UNMSM) y 11+ a├▒os de experiencia MEL.',
       services: [
-        { id: 'mel-proyectos', name: 'Diseño, Monitoreo y Evaluación de Proyectos Sociales (MEL)', tagline: 'Gestión basada en evidencia e impacto medible.', deliverables: ['Formulación de proyectos sociales, marcos lógicos y teorías de cambio', 'Diseño de sistemas MEL, líneas de base, evaluación de proceso e impacto', 'Sistematización de experiencias e informes técnicos para cooperación'], idealFor: 'ONGs, cooperación internacional, municipalidades y fundaciones.' },
-        { id: 'fortalecimiento-comunitario', name: 'Fortalecimiento Comunitario y Desarrollo Organizacional', tagline: 'Acompañamiento psicosocial participativo en territorio.', deliverables: ['Diagnósticos participativos y mapeo de actores comunitarios', 'Fortalecimiento de liderazgos locales, redes y organizaciones de base', 'Facilitación de procesos grupales, diálogo y cohesión social'], idealFor: 'Organizaciones comunitarias, gobiernos locales y programas sociales.' },
-        { id: 'talleres-socioeducativos', name: 'Talleres Socioeducativos y Cultura de Paz', tagline: 'Para Niños, Adolescentes y Jóvenes.', deliverables: ['Habilidades para la vida, ciudadanía, empleabilidad juvenil y proyecto de vida', 'Prevención de violencias, convivencia democrática y cultura de paz', 'Metodología participativa con evaluación de resultados'], idealFor: 'Escuelas, municipalidades, colectivos y programas juveniles.' }
+        { id: 'mel-proyectos', name: 'Dise├▒o, Monitoreo y Evaluaci├│n de Proyectos Sociales (MEL)', tagline: 'Gesti├│n basada en evidencia e impacto medible.', deliverables: ['Formulaci├│n de proyectos sociales, marcos l├│gicos y teor├¡as de cambio', 'Dise├▒o de sistemas MEL, l├¡neas de base, evaluaci├│n de proceso e impacto', 'Sistematizaci├│n de experiencias e informes t├®cnicos para cooperaci├│n'], idealFor: 'ONGs, cooperaci├│n internacional, municipalidades y fundaciones.' },
+        { id: 'fortalecimiento-comunitario', name: 'Fortalecimiento Comunitario y Desarrollo Organizacional', tagline: 'Acompa├▒amiento psicosocial participativo en territorio.', deliverables: ['Diagn├│sticos participativos y mapeo de actores comunitarios', 'Fortalecimiento de liderazgos locales, redes y organizaciones de base', 'Facilitaci├│n de procesos grupales, di├ílogo y cohesi├│n social'], idealFor: 'Organizaciones comunitarias, gobiernos locales y programas sociales.' },
+        { id: 'talleres-socioeducativos', name: 'Talleres Socioeducativos y Cultura de Paz', tagline: 'Para Ni├▒os, Adolescentes y J├│venes.', deliverables: ['Habilidades para la vida, ciudadan├¡a, empleabilidad juvenil y proyecto de vida', 'Prevenci├│n de violencias, convivencia democr├ítica y cultura de paz', 'Metodolog├¡a participativa con evaluaci├│n de resultados'], idealFor: 'Escuelas, municipalidades, colectivos y programas juveniles.' }
       ]
     },
     {
-      id: 'health', number: '04', title: 'Fisioterapia, Rehabilitación & Bienestar Corporal', shortTitle: 'Fisio & Bienestar',
-      description: 'Atención especializada como Técnico en Fisioterapia y Rehabilitación y Masoterapia Integral.',
+      id: 'health', number: '04', title: 'Fisioterapia, Rehabilitaci├│n & Bienestar Corporal', shortTitle: 'Fisio & Bienestar',
+      description: 'Atenci├│n especializada como T├®cnico en Fisioterapia y Rehabilitaci├│n y Masoterapia Integral.',
       services: [
-        { id: 'rehab-fisica', name: 'Rehabilitación Física y Deportiva', tagline: 'Recuperación funcional, alivio del dolor y readaptación.', deliverables: ['Evaluación postural, articular y funcional personalizada', 'Tratamiento de lumbalgias, cervicalgias, contracturas y lesiones deportivas', 'Plan de ejercicios terapéuticos y fortalecimiento progresivo'], idealFor: 'Deportistas, personas con dolor musculoesquelético o post-lesión.' },
-        { id: 'masoterapia', name: 'Masajes Especializados (Masoterapia Integral)', tagline: 'Descontracturante, relajante, deportivo y terapéutico.', deliverables: ['Masaje descontracturante profundo para sobrecarga cervical y lumbar', 'Masaje relajante antiestrés y regulación neuromuscular', 'Masaje deportivo de descarga y recuperación muscular'], idealFor: 'Personas con tensión muscular, estrés laboral o entrenamiento físico.' },
-        { id: 'autocuidado', name: 'Programas de Hábitos Saludables y Autocuidado Integral', tagline: 'Integración cuerpo-mente para el bienestar sostenible.', deliverables: ['Ergonomía laboral, higiene postural y pausas activas', 'Rutinas personalizadas de movilidad, descanso y manejo del estrés', 'Talleres de bienestar integral para equipos de trabajo'], idealFor: 'Equipos corporativos, trabajadores remotos y público general.' }
+        { id: 'rehab-fisica', name: 'Rehabilitaci├│n F├¡sica y Deportiva', tagline: 'Recuperaci├│n funcional, alivio del dolor y readaptaci├│n.', deliverables: ['Evaluaci├│n postural, articular y funcional personalizada', 'Tratamiento de lumbalgias, cervicalgias, contracturas y lesiones deportivas', 'Plan de ejercicios terap├®uticos y fortalecimiento progresivo'], idealFor: 'Deportistas, personas con dolor musculoesquel├®tico o post-lesi├│n.' },
+        { id: 'masoterapia', name: 'Masajes Especializados (Masoterapia Integral)', tagline: 'Descontracturante, relajante, deportivo y terap├®utico.', deliverables: ['Masaje descontracturante profundo para sobrecarga cervical y lumbar', 'Masaje relajante antiestr├®s y regulaci├│n neuromuscular', 'Masaje deportivo de descarga y recuperaci├│n muscular'], idealFor: 'Personas con tensi├│n muscular, estr├®s laboral o entrenamiento f├¡sico.' },
+        { id: 'autocuidado', name: 'Programas de H├íbitos Saludables y Autocuidado Integral', tagline: 'Integraci├│n cuerpo-mente para el bienestar sostenible.', deliverables: ['Ergonom├¡a laboral, higiene postural y pausas activas', 'Rutinas personalizadas de movilidad, descanso y manejo del estr├®s', 'Talleres de bienestar integral para equipos de trabajo'], idealFor: 'Equipos corporativos, trabajadores remotos y p├║blico general.' }
       ]
     },
     {
-      id: 'visual', number: '05', title: 'Fotografía y Filmografía', shortTitle: 'Foto & Filmografía',
-      description: 'Narrativa visual, fotografía profesional y realización audiovisual documental.',
+      id: 'visual', number: '05', title: 'Fotograf├¡a y Filmograf├¡a', shortTitle: 'Foto & Filmograf├¡a',
+      description: 'Narrativa visual, fotograf├¡a profesional y realizaci├│n audiovisual documental.',
       services: [
-        { id: 'foto-digital', name: 'Fotografía Digital (Retrato, Eventos y Marca Personal)', tagline: 'Imágenes auténticas que comunican confianza, identidad y rigor.', deliverables: ['Sesiones de retrato profesional y editorial para marca personal', 'Cobertura fotográfica de eventos institucionales, talleres y proyectos', 'Edición, colorimetría y optimización visual para web y redes sociales'], idealFor: 'Profesionales, instituciones, eventos culturales y emprendimientos.' },
-        { id: 'filmografia-doc', name: 'Filmografía Documental y Producción Audiovisual', tagline: 'Historias reales contadas con sensibilidad estética y estructura narrativa.', deliverables: ['Mini-documentales sociales, sistematización audiovisual y cápsulas de impacto', 'Videos institucionales, promocionales y registro multicámara de actividades', 'Guionización, dirección de cámara, edición y postproducción audiovisual'], idealFor: 'ONGs, proyectos de cooperación, artistas, instituciones y marcas.' }
+        { id: 'foto-digital', name: 'Fotograf├¡a Digital (Retrato, Eventos y Marca Personal)', tagline: 'Im├ígenes aut├®nticas que comunican confianza, identidad y rigor.', deliverables: ['Sesiones de retrato profesional y editorial para marca personal', 'Cobertura fotogr├ífica de eventos institucionales, talleres y proyectos', 'Edici├│n, colorimetr├¡a y optimizaci├│n visual para web y redes sociales'], idealFor: 'Profesionales, instituciones, eventos culturales y emprendimientos.' },
+        { id: 'filmografia-doc', name: 'Filmograf├¡a Documental y Producci├│n Audiovisual', tagline: 'Historias reales contadas con sensibilidad est├®tica y estructura narrativa.', deliverables: ['Mini-documentales sociales, sistematizaci├│n audiovisual y c├ípsulas de impacto', 'Videos institucionales, promocionales y registro multic├ímara de actividades', 'Guionizaci├│n, direcci├│n de c├ímara, edici├│n y postproducci├│n audiovisual'], idealFor: 'ONGs, proyectos de cooperaci├│n, artistas, instituciones y marcas.' }
       ]
     }
   ],
@@ -558,93 +454,93 @@ export const SERVICES_I18N = {
   ],
   fr: [
     {
-      id: 'tech', number: '01', title: 'Technologie, Données & Présence Numérique', shortTitle: 'Tech, Données & SEO',
-      description: 'Ingénierie web haute performance, systèmes de données et visibilité organique.',
+      id: 'tech', number: '01', title: 'Technologie, Donn├®es & Pr├®sence Num├®rique', shortTitle: 'Tech, Donn├®es & SEO',
+      description: 'Ing├®nierie web haute performance, syst├¿mes de donn├®es et visibilit├® organique.',
       services: [
-        { id: 'dev-web', name: 'Développement de Logiciels et Applications Web sur Mesure', tagline: 'Architectures modernes atteignant 100/100 sur Google Lighthouse.', deliverables: ['Développement Full-Stack en Vue 3, TypeScript, Python, Kotlin et SQL Server', 'Pré-rendu statique (SSG), PWA et optimisation extrême de vitesse', 'Intégration d’API Web Services et déploiement continu'], idealFor: 'Entreprises, institutions, startups et marques personnelles.' },
-        { id: 'data-analytics', name: 'Gestion de Bases de Données et Analyse Statistique', tagline: 'Traitement quantitatif et tableaux de bord décisionnels.', deliverables: ['Nettoyage, structuration et analyse statistique sous SPSS, Python et SQL', 'Automatisation de rapports et indicateurs sous Excel avancé', 'Intégration de flux de données pour la recherche et la gestion'], idealFor: 'Chercheurs, entreprises, ONG et équipes techniques.' },
-        { id: 'seo-redes', name: 'Création de Réseaux Sociaux, Identité Numérique & SEO', tagline: 'Référencement sur moteurs de recherche et IA.', deliverables: ['Audit SEO technique, données structurées JSON-LD, sitemap et llms.txt', 'Création et optimisation professionnelle de réseaux sociaux', 'Stratégie de visibilité web pour attirer des clients réels'], idealFor: 'Cabinets, indépendants et entreprises.' }
+        { id: 'dev-web', name: 'D├®veloppement de Logiciels et Applications Web sur Mesure', tagline: 'Architectures modernes atteignant 100/100 sur Google Lighthouse.', deliverables: ['D├®veloppement Full-Stack en Vue 3, TypeScript, Python, Kotlin et SQL Server', 'Pr├®-rendu statique (SSG), PWA et optimisation extr├¬me de vitesse', 'Int├®gration dÔÇÖAPI Web Services et d├®ploiement continu'], idealFor: 'Entreprises, institutions, startups et marques personnelles.' },
+        { id: 'data-analytics', name: 'Gestion de Bases de Donn├®es et Analyse Statistique', tagline: 'Traitement quantitatif et tableaux de bord d├®cisionnels.', deliverables: ['Nettoyage, structuration et analyse statistique sous SPSS, Python et SQL', 'Automatisation de rapports et indicateurs sous Excel avanc├®', 'Int├®gration de flux de donn├®es pour la recherche et la gestion'], idealFor: 'Chercheurs, entreprises, ONG et ├®quipes techniques.' },
+        { id: 'seo-redes', name: 'Cr├®ation de R├®seaux Sociaux, Identit├® Num├®rique & SEO', tagline: 'R├®f├®rencement sur moteurs de recherche et IA.', deliverables: ['Audit SEO technique, donn├®es structur├®es JSON-LD, sitemap et llms.txt', 'Cr├®ation et optimisation professionnelle de r├®seaux sociaux', 'Strat├®gie de visibilit├® web pour attirer des clients r├®els'], idealFor: 'Cabinets, ind├®pendants et entreprises.' }
       ]
     },
     {
-      id: 'mind', number: '02', title: 'Psychologie, Stimulation Neurocognitive & Changement d’Attitudes', shortTitle: 'Psychologie & Neuro',
-      description: 'Intervention fondée sur la Psychologie (UNMSM) et les Neurosciences (UNMSM / UPCH).',
+      id: 'mind', number: '02', title: 'Psychologie, Stimulation Neurocognitive & Changement dÔÇÖAttitudes', shortTitle: 'Psychologie & Neuro',
+      description: 'Intervention fond├®e sur la Psychologie (UNMSM) et les Neurosciences (UNMSM / UPCH).',
       services: [
-        { id: 'consejeria', name: 'Orientation et Conseil Psychologique', tagline: 'Accompagnement Individuel, de Couple et Familial.', deliverables: ['Soutien émotionnel, gestion du stress et prise de décision', 'Orientation en dynamique familiale et communication de couple', 'Séances en présentiel à Lima ou en téléconsultation internationale'], idealFor: 'Jeunes, adultes, couples et familles.' },
-        { id: 'neuro-prevencion', name: 'Stimulation Neurocognitive et Prévention du Déclin', tagline: 'Entraînement cérébral basé sur les Neurosciences.', deliverables: ['Évaluation fonctionnelle de l’attention, de la mémoire et des fonctions exécutives', 'Exercices pratiques de réserve cognitive et neuroplasticité', 'Programmes individuels ou collectifs pour adultes et seniors'], idealFor: 'Seniors, centres spécialisés et familles.' },
-        { id: 'cambio-actitudes', name: 'Programmes et Ateliers de Changement d’Attitudes et d’Habitudes', tagline: 'Neurosciences comportementales appliquées à la transformation personnelle et collective.', deliverables: ['Interventions pour faire évoluer croyances, biais cognitifs et habitudes', 'Stratégies d’autorégulation émotionnelle, motivation et adhésion', 'Ateliers pratiques pour équipes, écoles et grand public'], idealFor: 'Établissements scolaires, organisations et personnes en transition.' }
+        { id: 'consejeria', name: 'Orientation et Conseil Psychologique', tagline: 'Accompagnement Individuel, de Couple et Familial.', deliverables: ['Soutien ├®motionnel, gestion du stress et prise de d├®cision', 'Orientation en dynamique familiale et communication de couple', 'S├®ances en pr├®sentiel ├á Lima ou en t├®l├®consultation internationale'], idealFor: 'Jeunes, adultes, couples et familles.' },
+        { id: 'neuro-prevencion', name: 'Stimulation Neurocognitive et Pr├®vention du D├®clin', tagline: 'Entra├«nement c├®r├®bral bas├® sur les Neurosciences.', deliverables: ['├ëvaluation fonctionnelle de lÔÇÖattention, de la m├®moire et des fonctions ex├®cutives', 'Exercices pratiques de r├®serve cognitive et neuroplasticit├®', 'Programmes individuels ou collectifs pour adultes et seniors'], idealFor: 'Seniors, centres sp├®cialis├®s et familles.' },
+        { id: 'cambio-actitudes', name: 'Programmes et Ateliers de Changement dÔÇÖAttitudes et dÔÇÖHabitudes', tagline: 'Neurosciences comportementales appliqu├®es ├á la transformation personnelle et collective.', deliverables: ['Interventions pour faire ├®voluer croyances, biais cognitifs et habitudes', 'Strat├®gies dÔÇÖautor├®gulation ├®motionnelle, motivation et adh├®sion', 'Ateliers pratiques pour ├®quipes, ├®coles et grand public'], idealFor: '├ëtablissements scolaires, organisations et personnes en transition.' }
       ]
     },
     {
-      id: 'social', number: '03', title: 'Psychologie Sociale, Projets Sociaux & Renforcement Communautaire', shortTitle: 'Projets & Communauté',
-      description: 'Basé sur un Master en Politique Sociale (UNMSM) et 11+ ans d’expérience MEL.',
+      id: 'social', number: '03', title: 'Psychologie Sociale, Projets Sociaux & Renforcement Communautaire', shortTitle: 'Projets & Communaut├®',
+      description: 'Bas├® sur un Master en Politique Sociale (UNMSM) et 11+ ans dÔÇÖexp├®rience MEL.',
       services: [
-        { id: 'mel-proyectos', name: 'Conception, Suivi et Évaluation de Projets Sociaux (MEL)', tagline: 'Gestion fondée sur les preuves et impact mesurable.', deliverables: ['Formulation de projets sociaux, cadres logiques et théories du changement', 'Conception de systèmes MEL, études de base, évaluation de processus et d’impact', 'Capitalisation d’expériences et rapports techniques pour bailleurs'], idealFor: 'ONG, coopération internationale, municipalités et fondations.' },
-        { id: 'fortalecimiento-comunitario', name: 'Renforcement Communautaire et Développement Organisationnel', tagline: 'Accompagnement psychosocial participatif sur le terrain.', deliverables: ['Diagnostics participatifs et cartographie des acteurs communautaires', 'Renforcement des leaderships locaux, réseaux et organisations de base', 'Animation de processus collectifs, dialogue et cohésion sociale'], idealFor: 'Organisations communautaires, collectivités locales et programmes sociaux.' },
-        { id: 'talleres-socioeducativos', name: 'Ateliers Socio-éducatifs et Culture de Paix', tagline: 'Pour Enfants, Adolescents et Jeunes.', deliverables: ['Compétences de vie, citoyenneté, employabilité des jeunes et projet de vie', 'Prévention des violences, vivre-ensemble démocratique et culture de paix', 'Méthodologie participative avec évaluation des résultats'], idealFor: 'Écoles, municipalités, collectifs et programmes jeunesse.' }
+        { id: 'mel-proyectos', name: 'Conception, Suivi et ├ëvaluation de Projets Sociaux (MEL)', tagline: 'Gestion fond├®e sur les preuves et impact mesurable.', deliverables: ['Formulation de projets sociaux, cadres logiques et th├®ories du changement', 'Conception de syst├¿mes MEL, ├®tudes de base, ├®valuation de processus et dÔÇÖimpact', 'Capitalisation dÔÇÖexp├®riences et rapports techniques pour bailleurs'], idealFor: 'ONG, coop├®ration internationale, municipalit├®s et fondations.' },
+        { id: 'fortalecimiento-comunitario', name: 'Renforcement Communautaire et D├®veloppement Organisationnel', tagline: 'Accompagnement psychosocial participatif sur le terrain.', deliverables: ['Diagnostics participatifs et cartographie des acteurs communautaires', 'Renforcement des leaderships locaux, r├®seaux et organisations de base', 'Animation de processus collectifs, dialogue et coh├®sion sociale'], idealFor: 'Organisations communautaires, collectivit├®s locales et programmes sociaux.' },
+        { id: 'talleres-socioeducativos', name: 'Ateliers Socio-├®ducatifs et Culture de Paix', tagline: 'Pour Enfants, Adolescents et Jeunes.', deliverables: ['Comp├®tences de vie, citoyennet├®, employabilit├® des jeunes et projet de vie', 'Pr├®vention des violences, vivre-ensemble d├®mocratique et culture de paix', 'M├®thodologie participative avec ├®valuation des r├®sultats'], idealFor: '├ëcoles, municipalit├®s, collectifs et programmes jeunesse.' }
       ]
     },
     {
-      id: 'health', number: '04', title: 'Physiothérapie, Rééducation & Bien-être Corporel', shortTitle: 'Physio & Bien-être',
-      description: 'Soins spécialisés en Physiothérapie, Rééducation et Massothérapie Intégrale.',
+      id: 'health', number: '04', title: 'Physioth├®rapie, R├®├®ducation & Bien-├¬tre Corporel', shortTitle: 'Physio & Bien-├¬tre',
+      description: 'Soins sp├®cialis├®s en Physioth├®rapie, R├®├®ducation et Massoth├®rapie Int├®grale.',
       services: [
-        { id: 'rehab-fisica', name: 'Rééducation Physique et Sportive', tagline: 'Récupération fonctionnelle, soulagement de la douleur et réadaptation.', deliverables: ['Bilan postural, articulaire et fonctionnel personnalisé', 'Traitement des lombalgies, cervicalgies, contractures et blessures sportives', 'Programme d’exercices thérapeutiques et renforcement progressif'], idealFor: 'Sportifs, personnes souffrant de douleurs musculo-squelettiques.' },
-        { id: 'masoterapia', name: 'Massages Spécialisés (Massothérapie Intégrale)', tagline: 'Décontracturant, relaxant, sportif et thérapeutique.', deliverables: ['Massage décontracturant profond pour tensions cervicales et lombaires', 'Massage relaxant anti-stress et régulation neuromusculaire', 'Massage sportif de récupération musculaire'], idealFor: 'Personnes sujettes aux tensions musculaires ou au stress professionnel.' },
-        { id: 'autocuidado', name: 'Programmes d’Habitudes Saines et d’Autosoins', tagline: 'Intégration corps-esprit pour un bien-être durable.', deliverables: ['Ergonomie au travail, hygiène posturale et pauses actives', 'Routines personnalisées de mobilité, sommeil et gestion du stress', 'Ateliers de bien-être intégral pour équipes de travail'], idealFor: 'Équipes d’entreprise, télétravailleurs et grand public.' }
+        { id: 'rehab-fisica', name: 'R├®├®ducation Physique et Sportive', tagline: 'R├®cup├®ration fonctionnelle, soulagement de la douleur et r├®adaptation.', deliverables: ['Bilan postural, articulaire et fonctionnel personnalis├®', 'Traitement des lombalgies, cervicalgies, contractures et blessures sportives', 'Programme dÔÇÖexercices th├®rapeutiques et renforcement progressif'], idealFor: 'Sportifs, personnes souffrant de douleurs musculo-squelettiques.' },
+        { id: 'masoterapia', name: 'Massages Sp├®cialis├®s (Massoth├®rapie Int├®grale)', tagline: 'D├®contracturant, relaxant, sportif et th├®rapeutique.', deliverables: ['Massage d├®contracturant profond pour tensions cervicales et lombaires', 'Massage relaxant anti-stress et r├®gulation neuromusculaire', 'Massage sportif de r├®cup├®ration musculaire'], idealFor: 'Personnes sujettes aux tensions musculaires ou au stress professionnel.' },
+        { id: 'autocuidado', name: 'Programmes dÔÇÖHabitudes Saines et dÔÇÖAutosoins', tagline: 'Int├®gration corps-esprit pour un bien-├¬tre durable.', deliverables: ['Ergonomie au travail, hygi├¿ne posturale et pauses actives', 'Routines personnalis├®es de mobilit├®, sommeil et gestion du stress', 'Ateliers de bien-├¬tre int├®gral pour ├®quipes de travail'], idealFor: '├ëquipes dÔÇÖentreprise, t├®l├®travailleurs et grand public.' }
       ]
     },
     {
       id: 'visual', number: '05', title: 'Photographie et Filmographie', shortTitle: 'Photo & Filmographie',
-      description: 'Narration visuelle, photographie professionnelle et réalisation documentaire.',
+      description: 'Narration visuelle, photographie professionnelle et r├®alisation documentaire.',
       services: [
-        { id: 'foto-digital', name: 'Photographie Numérique (Portrait, Événements & Marque Personnelle)', tagline: 'Des images authentiques qui inspirent confiance et identité.', deliverables: ['Séances de portrait professionnel et éditorial pour marque personnelle', 'Couverture photographique d’événements institutionnels et ateliers', 'Étalonnage, retouche et optimisation pour le web et les réseaux sociaux'], idealFor: 'Professionnels, institutions, événements culturels et entreprises.' },
-        { id: 'filmografia-doc', name: 'Filmographie Documentaire et Production Audiovisuelle', tagline: 'Des histoires réelles racontées avec sensibilité esthétique et rigueur narrative.', deliverables: ['Mini-documentaires sociaux, capitalisation audiovisuelle et capsules d’impact', 'Vidéos institutionnelles, promotionnelles et captation d’événements', 'Scénarisation, réalisation, montage et postproduction audiovisuelle'], idealFor: 'ONG, programmes de coopération, artistes, institutions et marques.' }
+        { id: 'foto-digital', name: 'Photographie Num├®rique (Portrait, ├ëv├®nements & Marque Personnelle)', tagline: 'Des images authentiques qui inspirent confiance et identit├®.', deliverables: ['S├®ances de portrait professionnel et ├®ditorial pour marque personnelle', 'Couverture photographique dÔÇÖ├®v├®nements institutionnels et ateliers', '├ëtalonnage, retouche et optimisation pour le web et les r├®seaux sociaux'], idealFor: 'Professionnels, institutions, ├®v├®nements culturels et entreprises.' },
+        { id: 'filmografia-doc', name: 'Filmographie Documentaire et Production Audiovisuelle', tagline: 'Des histoires r├®elles racont├®es avec sensibilit├® esth├®tique et rigueur narrative.', deliverables: ['Mini-documentaires sociaux, capitalisation audiovisuelle et capsules dÔÇÖimpact', 'Vid├®os institutionnelles, promotionnelles et captation dÔÇÖ├®v├®nements', 'Sc├®narisation, r├®alisation, montage et postproduction audiovisuelle'], idealFor: 'ONG, programmes de coop├®ration, artistes, institutions et marques.' }
       ]
     }
   ],
   pt: [
     {
-      id: 'tech', number: '01', title: 'Tecnologia, Dados & Presença Digital', shortTitle: 'Tech, Dados & SEO',
-      description: 'Engenharia web de alto desempenho, sistemas de dados e visibilidade orgânica.',
+      id: 'tech', number: '01', title: 'Tecnologia, Dados & Presen├ºa Digital', shortTitle: 'Tech, Dados & SEO',
+      description: 'Engenharia web de alto desempenho, sistemas de dados e visibilidade org├ónica.',
       services: [
-        { id: 'dev-web', name: 'Desenvolvimento de Software e Aplicações Web Sob Medida', tagline: 'Arquiteturas modernas com 100/100 no Google Lighthouse.', deliverables: ['Desenvolvimento Full-Stack em Vue 3, TypeScript, Python, Kotlin e SQL Server', 'Pré-renderização estática (SSG), PWA e otimização extrema de velocidade', 'Integração de APIs Web Services e implantação contínua'], idealFor: 'Empresas, instituições, startups e marcas pessoais.' },
-        { id: 'data-analytics', name: 'Gestão de Bancos de Dados e Análise Estatística', tagline: 'Processamento quantitativo e painéis para tomada de decisão.', deliverables: ['Limpeza, estruturação e análise estatística em SPSS, Python e SQL', 'Automatização de relatórios e indicadores-chave em Excel Avançado', 'Integração de fluxos de dados para pesquisa e gestão'], idealFor: 'Pesquisadores, empresas, ONGs e equipes técnicas.' },
-        { id: 'seo-redes', name: 'Criação de Redes Sociais, Identidade Digital e SEO', tagline: 'Posicionamento em buscadores e inteligência artificial.', deliverables: ['Auditoria de SEO técnico, dados estruturados JSON-LD, sitemap e llms.txt', 'Criação e otimização profissional de redes sociais e marca digital', 'Estratégia de visibilidade web para atrair clientes reais'], idealFor: 'Consultórios, profissionais autônomos e empresas.' }
+        { id: 'dev-web', name: 'Desenvolvimento de Software e Aplica├º├Áes Web Sob Medida', tagline: 'Arquiteturas modernas com 100/100 no Google Lighthouse.', deliverables: ['Desenvolvimento Full-Stack em Vue 3, TypeScript, Python, Kotlin e SQL Server', 'Pr├®-renderiza├º├úo est├ítica (SSG), PWA e otimiza├º├úo extrema de velocidade', 'Integra├º├úo de APIs Web Services e implanta├º├úo cont├¡nua'], idealFor: 'Empresas, institui├º├Áes, startups e marcas pessoais.' },
+        { id: 'data-analytics', name: 'Gest├úo de Bancos de Dados e An├ílise Estat├¡stica', tagline: 'Processamento quantitativo e pain├®is para tomada de decis├úo.', deliverables: ['Limpeza, estrutura├º├úo e an├ílise estat├¡stica em SPSS, Python e SQL', 'Automatiza├º├úo de relat├│rios e indicadores-chave em Excel Avan├ºado', 'Integra├º├úo de fluxos de dados para pesquisa e gest├úo'], idealFor: 'Pesquisadores, empresas, ONGs e equipes t├®cnicas.' },
+        { id: 'seo-redes', name: 'Cria├º├úo de Redes Sociais, Identidade Digital e SEO', tagline: 'Posicionamento em buscadores e intelig├¬ncia artificial.', deliverables: ['Auditoria de SEO t├®cnico, dados estruturados JSON-LD, sitemap e llms.txt', 'Cria├º├úo e otimiza├º├úo profissional de redes sociais e marca digital', 'Estrat├®gia de visibilidade web para atrair clientes reais'], idealFor: 'Consult├│rios, profissionais aut├┤nomos e empresas.' }
       ]
     },
     {
-      id: 'mind', number: '02', title: 'Psicologia, Estimulação Neurocognitiva & Mudança de Atitudes', shortTitle: 'Psicologia & Neuro',
-      description: 'Intervenção fundamentada em Psicologia (UNMSM) e Neurociências (UNMSM / UPCH).',
+      id: 'mind', number: '02', title: 'Psicologia, Estimula├º├úo Neurocognitiva & Mudan├ºa de Atitudes', shortTitle: 'Psicologia & Neuro',
+      description: 'Interven├º├úo fundamentada em Psicologia (UNMSM) e Neuroci├¬ncias (UNMSM / UPCH).',
       services: [
-        { id: 'consejeria', name: 'Orientação e Aconselhamento Psicológico', tagline: 'Atendimento Individual, de Casal e Família com rigor e acolhimento.', deliverables: ['Acompanhamento emocional, gestão do estresse e tomada de decisões', 'Orientação em dinâmica familiar e comunicação conjugal', 'Atendimento presencial em Lima ou online internacional'], idealFor: 'Jovens, adultos, casais e famílias.' },
-        { id: 'neuro-prevencion', name: 'Estimulação Neurocognitiva e Prevenção do Declínio', tagline: 'Treinamento cerebral baseado em Neurociências.', deliverables: ['Avaliação funcional de atenção, memória e funções executivas', 'Exercícios práticos de reserva cognitiva e neuroplasticidade', 'Programas individuais ou em grupo para adultos e idosos'], idealFor: 'Idosos, centros especializados e famílias.' },
-        { id: 'cambio-actitudes', name: 'Programas e Oficinas de Mudança de Atitudes e Hábitos', tagline: 'Neurociência comportamental aplicada à transformação pessoal e grupal.', deliverables: ['Intervenções para ressignificar crenças, vieses cognitivos e hábitos', 'Estratégias de autorregulação emocional, motivação e adesão', 'Oficinas práticas para equipes, instituições de ensino e público geral'], idealFor: 'Instituições de ensino, organizações e pessoas em transição.' }
+        { id: 'consejeria', name: 'Orienta├º├úo e Aconselhamento Psicol├│gico', tagline: 'Atendimento Individual, de Casal e Fam├¡lia com rigor e acolhimento.', deliverables: ['Acompanhamento emocional, gest├úo do estresse e tomada de decis├Áes', 'Orienta├º├úo em din├ómica familiar e comunica├º├úo conjugal', 'Atendimento presencial em Lima ou online internacional'], idealFor: 'Jovens, adultos, casais e fam├¡lias.' },
+        { id: 'neuro-prevencion', name: 'Estimula├º├úo Neurocognitiva e Preven├º├úo do Decl├¡nio', tagline: 'Treinamento cerebral baseado em Neuroci├¬ncias.', deliverables: ['Avalia├º├úo funcional de aten├º├úo, mem├│ria e fun├º├Áes executivas', 'Exerc├¡cios pr├íticos de reserva cognitiva e neuroplasticidade', 'Programas individuais ou em grupo para adultos e idosos'], idealFor: 'Idosos, centros especializados e fam├¡lias.' },
+        { id: 'cambio-actitudes', name: 'Programas e Oficinas de Mudan├ºa de Atitudes e H├íbitos', tagline: 'Neuroci├¬ncia comportamental aplicada ├á transforma├º├úo pessoal e grupal.', deliverables: ['Interven├º├Áes para ressignificar cren├ºas, vieses cognitivos e h├íbitos', 'Estrat├®gias de autorregula├º├úo emocional, motiva├º├úo e ades├úo', 'Oficinas pr├íticas para equipes, institui├º├Áes de ensino e p├║blico geral'], idealFor: 'Institui├º├Áes de ensino, organiza├º├Áes e pessoas em transi├º├úo.' }
       ]
     },
     {
-      id: 'social', number: '03', title: 'Psicologia Social, Projetos Sociais & Fortalecimento Comunitário', shortTitle: 'Projetos & Comunidade',
-      description: 'Gestão baseada em Mestrado em Política Social (UNMSM) e 11+ anos de experiência MEL.',
+      id: 'social', number: '03', title: 'Psicologia Social, Projetos Sociais & Fortalecimento Comunit├írio', shortTitle: 'Projetos & Comunidade',
+      description: 'Gest├úo baseada em Mestrado em Pol├¡tica Social (UNMSM) e 11+ anos de experi├¬ncia MEL.',
       services: [
-        { id: 'mel-proyectos', name: 'Elaboração, Monitoramento e Avaliação de Projetos Sociais (MEL)', tagline: 'Gestão baseada em evidências e impacto mensurável.', deliverables: ['Formulação de projetos sociais, marcos lógicos e teorias da mudança', 'Desenho de sistemas MEL, linhas de base, avaliação de processo e impacto', 'Sistematização de experiências e relatórios técnicos para cooperação'], idealFor: 'ONGs, cooperação internacional, prefeituras e fundações.' },
-        { id: 'fortalecimiento-comunitario', name: 'Fortalecimento Comunitário e Desenvolvimento Organizacional', tagline: 'Acompanhamento psicossocial participativo no território.', deliverables: ['Diagnósticos participativos e mapeamento de atores comunitários', 'Fortalecimento de lideranças locais, redes e organizações de base', 'Facilitação de processos grupais, diálogo e coesão social'], idealFor: 'Organizações comunitárias, governos locais e programas sociais.' },
-        { id: 'talleres-socioeducativos', name: 'Oficinas Socioeducativas e Cultura de Paz', tagline: 'Para Crianças, Adolescentes e Jovens.', deliverables: ['Habilidades para a vida, cidadania, empregabilidade juvenil e projeto de vida', 'Prevenção de violências, convivência democrática e cultura de paz', 'Metodologia participativa com avaliação de resultados'], idealFor: 'Escolas, prefeituras, coletivos e programas juvenis.' }
+        { id: 'mel-proyectos', name: 'Elabora├º├úo, Monitoramento e Avalia├º├úo de Projetos Sociais (MEL)', tagline: 'Gest├úo baseada em evid├¬ncias e impacto mensur├ível.', deliverables: ['Formula├º├úo de projetos sociais, marcos l├│gicos e teorias da mudan├ºa', 'Desenho de sistemas MEL, linhas de base, avalia├º├úo de processo e impacto', 'Sistematiza├º├úo de experi├¬ncias e relat├│rios t├®cnicos para coopera├º├úo'], idealFor: 'ONGs, coopera├º├úo internacional, prefeituras e funda├º├Áes.' },
+        { id: 'fortalecimiento-comunitario', name: 'Fortalecimento Comunit├írio e Desenvolvimento Organizacional', tagline: 'Acompanhamento psicossocial participativo no territ├│rio.', deliverables: ['Diagn├│sticos participativos e mapeamento de atores comunit├írios', 'Fortalecimento de lideran├ºas locais, redes e organiza├º├Áes de base', 'Facilita├º├úo de processos grupais, di├ílogo e coes├úo social'], idealFor: 'Organiza├º├Áes comunit├írias, governos locais e programas sociais.' },
+        { id: 'talleres-socioeducativos', name: 'Oficinas Socioeducativas e Cultura de Paz', tagline: 'Para Crian├ºas, Adolescentes e Jovens.', deliverables: ['Habilidades para a vida, cidadania, empregabilidade juvenil e projeto de vida', 'Preven├º├úo de viol├¬ncias, conviv├¬ncia democr├ítica e cultura de paz', 'Metodologia participativa com avalia├º├úo de resultados'], idealFor: 'Escolas, prefeituras, coletivos e programas juvenis.' }
       ]
     },
     {
-      id: 'health', number: '04', title: 'Fisioterapia, Reabilitação & Bem-estar Corporal', shortTitle: 'Fisio & Bem-estar',
-      description: 'Atendimento especializado como Técnico em Fisioterapia e Reabilitação e Massoterapia Integral.',
+      id: 'health', number: '04', title: 'Fisioterapia, Reabilita├º├úo & Bem-estar Corporal', shortTitle: 'Fisio & Bem-estar',
+      description: 'Atendimento especializado como T├®cnico em Fisioterapia e Reabilita├º├úo e Massoterapia Integral.',
       services: [
-        { id: 'rehab-fisica', name: 'Reabilitação Física e Esportiva', tagline: 'Recuperação funcional, alívio da dor e readaptação.', deliverables: ['Avaliação postural, articular e funcional personalizada', 'Tratamento de lombalgias, cervicalgias, contraturas e lesões esportivas', 'Plano de exercícios terapêuticos e fortalecimento progressivo'], idealFor: 'Atletas, pessoas com dor musculoesquelética ou pós-lesão.' },
-        { id: 'masoterapia', name: 'Massagens Especializadas (Massoterapia Integral)', tagline: 'Descontraturante, relaxante, esportiva e terapêutica.', deliverables: ['Massagem descontraturante profunda para sobrecarga cervical e lombar', 'Massagem relaxante antiestresse e regulação neuromuscular', 'Massagem esportiva de recuperação muscular'], idealFor: 'Pessoas com tensão muscular, estresse no trabalho ou treino físico.' },
-        { id: 'autocuidado', name: 'Programas de Hábitos Saudáveis e Autocuidado Integral', tagline: 'Integração corpo-mente para o bem-estar sustentável.', deliverables: ['Ergonomia laboral, higiene postural e pausas ativas', 'Rotinas personalizadas de mobilidade, sono e manejo do estresse', 'Workshops de bem-estar integral para equipes corporativas'], idealFor: 'Equipes corporativas, trabalhadores remotos e público geral.' }
+        { id: 'rehab-fisica', name: 'Reabilita├º├úo F├¡sica e Esportiva', tagline: 'Recupera├º├úo funcional, al├¡vio da dor e readapta├º├úo.', deliverables: ['Avalia├º├úo postural, articular e funcional personalizada', 'Tratamento de lombalgias, cervicalgias, contraturas e les├Áes esportivas', 'Plano de exerc├¡cios terap├¬uticos e fortalecimento progressivo'], idealFor: 'Atletas, pessoas com dor musculoesquel├®tica ou p├│s-les├úo.' },
+        { id: 'masoterapia', name: 'Massagens Especializadas (Massoterapia Integral)', tagline: 'Descontraturante, relaxante, esportiva e terap├¬utica.', deliverables: ['Massagem descontraturante profunda para sobrecarga cervical e lombar', 'Massagem relaxante antiestresse e regula├º├úo neuromuscular', 'Massagem esportiva de recupera├º├úo muscular'], idealFor: 'Pessoas com tens├úo muscular, estresse no trabalho ou treino f├¡sico.' },
+        { id: 'autocuidado', name: 'Programas de H├íbitos Saud├íveis e Autocuidado Integral', tagline: 'Integra├º├úo corpo-mente para o bem-estar sustent├ível.', deliverables: ['Ergonomia laboral, higiene postural e pausas ativas', 'Rotinas personalizadas de mobilidade, sono e manejo do estresse', 'Workshops de bem-estar integral para equipes corporativas'], idealFor: 'Equipes corporativas, trabalhadores remotos e p├║blico geral.' }
       ]
     },
     {
       id: 'visual', number: '05', title: 'Fotografia e Filmografia', shortTitle: 'Foto & Filmografia',
-      description: 'Narrativa visual, fotografia profissional e realização audiovisual documental.',
+      description: 'Narrativa visual, fotografia profissional e realiza├º├úo audiovisual documental.',
       services: [
-        { id: 'foto-digital', name: 'Fotografia Digital (Retrato, Eventos e Marca Pessoal)', tagline: 'Imagens autênticas que comunicam confiança, identidade e rigor.', deliverables: ['Sessões de retrato profissional e editorial para marca pessoal', 'Cobertura fotográfica de eventos institucionais, oficinas e projetos', 'Edição, colorimetria e otimização visual para web e redes sociais'], idealFor: 'Profissionais, instituições, eventos culturais e empreendimentos.' },
-        { id: 'filmografia-doc', name: 'Filmografia Documental e Produção Audiovisual', tagline: 'Histórias reais contadas com sensibilidade estética e profundidade narrativa.', deliverables: ['Minidocumentários sociais, sistematização audiovisual e vídeos de impacto', 'Vídeos institucionais, promocionais e registro multicâmera de atividades', 'Roteiro, direção de câmera, edição e pós-produção audiovisual'], idealFor: 'ONGs, projetos de cooperação, artistas, instituições e marcas.' }
+        { id: 'foto-digital', name: 'Fotografia Digital (Retrato, Eventos e Marca Pessoal)', tagline: 'Imagens aut├¬nticas que comunicam confian├ºa, identidade e rigor.', deliverables: ['Sess├Áes de retrato profissional e editorial para marca pessoal', 'Cobertura fotogr├ífica de eventos institucionais, oficinas e projetos', 'Edi├º├úo, colorimetria e otimiza├º├úo visual para web e redes sociais'], idealFor: 'Profissionais, institui├º├Áes, eventos culturais e empreendimentos.' },
+        { id: 'filmografia-doc', name: 'Filmografia Documental e Produ├º├úo Audiovisual', tagline: 'Hist├│rias reais contadas com sensibilidade est├®tica e profundidade narrativa.', deliverables: ['Minidocument├írios sociais, sistematiza├º├úo audiovisual e v├¡deos de impacto', 'V├¡deos institucionais, promocionais e registro multic├ómera de atividades', 'Roteiro, dire├º├úo de c├ómera, edi├º├úo e p├│s-produ├º├úo audiovisual'], idealFor: 'ONGs, projetos de coopera├º├úo, artistas, institui├º├Áes e marcas.' }
       ]
     }
   ]
