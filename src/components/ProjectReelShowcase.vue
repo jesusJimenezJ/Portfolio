@@ -115,6 +115,9 @@ onUnmounted(() => {
                   <a v-if="currentProject.isInstagram" :href="currentProject.liveUrl" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     {{ I18N[lang].reel.instaBtn }}
                   </a>
+                  <a v-else-if="currentProject.repoOnly" :href="currentProject.repoUrl" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    {{ I18N[lang].reel.repoBtn }} ↗
+                  </a>
                   <template v-else>
                     <a :href="currentProject.liveUrl" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                       {{ I18N[lang].reel.liveBtn }}
