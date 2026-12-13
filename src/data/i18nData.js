@@ -2,7 +2,8 @@ export const LANGUAGES = [
   { code: 'es', label: 'ES', name: 'Español' },
   { code: 'en', label: 'EN', name: 'English' },
   { code: 'fr', label: 'FR', name: 'Français' },
-  { code: 'pt', label: 'PT', name: 'Português' }
+  { code: 'pt', label: 'PT', name: 'Português' },
+  { code: 'it', label: 'IT', name: 'Italiano' }
 ]
 
 export const I18N = {
@@ -540,6 +541,140 @@ export const I18N = {
     },
     footer: {
       summary: 'Lima, Peru · Software & Sistemas (ISIL), Psicologia e Política Social (UNMSM), Neurociências (UNMSM / UPCH), Fisioterapia (San Pablo) e Fotografia & Filmografia.'
+    }
+  },
+  it: {
+    nav: {
+      trajectory: 'Percorso e Studi',
+      projects: 'Progetti',
+      services: 'Servizi',
+      cta: 'Prenota / Preventivo',
+      themeLight: 'Attiva modalità chiara',
+      themeDark: 'Attiva modalità scura'
+    },
+    hero: {
+      exploreLabel: 'Esplora profilo:',
+      ctaPrimary: 'Esplora 5 Assi di Servizio',
+      ctaSecondary: 'Guarda Reel Interattivo',
+      location: '📍 Lima, Perù (Remoto Globale)',
+      cardTechTitle: 'Tecnologia & Sistemi',
+      cardTechDesc: 'Tec. Sviluppo Software (ISIL) · Stud. Ing. dei Sistemi (Escuela ISIL)',
+      cardMindTitle: 'Psicologia, Neuroscienze & Politica Sociale',
+      cardMindDesc: 'Psicologia e Master in Politica Sociale (UNMSM) · Neuroscienza (UNMSM) · Neuroscienze (UPCH)',
+      cardHealthTitle: 'Fisioterapia, Benessere & Produzione Audiovisiva',
+      cardHealthDesc: 'Tec. in Fisioterapia e Massoterapia (San Pablo) · Fotografia e Filmografia Documentaria'
+    },
+    modes: [
+      {
+        id: 'all',
+        label: 'Visione Integrale',
+        badge: 'Profilo Multidisciplinare · Lima, Perù',
+        headline: 'Software, neuroscienze, progetti sociali, fisioterapia e produzione audiovisiva.',
+        subheadline: 'Integro sviluppo Full-Stack e analisi MEL con formazione in Psicologia e Politica Sociale (UNMSM), Neuroscienze (UNMSM / UPCH), Ingegneria dei Sistemi (Escuela ISIL), Fisioterapia (San Pablo) e Fotografia & Filmografia.',
+        recommendedAxis: 'tech'
+      },
+      {
+        id: 'tech',
+        label: 'Software, Dati & SEO',
+        badge: 'Tec. Sviluppo Software · Stud. Ing. Sistemi (Escuela ISIL)',
+        headline: 'Applicazioni web ad alte prestazioni, sistemi di dati e SEO tecnico.',
+        subheadline: 'Sviluppo in Vue 3, TypeScript, Python, Kotlin e SQL Server con punteggio 100/100 su Google Lighthouse e pre-rendering statico (SSG).',
+        recommendedAxis: 'tech'
+      },
+      {
+        id: 'mind',
+        label: 'Psicologia, Neuro & Atteggiamenti',
+        badge: 'Psicologia (UNMSM) · Neuroscienza (UNMSM) · Neuroscienze (UPCH)',
+        headline: 'Psicologia, stimolazione neurocognitiva e cambiamento degli atteggiamenti.',
+        subheadline: 'Consulenza psicologica, prevenzione del declino cognitivo e strategie basate sulle neuroscienze per la regolazione emotiva, il processo decisionale e il cambiamento delle abitudini.',
+        recommendedAxis: 'mind'
+      },
+      {
+        id: 'social',
+        label: 'Progetti Sociali & Comunità',
+        badge: 'Master in Politica Sociale (UNMSM) · 11+ anni in Gestione MEL',
+        headline: 'Psicologia sociale, progetti sociali e rafforzamento comunitario.',
+        subheadline: 'Oltre un decennio nella formulazione, monitoraggio e valutazione di programmi sociali (MEL), sistematizzazione di esperienze e rafforzamento di organizzazioni e territori.',
+        recommendedAxis: 'social'
+      },
+      {
+        id: 'health',
+        label: 'Fisioterapia & Benessere',
+        badge: 'Tec. Fisioterapia e Riabilitazione · Massoterapia Integrale (San Pablo)',
+        headline: 'Riabilitazione fisica e sportiva, terapia manuale e cura di sé integrale.',
+        subheadline: 'Approccio personalizzato nel recupero funzionale, massoterapia decontratturante, sportiva e rilassante, e programmi preventivi di salute.',
+        recommendedAxis: 'health'
+      },
+      {
+        id: 'visual',
+        label: 'Fotografia & Filmografia',
+        badge: 'Narrativa Visiva · Documentario & Produzione Audiovisiva',
+        headline: 'Fotografia digitale, filmografia documentaria e produzione audiovisiva.',
+        subheadline: 'Direzione visiva, ritratti professionali, copertura di eventi e produzioni audiovisive documentarie o istituzionali con estetica curata e narrativa umana.',
+        recommendedAxis: 'visual'
+      }
+    ],
+    trajectory: {
+      eyebrow: 'Formazione & Percorso',
+      title: 'Formazione interdisciplinare ed esperienza comprovata',
+      lead: 'Filtra per area per esplorare la mia formazione accademica (UNMSM, UPCH, Escuela ISIL, Instituto San Pablo) ed esperienza professionale.',
+      filters: {
+        all: 'Visione Completa',
+        tech: 'Software & Dati',
+        mind: 'Psicologia & Neuro',
+        social: 'Sociale & Comunitario',
+        health: 'Fisioterapia & Massoterapia',
+        visual: 'Fotografia & Filmografia'
+      },
+      degreesTitle: 'Formazione Accademica',
+      ciscoTitle: 'Certificazioni Cisco (9)'
+    },
+    reel: {
+      eyebrow: 'Portfolio in Evidenza · Interactive Reel',
+      title: 'Progetti reali in produzione',
+      lead: 'Presentazione interattiva accelerata da GPU che mette in risalto le mie piattaforme reali pubblicate su GitHub.',
+      pause: '⏸ Pausa',
+      play: '▶ Riproduci',
+      liveBtn: 'Vedi Progetto Live ↗',
+      repoBtn: 'Repository GitHub',
+      instaBtn: 'Vedi Galleria su Instagram (@elisee.centro) ↗'
+    },
+    services: {
+      eyebrow: 'Architettura dei Servizi',
+      title: 'Cinque assi specializzati, un unico standard di rigore',
+      lead: 'Esplora ciascun asse per scoprire i servizi disponibili, i deliverable e le modalità in presenza o online.',
+      idealFor: 'Ideale per:',
+      detailBtn: 'Vedi dettagli',
+      quoteBtn: 'Prenota / Preventivo',
+      modalIncludes: 'Cosa è incluso:',
+      modalTarget: 'Indicato per:',
+      modalCta: 'Richiedi questo servizio ora →',
+      visualPortfolioLabel: 'Portfolio Fotografico e Audiovisivo:',
+      visualPortfolioBtn: 'Esplora galleria su @elisee.centro ↗'
+    },
+    contact: {
+      eyebrow: 'Contatto Intelligente',
+      title: 'Prenota la tua sessione, workshop o progetto',
+      lead: 'Scegli il servizio specifico e genera automaticamente il messaggio pronto da inviare su WhatsApp o e-mail.',
+      nameLabel: 'Il tuo nome o istituzione',
+      namePlaceholder: 'Es. Giulia Rossi / Organizzazione...',
+      serviceLabel: 'Servizio specifico',
+      modalityLabel: 'Modalità',
+      modalities: ['Virtuale / Remoto', 'In presenza a Lima, Perù', 'Ibrido / Da definire'],
+      notesLabel: 'Dettagli o richiesta (opzionale)',
+      notesPlaceholder: 'Descrivi brevemente ciò di cui hai bisogno...',
+      previewLabel: 'Anteprima del messaggio generato',
+      whatsappBtn: 'Invia su WhatsApp ↗',
+      emailBtn: 'Invia per E-mail ✉',
+      msgGreetingNamed: (name) => `Ciao Jesús, sono ${name}.`,
+      msgGreetingAnon: 'Ciao Jesús,',
+      msgBody: (srv, mod) => `Vorrei coordinare riguardo al servizio di "${srv}" (Modalità: ${mod}).`,
+      msgContext: (note) => `\nContesto aggiuntivo: ${note}`,
+      msgClosing: '\n\nResto in attesa della tua disponibilità.',
+      mailSubject: (srv) => `Richiesta: ${srv}`
+    },
+    footer: {
+      summary: 'Lima, Perù · Software & Sistemi (ISIL), Psicologia e Politica Sociale (UNMSM), Neuroscienze (UNMSM / UPCH), Fisioterapia (San Pablo) e Fotografia & Filmografia.'
     }
   }
 }

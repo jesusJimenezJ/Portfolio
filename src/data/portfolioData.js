@@ -42,6 +42,17 @@ export const ACADEMIC_DEGREES_I18N = {
     { title: 'Escola de Verão em Integralidade', institution: 'Universidad de la República (UdelaR, Uruguai)', area: 'social', detail: 'Articulação entre pesquisa, extensão universitária e fortalecimento comunitário.' },
     { title: 'Técnico em Fisioterapia e Reabilitação', institution: 'Instituto San Pablo', area: 'health', detail: 'Reabilitação física e esportiva, avaliação funcional e terapia física.' },
     { title: 'Massoterapia Integral', institution: 'Instituto San Pablo', area: 'health', detail: 'Massagem terapêutica, descontraturante, esportiva e técnicas de relaxamento.' }
+  ],
+  it: [
+    { title: 'Ingegneria dei Sistemi (In corso)', institution: 'Escuela ISIL', area: 'tech', detail: 'Architettura dei sistemi, ingegneria del software e gestione tecnologica.' },
+    { title: 'Tecnico in Sviluppo Software', institution: 'ISIL', area: 'tech', detail: 'Sviluppo Full-Stack, database SQL Server, API Web Services e applicazioni mobili.' },
+    { title: 'Neuroscienze', institution: 'Universidad Peruana Cayetano Heredia (UPCH)', area: 'mind', detail: 'Basi neurobiologiche della cognizione, comportamento, processo decisionale e plasticità cerebrale.' },
+    { title: 'Neuroscienza', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Studio scientifico del sistema nervoso, funzioni esecutive, cambiamento di atteggiamenti e prevenzione cognitiva.' },
+    { title: 'Psicologia', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'mind', detail: 'Consulenza psicologica, processi cognitivo-comportamentali, cambiamento di atteggiamenti e psicologia sociale.' },
+    { title: 'Master in Politica Sociale (Gestione di Progetti Sociali)', institution: 'Universidad Nacional Mayor de San Marcos (UNMSM)', area: 'social', detail: 'Progettazione, monitoraggio, valutazione (MEL) e sistematizzazione di programmi sociali e politiche pubbliche.' },
+    { title: 'Scuola Estiva in Integralità', institution: 'Universidad de la República (UdelaR, Uruguay)', area: 'social', detail: 'Integrazione tra ricerca accademica, estensione universitaria e rafforzamento comunitario.' },
+    { title: 'Tecnico in Fisioterapia e Riabilitazione', institution: 'Instituto San Pablo', area: 'health', detail: 'Riabilitazione fisica e sportiva, valutazione funzionale e terapia fisica.' },
+    { title: 'Massoterapia Integrale', institution: 'Instituto San Pablo', area: 'health', detail: 'Massaggio terapeutico, decontratturante, sportivo e tecniche di rilassamento.' }
   ]
 }
 
@@ -97,6 +108,16 @@ export const TRAJECTORY_I18N = {
     { id: 'world-vision', domain: 'social', period: 'Consultoria', role: 'Consultor Independente de Evidências', organization: 'World Vision Peru', summary: 'Revisão sistemática de evidências sobre emprego juvenil, políticas sociais e desenvolvimento de habilidades para a vida.' },
     { id: 'montreal', domain: 'social', period: 'Estágio Internacional', role: 'Estagiário Internacional em Inserção Juvenil', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montreal, Canadá · Oxfam Quebec)', summary: 'Acompanhamento psicossocial e estratégias de empregabilidade juvenil em ambiente francófono e intercultural.' },
     { id: 'audiovisual-doc', domain: 'visual', period: 'Produção Audiovisual', role: 'Fotógrafo Documental & Realizador Audiovisual', organization: 'Elisee Centro (@elisee.centro) · Projetos Sociais, Culturais e Marca Pessoal', summary: 'Direção de fotografia, retrato profissional, registro documental de processos comunitários e edição de peças audiovisuais institucionais.' }
+  ],
+  it: [
+    { id: 'alternativa', domain: 'social', period: '2015 – Attualità', role: 'Responsabile MEL & Consulente Psicosociale', organization: 'Alternativa - Centro di Ricerca Sociale ed Educazione Popolare', summary: 'Oltre 11 anni nella formulazione, monitoraggio e valutazione di progetti sociali, rafforzamento di organizzazioni comunitarie e gestione di database (SPSS / Excel Avanzato).' },
+    { id: 'isil-tech', domain: 'tech', period: '2023 – Attualità', role: 'Tec. Sviluppo Software & Studente di Ingegneria dei Sistemi', organization: 'ISIL / Escuela ISIL', summary: 'Sviluppo di applicazioni web e piattaforme Full-Stack con Vue 3, Vite, TypeScript, Angular CLI, Python, Kotlin e Microsoft SQL Server.' },
+    { id: 'ccomunes-vp', domain: 'social', period: 'Percorso Istituzionale', role: 'Vicepresidente, Consulente & Sviluppatore Principale', organization: 'Collettivo Comunitario di Laureati e Studenti di Psicologia (CCOMUNES)', summary: 'Direzione istituzionale, rafforzamento comunitario, programmi formativi e creazione dell’ecosistema digitale (Portale Web SSG 100/100 e Aula Virtuale).' },
+    { id: 'neuro-clinica', domain: 'mind', period: 'Pratica Psicologica & Neurocognitiva', role: 'Psicologo · Stimolazione Neurocognitiva e Cambiamento di Atteggiamenti', organization: 'Studio Privato · DIRESA Ayacucho · Organizzazione Educativa TRILCE', summary: 'Consulenza psicologica individuale e familiare, prevenzione del declino cognitivo e interventi di cambiamento di atteggiamenti basati sulle Neuroscienze (UNMSM / UPCH).' },
+    { id: 'fisio-sp', domain: 'health', period: '2023 – 2026', role: 'Tec. in Fisioterapia e Riabilitazione · Massoterapia Integrale', organization: 'Instituto San Pablo', summary: 'Riabilitazione fisica e sportiva, massoterapia terapeutica, decontratturante e programmi di benessere corporeo.' },
+    { id: 'world-vision', domain: 'social', period: 'Consulenza', role: 'Consulente Indipendente di Evidenze', organization: 'World Vision Perù', summary: 'Revisione sistematica delle evidenze sull’occupazione giovanile, politiche sociali e sviluppo delle life skills.' },
+    { id: 'montreal', domain: 'social', period: 'Tirocinio Internazionale', role: 'Tirocinante Internazionale in Inserimento Giovanile', organization: 'Carrefour jeunesse-emploi Hochelaga-Maisonneuve (Montréal, Canada · Oxfam Québec)', summary: 'Accompagnamento psicosociale e strategie di occupabilità giovanile in contesto francofono e interculturale.' },
+    { id: 'audiovisual-doc', domain: 'visual', period: 'Produzione Audiovisiva', role: 'Fotografo Documentarista & Regista Audiovisivo', organization: 'Elisee Centro (@elisee.centro) · Progetti Sociali, Culturali e Personal Branding', summary: 'Direzione della fotografia, ritratti professionali, reportage documentario di processi comunitari e montaggio di video istituzionali.' }
   ]
 }
 
@@ -351,6 +372,70 @@ export const PROJECTS_I18N = {
       description: 'Portfólio visual no Instagram (@elisee.centro) dedicado à fotografia de retrato, cobertura documental, estética editorial e peças audiovisuais com identidade humana.',
       metrics: [{ label: 'Formato', value: 'Foto & Cine' }, { label: 'Estética', value: 'Editorial' }, { label: 'Arquivo', value: '@elisee.centro' }],
       tags: ['Fotografia Digital', 'Filmografia', 'Retrato', 'Colorimetria', 'Documental'],
+      liveUrl: 'https://www.instagram.com/elisee.centro/',
+      repoUrl: 'https://www.instagram.com/elisee.centro/',
+      isInstagram: true,
+      themeColor: '#DB2777'
+    }
+  ],
+  it: [
+    {
+      id: 'ccomunes',
+      title: 'Ecosistema Digitale CCOMUNES',
+      category: 'Portale Istituzionale, SEO & Ottimizzazione Web',
+      duration: 6000,
+      description: 'Portale istituzionale e rete territoriale con architettura statica ultraveloce, SEO tecnico e accessibilità totale.',
+      metrics: [{ label: 'Lighthouse', value: '100/100' }, { label: 'SEO Tecnico', value: 'Ottimizzato' }, { label: 'Caricamento', value: '< 0.5s' }],
+      tags: ['Vue 3', 'Vite SSG', 'SEO Tecnico', 'UI/UX', 'GitHub Pages'],
+      liveUrl: 'https://jesusjimenezj.github.io/ccomunes-web-portal/',
+      repoUrl: 'https://github.com/jesusJimenezJ/ccomunes-web-portal',
+      themeColor: '#0284C7'
+    },
+    {
+      id: 'aula-virtual',
+      title: 'Piattaforma Aula Virtuale & Gestione Educativa',
+      category: 'EdTech, Architettura Full-Stack & Dati',
+      duration: 6000,
+      description: 'Sistema completo di formazione continua e gestione dell’apprendimento con tracciamento dei progressi, moduli interattivi e analisi delle prestazioni.',
+      metrics: [{ label: 'Architettura', value: 'Modulare' }, { label: 'Esperienza', value: 'Interattiva' }, { label: 'Prestazioni', value: '100/100' }],
+      tags: ['TypeScript', 'Vue 3', 'Python', 'SQL Server', 'EdTech'],
+      liveUrl: 'https://jesusjimenezj.github.io/Plataforma_Aula_Virtual/',
+      repoUrl: 'https://github.com/jesusJimenezJ/Plataforma_Aula_Virtual',
+      themeColor: '#0D9488'
+    },
+    {
+      id: 'orquidea-wellness',
+      title: 'Orquídea Wellness',
+      category: 'Salute Integrale, Fisioterapia & Design UX',
+      duration: 6000,
+      description: 'Piattaforma web ufficiale di Orquídea Wellness (orquideawellness-hub) dedicata a fisioterapia, massoterapia e benessere integrale con design pulito orientato alle prenotazioni.',
+      metrics: [{ label: 'Focus', value: 'Benessere' }, { label: 'Prestazioni', value: '< 0.6s' }, { label: 'Account', value: 'Orquídea Hub' }],
+      tags: ['HTML5/CSS3', 'JavaScript', 'UI/UX Salute', 'Web Performance'],
+      liveUrl: 'https://orquideawellness-hub.github.io/Orquidea_Wellness/',
+      repoUrl: 'https://github.com/orquideawellness-hub/Orquidea_Wellness',
+      themeColor: '#7C3AED'
+    },
+    {
+      id: 'orquidea-wellness-ia-py',
+      title: 'Orquídea Wellness · IA & Python',
+      category: 'Intelligenza Artificiale, Automazione & Salute',
+      duration: 6000,
+      description: 'Modulo di intelligenza artificiale ed elaborazione in Python sviluppato in orquideawellness-hub per l’analisi intelligente e il supporto operativo.',
+      metrics: [{ label: 'Linguaggio', value: 'Python' }, { label: 'Nucleo', value: 'IA / Dati' }, { label: 'Account', value: 'Orquídea Hub' }],
+      tags: ['Python', 'Intelligenza Artificiale', 'Automazione', 'Salute Digitale'],
+      liveUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
+      repoUrl: 'https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY',
+      repoOnly: true,
+      themeColor: '#0D9488'
+    },
+    {
+      id: 'elisee-centro',
+      title: 'Elisee Centro · Fotografia & Filmografia',
+      category: 'Direzione Visiva, Ritratto & Narrativa Documentaria',
+      duration: 6000,
+      description: 'Portfolio visivo su Instagram (@elisee.centro) dedicato a fotografia di ritratto, reportage documentario, estetica editoriale e produzioni audiovisive con identità umana.',
+      metrics: [{ label: 'Formato', value: 'Foto & Cinema' }, { label: 'Estetica', value: 'Editoriale' }, { label: 'Archivio', value: '@elisee.centro' }],
+      tags: ['Fotografia Digitale', 'Filmografia', 'Ritratto', 'Colorimetria', 'Documentario'],
       liveUrl: 'https://www.instagram.com/elisee.centro/',
       repoUrl: 'https://www.instagram.com/elisee.centro/',
       isInstagram: true,

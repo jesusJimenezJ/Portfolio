@@ -475,7 +475,7 @@ onMounted(() => {
 
             <div class="hero-meta">
               <span>{{ I18N[lang].hero.location }}</span>
-              <span>🌐 ES · EN · FR · PT</span>
+              <span>🌐 ES · EN · FR · PT · IT</span>
               <span>⚡ 100/100 Google Lighthouse</span>
             </div>
           </div>

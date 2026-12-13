@@ -93,6 +93,23 @@ const uiCopy = computed(() => {
       modalCopied: '✓ Copiado para a área de transferência',
       modalClose: 'Fechar',
       noKeyHint: 'Configure sua chave Web3Forms ou use o botão copiar.'
+    },
+    it: {
+      label: 'La tua e-mail o cellulare (per risponderti)',
+      placeholder: 'Es. giulia@email.com / +39 333 123 4567',
+      prefix: '\nContatto: ',
+      missing: 'Inserisci la tua e-mail o cellulare',
+      modalTitle: 'Invia richiesta per e-mail',
+      modalTo: 'A:',
+      modalSubject: 'Oggetto:',
+      modalSendBtn: 'Conferma e invia ora',
+      modalSending: 'Invio in corso...',
+      modalSentTitle: 'Messaggio inviato con successo!',
+      modalSentDesc: 'Jesús ha ricevuto la tua richiesta e ti risponderà al più presto.',
+      modalCopyBtn: 'Copia e-mail e messaggio',
+      modalCopied: '✓ Copiato negli appunti',
+      modalClose: 'Chiudi',
+      noKeyHint: 'Configura la chiave Web3Forms o usa il pulsante copia.'
     }
   }
   return map[props.lang] || map.es
