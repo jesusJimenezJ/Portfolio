@@ -628,5 +628,51 @@ export const SERVICES_I18N = {
         { id: 'filmografia-doc', name: 'Filmografia Documental e Produ├º├úo Audiovisual', tagline: 'Histórias reais contadas com sensibilidade estética e profundidade narrativa.', deliverables: ['Minidocumentários sociais, sistematiza├º├úo audiovisual e vídeos de impacto', 'Vídeos institucionais, promocionais e registro multic├ómera de atividades', 'Roteiro, dire├º├úo de c├ómera, edi├º├úo e pós-produ├º├úo audiovisual'], idealFor: 'ONGs, projetos de coopera├º├úo, artistas, institui├º├Áes e marcas.' }
       ]
     }
+    ],
+  it: [
+    {
+      id: 'tech', number: '01', title: 'Tecnologia, Dati & Presenza Digitale', shortTitle: 'Tech, Dati & SEO',
+      description: 'Ingegneria web ad alte prestazioni, sistemi di dati e visibilità organica.',
+      services: [
+        { id: 'dev-web', name: 'Sviluppo Software e Applicazioni Web su Misura', tagline: 'Architetture moderne con punteggio 100/100 su Google Lighthouse.', deliverables: ['Sviluppo Full-Stack in Vue 3, TypeScript, Python, Kotlin e SQL Server', 'Pre-rendering statico (SSG), PWA e ottimizzazione estrema della velocità', 'Integrazione di API Web Services e distribuzione continua'], idealFor: 'Aziende, istituzioni, startup e personal brand.' },
+        { id: 'data-analytics', name: 'Gestione Database e Analisi Statistica', tagline: 'Elaborazione quantitativa e dashboard per il processo decisionale.', deliverables: ['Pulizia, strutturazione e analisi statistica in SPSS, Python e SQL', 'Automazione di report e indicatori chiave in Excel Avanzato', 'Integrazione di flussi di dati per ricerca e gestione'], idealFor: 'Ricercatori, aziende, ONG e team tecnici.' },
+        { id: 'seo-redes', name: 'Creazione Social Media, Identità Digitale e SEO', tagline: 'Posizionamento sui motori di ricerca e intelligenza artificiale.', deliverables: ['Audit SEO tecnico, dati strutturati JSON-LD, sitemap e llms.txt', 'Creazione e ottimizzazione professionale di social network e brand digitale', 'Strategia di visibilità web per attrarre clienti reali'], idealFor: 'Studi professionali, liberi professionisti e aziende.' }
+      ]
+    },
+    {
+      id: 'mind', number: '02', title: 'Psicologia, Stimolazione Neurocognitiva & Cambiamento di Atteggiamenti', shortTitle: 'Psicologia & Neuro',
+      description: 'Intervento fondato su Psicologia (UNMSM) e Neuroscienze (UNMSM / UPCH).',
+      services: [
+        { id: 'consejeria', name: 'Orientamento e Consulenza Psicologica', tagline: 'Supporto Individuale, di Coppia e Familiare con rigore ed empatia.', deliverables: ['Accompagnamento emotivo, gestione dello stress e processo decisionale', 'Orientamento nelle dinamiche familiari e comunicazione di coppia', 'Consulenza in presenza a Lima o online internazionale'], idealFor: 'Giovani, adulti, coppie e famiglie.' },
+        { id: 'neuro-prevencion', name: 'Stimolazione Neurocognitiva e Prevenzione del Declino', tagline: 'Allenamento cerebrale basato sulle Neuroscienze.', deliverables: ['Valutazione funzionale di attenzione, memoria e funzioni esecutive', 'Esercizi pratici di riserva cognitiva e neuroplasticità', 'Programmi individuali o di gruppo per adulti e anziani'], idealFor: 'Anziani, centri specializzati e famiglie.' },
+        { id: 'cambio-actitudes', name: 'Programmi e Laboratori di Cambiamento di Atteggiamenti e Abitudini', tagline: 'Neuroscienza comportamentale applicata alla trasformazione personale e di gruppo.', deliverables: ['Interventi per ristrutturare convinzioni, bias cognitivi e abitudini', 'Strategie di autoregolazione emotiva, motivazione e aderenza', 'Laboratori pratici per team, scuole e pubblico generale'], idealFor: 'Istituzioni educative, organizzazioni e persone in transizione.' }
+      ]
+    },
+    {
+      id: 'social', number: '03', title: 'Psicologia Sociale, Progetti Sociali & Rafforzamento Comunitario', shortTitle: 'Progetti & Comunità',
+      description: 'Gestione basata su Master in Politica Sociale (UNMSM) e 11+ anni di esperienza MEL.',
+      services: [
+        { id: 'mel-proyectos', name: 'Elaborazione, Monitoraggio e Valutazione di Progetti Sociali (MEL)', tagline: 'Gestione basata sulle evidenze e impatto misurabile.', deliverables: ['Formulazione di progetti sociali, quadri logici e teorie del cambiamento', 'Progettazione di sistemi MEL, baseline, valutazione di processo e impatto', 'Sistematizzazione di esperienze e report tecnici per la cooperazione'], idealFor: 'ONG, cooperazione internazionale, enti locali e fondazioni.' },
+        { id: 'fortalecimiento-comunitario', name: 'Rafforzamento Comunitario e Sviluppo Organizzativo', tagline: 'Accompagnamento psicosociale partecipativo sul territorio.', deliverables: ['Diagnosi partecipative e mappatura degli attori comunitari', 'Rafforzamento di leadership locali, reti e organizzazioni di base', 'Facilitazione di processi di gruppo, dialogo e coesione sociale'], idealFor: 'Organizzazioni comunitarie, governi locali e programmi sociali.' },
+        { id: 'talleres-socioeducativos', name: 'Laboratori Socioeducativi e Cultura di Pace', tagline: 'Per Bambini, Adolescenti e Giovani.', deliverables: ['Life skills, cittadinanza, occupabilità giovanile e progetto di vita', 'Prevenzione della violenza, convivenza democratica e cultura di pace', 'Metodologia partecipativa con valutazione dei risultati'], idealFor: 'Scuole, comuni, collettivi e programmi giovanili.' }
+      ]
+    },
+    {
+      id: 'health', number: '04', title: 'Fisioterapia, Riabilitazione & Benessere Corporeo', shortTitle: 'Fisio & Benessere',
+      description: 'Assistenza specializzata come Tecnico in Fisioterapia e Riabilitazione e Massoterapia Integrale.',
+      services: [
+        { id: 'rehab-fisica', name: 'Riabilitazione Fisica e Sportiva', tagline: 'Recupero funzionale, sollievo dal dolore e rieducazione.', deliverables: ['Valutazione posturale, articolare e funzionale personalizzata', 'Trattamento di lombalgie, cervicalgie, contratture e infortuni sportivi', 'Piano di esercizi terapeutici e rinforzo progressivo'], idealFor: 'Sportivi, persone con dolore muscoloscheletrico o post-infortunio.' },
+        { id: 'masoterapia', name: 'Massaggi Specializzati (Massoterapia Integrale)', tagline: 'Decontratturante, rilassante, sportivo e terapeutico.', deliverables: ['Massaggio decontratturante profondo per sovraccarico cervicale e lombare', 'Massaggio rilassante antistress e regolazione neuromuscolare', 'Massaggio sportivo di recupero muscolare'], idealFor: 'Persone con tensione muscolare, stress lavorativo o allenamento fisico.' },
+        { id: 'autocuidado', name: 'Programmi di Abitudini Sane e Cura di Sé Integrale', tagline: 'Integrazione mente-corpo per un benessere sostenibile.', deliverables: ['Ergonomia lavorativa, igiene posturale e pause attive', 'Routine personalizzate di mobilità, sonno e gestione dello stress', 'Workshop di benessere integrale per team aziendali'], idealFor: 'Team aziendali, lavoratori da remoto e pubblico generale.' }
+      ]
+    },
+    {
+      id: 'visual', number: '05', title: 'Fotografia e Filmografia', shortTitle: 'Foto & Filmografia',
+      description: 'Narrativa visiva, fotografia professionale e produzione audiovisiva documentaria.',
+      services: [
+        { id: 'foto-digital', name: 'Fotografia Digitale (Ritratto, Eventi e Personal Branding)', tagline: 'Immagini autentiche che comunicano fiducia, identità e rigore.', deliverables: ['Sessioni di ritratto professionale ed editoriale per personal brand', 'Copertura fotografica di eventi istituzionali, laboratori e progetti', 'Editing, colorimetria e ottimizzazione visiva per web e social media'], idealFor: 'Professionisti, istituzioni, eventi culturali e imprese.' },
+        { id: 'filmografia-doc', name: 'Filmografia Documentaria e Produzione Audiovisiva', tagline: 'Storie reali raccontate con sensibilità estetica e profondità narrativa.', deliverables: ['Mini-documentari sociali, sistematizzazione audiovisiva e video d’impatto', 'Video istituzionali, promozionali e riprese multicamera di attività', 'Sceneggiatura, regia, montaggio e post-produzione audiovisiva'], idealFor: 'ONG, progetti di cooperazione, artisti, istituzioni e brand.' }
+      ]
+    }
   ]
 }

@@ -88,6 +88,64 @@ onUnmounted(() => {
   stopAutoPlay()
   window.removeEventListener('keydown', onKeydown)
 })
+const CINEMA_I18N = {
+  es: {
+    tag: 'ELISEE CENTRO · ARCHIVO VISUAL',
+    caption: 'Fotografía Documental & Retrato — Cuadro',
+    ofWord: 'de',
+    fullscreen: 'Pantalla Completa',
+    prev: 'Anterior',
+    next: 'Siguiente',
+    pause: 'Pausar presentación',
+    play: 'Reproducir presentación',
+    viewPhoto: 'Ver fotografía'
+  },
+  en: {
+    tag: 'ELISEE CENTRO · VISUAL ARCHIVE',
+    caption: 'Documentary Photography & Portrait — Frame',
+    ofWord: 'of',
+    fullscreen: 'Full Screen',
+    prev: 'Previous',
+    next: 'Next',
+    pause: 'Pause slideshow',
+    play: 'Play slideshow',
+    viewPhoto: 'View photo'
+  },
+  fr: {
+    tag: 'ELISEE CENTRO · ARCHIVE VISUELLE',
+    caption: 'Photographie Documentaire & Portrait — Cadre',
+    ofWord: 'sur',
+    fullscreen: 'Plein Écran',
+    prev: 'Précédent',
+    next: 'Suivant',
+    pause: 'Mettre en pause',
+    play: 'Lancer le diaporama',
+    viewPhoto: 'Voir la photo'
+  },
+  pt: {
+    tag: 'ELISEE CENTRO · ARQUIVO VISUAL',
+    caption: 'Fotografia Documental & Retrato — Quadro',
+    ofWord: 'de',
+    fullscreen: 'Tela Cheia',
+    prev: 'Anterior',
+    next: 'Próximo',
+    pause: 'Pausar apresentação',
+    play: 'Reproduzir apresentação',
+    viewPhoto: 'Ver fotografia'
+  },
+  it: {
+    tag: 'ELISEE CENTRO · ARCHIVIO VISIVO',
+    caption: 'Fotografia Documentaria & Ritratto — Fotogramma',
+    ofWord: 'di',
+    fullscreen: 'Schermo Intero',
+    prev: 'Precedente',
+    next: 'Successivo',
+    pause: 'Metti in pausa',
+    play: 'Avvia presentazione',
+    viewPhoto: 'Vedi fotografia'
+  }
+}
+const cinemaText = computed(() => CINEMA_I18N[props.lang] || CINEMA_I18N.es)
 </script>
 
 <template>
@@ -156,19 +214,19 @@ onUnmounted(() => {
             </Transition>
 
             <!-- Flechas Flotantes Glassmorphism -->
-            <button type="button" class="cinema-arrow prev" @click.stop="prevSlide" aria-label="Anterior">
+            <button type="button" class="cinema-arrow prev" @click.stop="prevSlide" :aria-label="cinemaText.prev">
               ‹
             </button>
-            <button type="button" class="cinema-arrow next" @click.stop="nextSlide" aria-label="Siguiente">
+            <button type="button" class="cinema-arrow next" @click.stop="nextSlide" :aria-label="cinemaText.next">
               ›
             </button>
 
             <!-- Barra Inferior Editorial sobre Degradado -->
             <div class="cinema-hud">
               <div class="cinema-meta">
-                <span class="cinema-tag">ELISEE CENTRO · ARCHIVO VISUAL</span>
-                <h4 class="cinema-caption">Fotografía Documental & Retrato — Cuadro {{ String(currentSlide + 1).padStart(2, '0') }}</h4>
-                <p class="cinema-submeta">{{ currentSlide + 1 }} de {{ GALLERY_PHOTOS.length }} · @elisee.centro</p>
+                <span class="cinema-tag">{{ cinemaText.tag }}</span>
+                <h4 class="cinema-caption">{{ cinemaText.caption }} {{ String(currentSlide + 1).padStart(2, '0') }}</h4>
+                <p class="cinema-submeta">{{ currentSlide + 1 }} {{ cinemaText.ofWord }} {{ GALLERY_PHOTOS.length }} · @elisee.centro</p>
               </div>
 
               <div class="cinema-actions">
@@ -176,7 +234,7 @@ onUnmounted(() => {
                   type="button"
                   class="cinema-glass-btn"
                   @click.stop="isAutoPlaying = !isAutoPlaying"
-                  :aria-label="isAutoPlaying ? 'Pausar presentación' : 'Reproducir presentación'"
+                  :aria-label="isAutoPlaying ? cinemaText.pause : cinemaText.play"
                 >
                   {{ isAutoPlaying ? '❚❚' : '▶' }}
                 </button>
@@ -185,7 +243,7 @@ onUnmounted(() => {
                   class="cinema-glass-btn primary"
                   @click.stop="lightboxPhoto = currentPhoto"
                 >
-                  ⤢ Pantalla Completa
+                  ⤢ {{ cinemaText.fullscreen }}
                 </button>
                 <a
                   href="https://www.instagram.com/elisee.centro/"
@@ -210,7 +268,7 @@ onUnmounted(() => {
                 class="cinema-poster"
                 :class="{ active: idx === currentSlide }"
                 @click="goToSlide(idx)"
-                :aria-label="'Ver fotografía ' + (idx + 1)"
+                :aria-label="cinemaText.viewPhoto + ' ' + (idx + 1)"
               >
                 <img :src="photo.src" :alt="photo.alt" loading="lazy" />
                 <span class="poster-index">{{ String(idx + 1).padStart(2, '0') }}</span>
@@ -255,8 +313,8 @@ onUnmounted(() => {
         <div v-if="lightboxPhoto" class="modal-backdrop cinema-lightbox-bg" @click.self="lightboxPhoto = null" role="dialog" aria-modal="true">
           <div class="lightbox-card cinema-lightbox-card">
             <button type="button" class="close-btn lightbox-close" @click="lightboxPhoto = null" aria-label="Cerrar">✕</button>
-            <button type="button" class="cinema-arrow prev" @click.stop="prevSlide(); lightboxPhoto = GALLERY_PHOTOS[currentSlide]" aria-label="Anterior">‹</button>
-            <button type="button" class="cinema-arrow next" @click.stop="nextSlide(); lightboxPhoto = GALLERY_PHOTOS[currentSlide]" aria-label="Siguiente">›</button>
+            <button type="button" class="cinema-arrow prev" @click.stop="prevSlide(); lightboxPhoto = GALLERY_PHOTOS[currentSlide]" :aria-label="cinemaText.prev">‹</button>
+            <button type="button" class="cinema-arrow next" @click.stop="nextSlide(); lightboxPhoto = GALLERY_PHOTOS[currentSlide]" :aria-label="cinemaText.next">›</button>
             <img :src="lightboxPhoto.src" :alt="lightboxPhoto.alt" />
           </div>
         </div>
