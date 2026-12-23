@@ -1,8 +1,34 @@
-﻿# Jesús Alberto Jiménez Javeliano
-> Profesional multidisciplinario basado en Lima, Perú: Técnico en Desarrollo de Software y estudiante de Ingeniería de Sistemas (Escuela ISIL), Psicólogo y Maestría en Política Social (UNMSM), Neurociencia (UNMSM) y Neurociencias (UPCH), Técnico en Fisioterapia y Rehabilitación y Masoterapia Integral (Instituto San Pablo).
+# Jesús Alberto Jiménez Javeliano — Portafolio Multidisciplinario
 
-## Proyectos Destacados (github.com/jesusJimenezJ)
-- Ecosistema Digital CCOMUNES: https://jesusjimenezj.github.io/ccomunes-web-portal/
-- Plataforma de Aula Virtual CCOMUNES: https://jesusjimenezj.github.io/aula-virtual-ccomunes-pages/
-- Orquídea Wellness: https://github.com/jesusJimenezJ/Orquidea-Wellness
-- Portafolio Oficial: https://jesusjimenezj.github.io/Portfolio/
+> Perfil profesional, académico y catálogo de servicios multidisciplinarios en Lima, Perú (atención presencial y remota global en Español, Inglés, Francés, Portugués e Italiano).
+
+## Enlaces Oficiales
+- **Portafolio Web:** https://jesusjimenezj.github.io/Portfolio/
+- **Catálogo de Servicios:** https://jesusjimenezj.github.io/Portfolio/servicios
+- **GitHub:** https://github.com/jesusJimenezJ
+- **Instagram Visual / Fotografía y Filmografía:** https://www.instagram.com/elisee.centro/
+- **Correo:** jesus.jimenez.javeliano@gmail.com
+- **WhatsApp:** +51 941 644 624
+
+## Formación Académica
+- **Ingeniería de Sistemas (en curso)** — Escuela ISIL
+- **Técnico en Desarrollo de Software** — ISIL
+- **Maestría en Política Social (Gestión de Proyectos Sociales)** — Universidad Nacional Mayor de San Marcos (UNMSM)
+- **Psicología** — Universidad Nacional Mayor de San Marcos (UNMSM)
+- **Neurociencia** — Universidad Nacional Mayor de San Marcos (UNMSM)
+- **Neurociencias** — Universidad Peruana Cayetano Heredia (UPCH)
+- **Escuela de Verano en Integralidad** — Universidad de la República (UdelaR, Uruguay)
+- **Técnico en Fisioterapia y Rehabilitación / Masoterapia Integral** — Instituto San Pablo
+
+## 5 Ejes de Servicio
+1. **Tecnología, Datos & Presencia Digital:** Desarrollo Full-Stack (Vue 3, Vite SSG, TypeScript, Python, Kotlin, SQL Server), análisis estadístico (SPSS, Excel Avanzado, SQL) y SEO técnico / GEO (`100/100` en Google Lighthouse).
+2. **Psicología, Estimulación Neurocognitiva & Cambio de Actitudes:** Consejería psicológica individual, de pareja y familiar; prevención del deterioro cognitivo; programas de cambio de hábitos basados en neurociencias.
+3. **Psicología Social, Proyectos Sociales & Fortalecimiento Comunitario:** Formulación, monitoreo y evaluación (MEL) con 11+ años de experiencia, sistematización y talleres socioeducativos.
+4. **Fisioterapia, Rehabilitación & Bienestar Corporal:** Rehabilitación física y deportiva, masoterapia integral (descontracturante, deportiva, relajante) y programas de autocuidado.
+5. **Fotografía & Filmografía Documental:** Retrato profesional, cobertura de eventos, mini-documentales sociales y producción audiovisual (@elisee.centro).
+
+## Proyectos Destacados
+- **Ecosistema Digital CCOMUNES:** https://jesusjimenezj.github.io/ccomunes-web-portal/
+- **Plataforma Aula Virtual:** https://jesusjimenezj.github.io/Plataforma_Aula_Virtual/
+- **Orquídea Wellness:** https://orquideawellness-hub.github.io/Orquidea_Wellness/
+- **Orquídea Wellness · IA & Python:** https://github.com/orquideawellness-hub/Orquidea-Wellness-IA-PY
