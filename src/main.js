@@ -16,3 +16,11 @@ if (typeof window !== 'undefined') {
     app.mount('#app')
   })
 }
+// Tracking SPA para GoatCounter en cada cambio de ruta
+if (typeof window !== 'undefined') {
+  window.addEventListener('popstate', () => {
+    if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+      window.goatcounter.count({ path: location.pathname + location.search + location.hash });
+    }
+  });
+}
